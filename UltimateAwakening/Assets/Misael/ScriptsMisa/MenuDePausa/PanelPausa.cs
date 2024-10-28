@@ -13,10 +13,14 @@ public class PanelPausa : MonoBehaviour
         pausaPanel.SetActive(false);
         optionsPanel.SetActive(false);
     }
-    public void Pause()
+
+    private void Update()
     {
-        pausaPanel.SetActive(true);
-        Time.timeScale = 1f;           
+        if (Input.GetKeyDown(KeyCode.Escape))
+        {
+            pausaPanel.SetActive(true);
+            Time.timeScale = 0;
+        }   
     }
     public void Resume()
     {
@@ -24,7 +28,7 @@ public class PanelPausa : MonoBehaviour
         Time.timeScale = 1f;       
     }
 
-    public void opciones ()
+    public void Opciones ()
     {
         pausaPanel.SetActive(false);
         optionsPanel.SetActive (true);
