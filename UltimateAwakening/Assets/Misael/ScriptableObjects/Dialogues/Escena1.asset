@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01b584f805d8ca541b0e5b060eef85f4, type: 3}
+  m_Name: Escena1
+  m_EditorClassIdentifier: 
+  dialogueTurnsList:
+  - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
+    dialogueLine: "Vaya.. todo se convirti\xF3 en un mont\xF3n de basura & polvo.\nY
+      ella empe\xF1\xF3 tanto tiempo y esfuerzo en este lugar y\r\nabora ya no es
+      nada mas que una monta\xF1a de escombros."
+    Person1: {fileID: 520602433, guid: 3f635272c85aeee4bb32c4a3eed58e6f, type: 3}
+    Person2: {fileID: 203199743, guid: 171cedcc2c56f9943a99f419e74cf852, type: 3}
+  - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
+    dialogueLine: "\xA1Tch... Pat\xE9tico. Apuesto que los dem\xE1s ni\xF1os estar\xE1n
+      llorando por este lugar. no los necesito."
+    Person1: {fileID: 1508600172, guid: 75aefd7e242645b4ab566cd744064849, type: 3}
+    Person2: {fileID: 203199743, guid: 171cedcc2c56f9943a99f419e74cf852, type: 3}
+  - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
+    dialogueLine: "Tengo miedo... \xBFQu\xE9 pas\xF3 con la casa? \xBFQu\xE9 vamos
+      a hacer? \xBFMam\xE1 y los dem\xE1s d\xF3nde est\xE1n?"
+    Person1: {fileID: 520602433, guid: 3f635272c85aeee4bb32c4a3eed58e6f, type: 3}
+    Person2: {fileID: 1087801117, guid: 9db77d696567df44aa00137ba93f90bd, type: 3}
+  - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
+    dialogueLine: "\xBFPor eso est\xE1s asustada? Este lugar ahora es nuestro, y
+      no hay m\xE1s ni\xF1os molestos y podemos hacer lo que queramos."
+    Person1: {fileID: 1508600172, guid: 75aefd7e242645b4ab566cd744064849, type: 3}
+    Person2: {fileID: 2129861214, guid: 92f09c30c845a114f923fa9fabe81844, type: 3}
+  - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
+    dialogueLine: " \xBFNo... tienes miedo? \xBFPor qu\xE9 te alegra que no est\xE9n
+      los dem\xE1s ni\xF1os? Nuestra casa est\xE1 destruida... \xBFQu\xE9 vamos a
+      hacer ahora?"
+    Person1: {fileID: 520602433, guid: 3f635272c85aeee4bb32c4a3eed58e6f, type: 3}
+    Person2: {fileID: 1295328687, guid: e8afb6d64bf502c4db6b103c3f6bf556, type: 3}
+  - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
+    dialogueLine: "Pues tendremos que encontrar otro lugar para vivir. No tiene sentido
+      quedarnos aqu\xED."
+    Person1: {fileID: 1409860228, guid: d454c6ab5c899e042ae873a5e14f35bb, type: 3}
+    Person2: {fileID: 2129861214, guid: 92f09c30c845a114f923fa9fabe81844, type: 3}
+  - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
+    dialogueLine: "\xBFNo dijiste que ahora el lugar es nuestro?"
+    Person1: {fileID: 1668437154, guid: 4b2096adc06936f408dfeb70254cca16, type: 3}
+    Person2: {fileID: 696246664, guid: e19f7c82f6d512742b7acfbcd5ec673e, type: 3}
+  - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
+    dialogueLine: Obviamente no, tonta.
+    Person1: {fileID: 1508600172, guid: 75aefd7e242645b4ab566cd744064849, type: 3}
+    Person2: {fileID: 1087801117, guid: 9db77d696567df44aa00137ba93f90bd, type: 3}
+  - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
+    dialogueLine: "\xBFEntonces nos iremos? No quiero..."
+    Person1: {fileID: 520602433, guid: 3f635272c85aeee4bb32c4a3eed58e6f, type: 3}
+    Person2: {fileID: 1295328687, guid: e8afb6d64bf502c4db6b103c3f6bf556, type: 3}
+  - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
+    dialogueLine: "No tenemos otra opci\xF3n. Anda, v\xE1monos."
+    Person1: {fileID: 520602433, guid: 3f635272c85aeee4bb32c4a3eed58e6f, type: 3}
+    Person2: {fileID: 1295328687, guid: e8afb6d64bf502c4db6b103c3f6bf556, type: 3}
+  - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
+    dialogueLine: "Espera, al menos llev\xE9monos un recuerdo... \xBFNo quieres llevarte
+      algo preciado o bonito de aqu\xED? Algo que quieras conservar..."
+    Person1: {fileID: 1668437154, guid: 4b2096adc06936f408dfeb70254cca16, type: 3}
+    Person2: {fileID: 2129861214, guid: 92f09c30c845a114f923fa9fabe81844, type: 3}
+  - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
+    dialogueLine: "Como si hubiera algo que valga la pena conservar... V\xE1monos."
+    Person1: {fileID: 1409860228, guid: d454c6ab5c899e042ae873a5e14f35bb, type: 3}
+    Person2: {fileID: 203199743, guid: 171cedcc2c56f9943a99f419e74cf852, type: 3}
+  - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
+    dialogueLine: "Al menos ay\xFAdame a buscar algo para m\xED, \xBFs\xED?"
+    Person1: {fileID: 520602433, guid: 3f635272c85aeee4bb32c4a3eed58e6f, type: 3}
+    Person2: {fileID: 1087801117, guid: 9db77d696567df44aa00137ba93f90bd, type: 3}
+  - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
+    dialogueLine: "De acuerdo... pero que sea r\xE1pido. No pienses que lo hago por
+      ti, solo quiero que te calles."
+    Person1: {fileID: 1409860228, guid: d454c6ab5c899e042ae873a5e14f35bb, type: 3}
+    Person2: {fileID: 696246664, guid: e19f7c82f6d512742b7acfbcd5ec673e, type: 3}
+  - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
+    dialogueLine: "Est\xE1 bien.."
+    Person1: {fileID: 520602433, guid: 3f635272c85aeee4bb32c4a3eed58e6f, type: 3}
+    Person2: {fileID: 1087801117, guid: 9db77d696567df44aa00137ba93f90bd, type: 3}

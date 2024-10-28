@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01b584f805d8ca541b0e5b060eef85f4, type: 3}
+  m_Name: Escena5
+  m_EditorClassIdentifier: 
+  dialogueTurnsList:
+  - <Character>k__BackingField: {fileID: 11400000, guid: 839186ab631a8ba49872107c2dfaccad, type: 2}
+    dialogueLine: " Vamos cari\xF1ito... relajate. Solo tienes que ser una buena
+      ni\xF1a como siempre..."
+    Person1: {fileID: 21300000, guid: f6e7f79bd9f1b914daa578eaf3cec477, type: 3}
+    Person2: {fileID: 696246664, guid: e19f7c82f6d512742b7acfbcd5ec673e, type: 3}
+  - <Character>k__BackingField: {fileID: 11400000, guid: 839186ab631a8ba49872107c2dfaccad, type: 2}
+    dialogueLine: "Shh.. no hagas ruido o nos descubrir\xE1n..."
+    Person1: {fileID: 21300000, guid: f6e7f79bd9f1b914daa578eaf3cec477, type: 3}
+    Person2: {fileID: 696246664, guid: e19f7c82f6d512742b7acfbcd5ec673e, type: 3}
+  - <Character>k__BackingField: {fileID: 11400000, guid: 839186ab631a8ba49872107c2dfaccad, type: 2}
+    dialogueLine: Oh...sii
+    Person1: {fileID: 21300000, guid: f6e7f79bd9f1b914daa578eaf3cec477, type: 3}
+    Person2: {fileID: 696246664, guid: e19f7c82f6d512742b7acfbcd5ec673e, type: 3}
+  - <Character>k__BackingField: {fileID: 11400000, guid: 2f7d8bf8d4de8754b9a15d564e26d094, type: 2}
+    dialogueLine: " Maldita \xBF C\xF3mo pudiste hacerme esto?"
+    Person1: {fileID: 21300000, guid: f25ebfbbdaa560b4aae061cf1224d82e, type: 3}
+    Person2: {fileID: 696246664, guid: e19f7c82f6d512742b7acfbcd5ec673e, type: 3}
+  - <Character>k__BackingField: {fileID: 11400000, guid: 2f7d8bf8d4de8754b9a15d564e26d094, type: 2}
+    dialogueLine: "\xA1El es mio,no tuyo!! Largate de aqui, vete!!"
+    Person1: {fileID: 21300000, guid: f25ebfbbdaa560b4aae061cf1224d82e, type: 3}
+    Person2: {fileID: 696246664, guid: e19f7c82f6d512742b7acfbcd5ec673e, type: 3}
