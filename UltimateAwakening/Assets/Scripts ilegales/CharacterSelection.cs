@@ -1,23 +1,79 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
+
+
 public class CharacterSelection : MonoBehaviour
 {
-    public void SelectJeremy()
+    public Animator characterAnimator;  
+    public Animator buttonAnimator; 
+    public Animator fadeAnimator;     
+    public CanvasGroup fadePanel;       
+    public float fadeDuration = 3f;     
+    private bool isBoySelected = false;
+    private bool isGirlSelected = false;
+    public AudioSource menuAudio;
+
+    void Start()
     {
-        PlayerPrefs.SetString("SelectedCharacter", "Jeremy");
-        StartGame();
+        if (buttonAnimator == null)
+        {
+            buttonAnimator = GetComponent<Animator>();
+        }
+      
     }
-    public void SelectLily()
+
+    public void SelectBoy()
     {
-        PlayerPrefs.SetString("SelectedCharacter", "Lily");
-        StartGame();
+        isBoySelected = true;
+        StartCoroutine(PlayCharacterAnimationAndTransition("Jeremy"));
     }
-    void StartGame()
+
+    public void SelectGirl()
     {
+        isGirlSelected = true;
+        StartCoroutine(PlayCharacterAnimationAndTransition("Lily"));
+    }
+    
+
+    private IEnumerator PlayCharacterAnimationAndTransition(string selectedCharacter)
+    {
+        if (isBoySelected) 
+        {
+            buttonAnimator.SetTrigger("PlayButtonAnimation");
+            fadeAnimator.SetTrigger("StartFade");
+            yield return new WaitForSeconds(3f);
+        }
+        else if (isGirlSelected)
+        {
+            characterAnimator.SetTrigger("PlayCharacterAnimation");
+            fadeAnimator.SetTrigger("StartFade");
+            yield return new WaitForSeconds(3f);
+        }
+        PlayerPrefs.SetString("SelectedCharacter", selectedCharacter);
         SceneManager.LoadScene("GameScene");
     }
 
+    private IEnumerator FadeToBlack()
+    {
+        float elapsedTime = 0f;
+
+        if (fadePanel != null)
+        {
+            fadePanel.gameObject.SetActive(true);
+        }
+
+        while (elapsedTime < fadeDuration)
+        {
+            elapsedTime += Time.deltaTime;
+            fadePanel.alpha = Mathf.Clamp01(elapsedTime / fadeDuration);
+            yield return null;
+        }
+
+        fadePanel.alpha = 1f;
+        menuAudio.Stop();
+    }
 }

@@ -6,6 +6,7 @@ using UnityEngine.UI;
 
 public class SettingsManager : MonoBehaviour
 {
+    
     public Text languageText;
     public void SetLanguage(string language)
     {
@@ -16,6 +17,7 @@ public class SettingsManager : MonoBehaviour
     {
         string savedLanguage = PlayerPrefs.GetString("language", "English");
         UpdateLanguageUI(savedLanguage);
+       
     }
     void UpdateLanguageUI(string language)
     {

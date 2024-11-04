@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class SaveLoadManager : MonoBehaviour
 {
+    public AudioSource menuAudio;
     public void SaveGame(int saveSlot)
     {
         PlayerPrefs.SetString("SelectedCharacter", PlayerPrefs.GetString("SelectedCharacter"));

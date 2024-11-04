@@ -5,7 +5,25 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes Alex/PantallaDeInicio.unity
+    guid: ddc20ba78b25445fc9e901831d9aa304
+  - enabled: 1
+    path: Assets/Scenes Alex/MainMenuScene.unity
+    guid: 445c4069a31334fa495b6e837498d976
+  - enabled: 1
+    path: Assets/Scenes Alex/SettingsScene.unity
+    guid: 00a24d26152a841eead2555e0b1bb682
+  - enabled: 1
+    path: Assets/Scenes Alex/CharacterSelectionScene.unity
+    guid: 4ea81ee542710401ba6d5e829791827a
+  - enabled: 1
+    path: Assets/Scenes Alex/SavesScene.unity
+    guid: b049c3a16bf6747b38131d38e8b32726
+  - enabled: 1
+    path: Assets/Scenes Alex/GameScene.unity
+    guid: 91f9bffa1540d482e8f241b37f0d24be
   m_configObjects: {}
