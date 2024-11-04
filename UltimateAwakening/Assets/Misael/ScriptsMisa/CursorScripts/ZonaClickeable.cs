@@ -30,6 +30,6 @@ public class ZonaClickeable : MonoBehaviour
     private void OnMouseDown()
     {
         PanelMensaje.SetActive(true);
-        Time.timeScale = 0;
+        CursorChanger.instance.CambiarCursor(CursorChanger.CursorStates.busqueda);
     }
 }

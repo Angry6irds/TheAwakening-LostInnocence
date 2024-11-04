@@ -17,14 +17,15 @@ public class PanelPausa : MonoBehaviour
         optionsPanel.SetActive(false);
     }
 
-    private void Update()
+    /*private void Update()
+<<<<<<< HEAD
     {
         if (Input.GetKeyDown(KeyCode.Escape))
         {
-            PauseMenu();
+            PausaMenu();
         }
     }
-    public void PauseMenu()
+    public void PausaMenu()
     {
         pausaPanel.SetActive(true);
         Time.timeScale = 0f;
@@ -38,7 +39,15 @@ public class PanelPausa : MonoBehaviour
 
         
         
-    }
+=======
+    {
+        if (Input.GetKeyDown(KeyCode.Escape))
+        {
+            pausaPanel.SetActive(true);
+            Time.timeScale = 0;
+        }   
+>>>>>>> a5ca36a8be4c37fec599308337f993363289a27e
+    }*/
     public void Resume()
     {
         pausaPanel.SetActive(false );
@@ -51,7 +60,7 @@ public class PanelPausa : MonoBehaviour
         }
     }
 
-    public void opciones ()
+    public void Opciones ()
     {
         pausaPanel.SetActive(false);
         optionsPanel.SetActive (true);
