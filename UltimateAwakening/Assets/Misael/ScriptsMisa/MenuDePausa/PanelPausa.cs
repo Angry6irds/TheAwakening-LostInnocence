@@ -1,27 +1,54 @@
 using System.Collections;
 using System.Collections.Generic;
+using UnityEditor;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.Audio;
 
 public class PanelPausa : MonoBehaviour
 {
     public GameObject pausaPanel;
     public GameObject optionsPanel;
+    public AudioClip clipPausa;
 
     private void Start()
     {
         pausaPanel.SetActive(false);
         optionsPanel.SetActive(false);
     }
-    public void Pause()
+
+    private void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.Escape))
+        {
+            PauseMenu();
+        }
+    }
+    public void PauseMenu()
     {
         pausaPanel.SetActive(true);
-        Time.timeScale = 1f;           
+        Time.timeScale = 0f;
+
+        AudioSource [] audios = FindObjectsOfType<AudioSource>();
+
+        foreach (AudioSource a in audios) 
+        {
+         a.Pause();
+        }
+
+        
+        
     }
     public void Resume()
     {
         pausaPanel.SetActive(false );
-        Time.timeScale = 1f;       
+        Time.timeScale = 1f;
+        AudioSource[] audios = FindObjectsOfType<AudioSource>();
+
+        foreach (AudioSource a in audios)
+        {
+            a.Play();
+        }
     }
 
     public void opciones ()

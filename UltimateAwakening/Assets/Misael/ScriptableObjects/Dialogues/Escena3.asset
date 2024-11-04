@@ -14,30 +14,40 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   dialogueTurnsList:
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
-    dialogueLine: Lily vamonos!!
-    Person1: {fileID: -1452406177, guid: 8b1a1c2c43b178e46a64134d9e091690, type: 3}
-    Person2: {fileID: 203199743, guid: 171cedcc2c56f9943a99f419e74cf852, type: 3}
+    dialogueLine: Vamonos!!
+    Person1: {fileID: 696246664, guid: e19f7c82f6d512742b7acfbcd5ec673e, type: 3}
+    Person2: {fileID: 1508600172, guid: 75aefd7e242645b4ab566cd744064849, type: 3}
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "\xBFMe das la  mano?"
-    Person1: {fileID: 1508600172, guid: 75aefd7e242645b4ab566cd744064849, type: 3}
-    Person2: {fileID: 1295328687, guid: e8afb6d64bf502c4db6b103c3f6bf556, type: 3}
+    Person1: {fileID: 2129861214, guid: 92f09c30c845a114f923fa9fabe81844, type: 3}
+    Person2: {fileID: -1452406177, guid: 8b1a1c2c43b178e46a64134d9e091690, type: 3}
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: No...andando
-    Person1: {fileID: 1409860228, guid: d454c6ab5c899e042ae873a5e14f35bb, type: 3}
-    Person2: {fileID: 696246664, guid: e19f7c82f6d512742b7acfbcd5ec673e, type: 3}
+    Person1: {fileID: 1295328687, guid: e8afb6d64bf502c4db6b103c3f6bf556, type: 3}
+    Person2: {fileID: 1409860228, guid: d454c6ab5c899e042ae873a5e14f35bb, type: 3}
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: Camina
-    Person1: {fileID: -1452406177, guid: 8b1a1c2c43b178e46a64134d9e091690, type: 3}
-    Person2: {fileID: 2129861214, guid: 92f09c30c845a114f923fa9fabe81844, type: 3}
+    Person1: {fileID: 1087801117, guid: 9db77d696567df44aa00137ba93f90bd, type: 3}
+    Person2: {fileID: 1508600172, guid: 75aefd7e242645b4ab566cd744064849, type: 3}
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: Tch...camina
-    Person1: {fileID: 1409860228, guid: d454c6ab5c899e042ae873a5e14f35bb, type: 3}
-    Person2: {fileID: 1087801117, guid: 9db77d696567df44aa00137ba93f90bd, type: 3}
+    Person1: {fileID: 1295328687, guid: e8afb6d64bf502c4db6b103c3f6bf556, type: 3}
+    Person2: {fileID: -1452406177, guid: 8b1a1c2c43b178e46a64134d9e091690, type: 3}
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "Ya me cans\xE9... \xBFPodemos descansar un rato?"
-    Person1: {fileID: 520602433, guid: 3f635272c85aeee4bb32c4a3eed58e6f, type: 3}
-    Person2: {fileID: 696246664, guid: e19f7c82f6d512742b7acfbcd5ec673e, type: 3}
+    Person1: {fileID: 696246664, guid: e19f7c82f6d512742b7acfbcd5ec673e, type: 3}
+    Person2: {fileID: 1668437154, guid: 4b2096adc06936f408dfeb70254cca16, type: 3}
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
-    dialogueLine: "\xBFQue no entiendes? !!Camina!!"
-    Person1: {fileID: 1508600172, guid: 75aefd7e242645b4ab566cd744064849, type: 3}
-    Person2: {fileID: 2129861214, guid: 92f09c30c845a114f923fa9fabe81844, type: 3}
+    dialogueLine: " No, tenemos que llegar a alg\xFAn lado.\r\n"
+    Person1: {fileID: 2129861214, guid: 92f09c30c845a114f923fa9fabe81844, type: 3}
+    Person2: {fileID: 1368346614, guid: d7ee4f9481624184ba69e71e9f1c5dcb, type: 3}
+  - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
+    dialogueLine: 'Pero
+
+'
+    Person1: {fileID: 1087801117, guid: 9db77d696567df44aa00137ba93f90bd, type: 3}
+    Person2: {fileID: 1508600172, guid: 75aefd7e242645b4ab566cd744064849, type: 3}
+  - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
+    dialogueLine: "\xBF\xA1Que no entiendes?! \xA1Camina!"
+    Person1: {fileID: 696246664, guid: e19f7c82f6d512742b7acfbcd5ec673e, type: 3}
+    Person2: {fileID: -1452406177, guid: 8b1a1c2c43b178e46a64134d9e091690, type: 3}

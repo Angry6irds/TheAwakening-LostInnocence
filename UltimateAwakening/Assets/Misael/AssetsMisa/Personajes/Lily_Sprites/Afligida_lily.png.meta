@@ -1,9 +1,9 @@
 fileFormatVersion: 2
-guid: 92f09c30c845a114f923fa9fabe81844
+guid: 9db77d696567df44aa00137ba93f90bd
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
-  serializedVersion: 12
+  serializedVersion: 13
   mipmaps:
     mipMapMode: 0
     enableMipMap: 0
@@ -97,13 +97,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: lili_grande_emocion_6-removebg-preview_0
+      name: lili_grande_emocion_5-removebg-preview_0
       rect:
         serializedVersion: 2
-        x: 346
+        x: 366
         y: 0
-        width: 229
-        height: 396
+        width: 226
+        height: 399
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -111,8 +111,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9bd0d6f60ef54684ba7467f7c36a4179
-      internalID: 2129861214
+      spriteID: 9b7818163d378dd4a96199449c91351a
+      internalID: 1087801117
       vertices: []
       indices: 
       edges: []
@@ -128,7 +128,7 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
-      lili_grande_emocion_6-removebg-preview_0: 2129861214
+      lili_grande_emocion_5-removebg-preview_0: 1087801117
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
