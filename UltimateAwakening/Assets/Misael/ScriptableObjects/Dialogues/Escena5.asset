@@ -29,10 +29,10 @@ MonoBehaviour:
     Person2: {fileID: 0}
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: Ayudaaa!!
-    Person1: {fileID: 696246664, guid: e19f7c82f6d512742b7acfbcd5ec673e, type: 3}
+    Person1: {fileID: 21300000, guid: e197baed25b0b9f498a1edf0a95130a3, type: 3}
     Person2: {fileID: 520602433, guid: 3f635272c85aeee4bb32c4a3eed58e6f, type: 3}
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "\xBF\xA1Qu\xE9 diablos te pasa?! \xBF\xA1Enloqueciste?! \xA1\xA1Du\xE9rmete
       de una vez!!\r\n"
-    Person1: {fileID: 696246664, guid: e19f7c82f6d512742b7acfbcd5ec673e, type: 3}
+    Person1: {fileID: 21300000, guid: d25c1a80482c9df4f9bdd875e751d3c5, type: 3}
     Person2: {fileID: -1452406177, guid: 8b1a1c2c43b178e46a64134d9e091690, type: 3}
