@@ -100,12 +100,12 @@ TextureImporter:
       name: lily animacion_0012_0
       rect:
         serializedVersion: 2
-        x: 1246
-        y: 121
-        width: 481
-        height: 858
+        x: 920
+        y: 0
+        width: 1000
+        height: 1080
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
