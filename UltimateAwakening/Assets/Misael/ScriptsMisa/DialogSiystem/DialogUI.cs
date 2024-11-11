@@ -8,7 +8,6 @@ using UnityEngine.UI;
 public class DialogUI : MonoBehaviour
 {
     [SerializeField][Tooltip("Dialogo que se va amostrar en pantalla")] private RectTransform dialogBox;
-    [SerializeField] private Image characterPhoto;
     [SerializeField] private Image Personaje1;
     [SerializeField] private Image Personaje2;
     [SerializeField] private TextMeshProUGUI characterName;
@@ -27,7 +26,6 @@ public class DialogUI : MonoBehaviour
     public void SetCharacterInfo(DialogueCharacterSO character)
     {
         if (character == null) return;
-        characterPhoto.sprite = character.ProfilePhoto;
         characterName.text = character.Name;
     }
 

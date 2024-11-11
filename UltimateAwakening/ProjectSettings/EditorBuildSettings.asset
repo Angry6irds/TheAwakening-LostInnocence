@@ -9,19 +9,19 @@ EditorBuildSettings:
     path: Assets/Scenes/SampleScene.unity
     guid: 2cda990e2423bbf4892e6590ba056729
   - enabled: 1
-    path: Assets/Misael/scenasMisa/Misael.unity
+    path: Assets/Misael/scenasMisa/LillyPOV1.unity
     guid: 664b23bbbb6252c499641adb93d42430
   - enabled: 1
-    path: Assets/Misael/scenasMisa/Misael2.unity
+    path: Assets/Misael/scenasMisa/lILYpOV2.unity
     guid: b1416733f31640d49be1768fb90395d5
   - enabled: 1
-    path: Assets/Misael/scenasMisa/Misael3.unity
+    path: Assets/Misael/scenasMisa/LilyPov3.unity
     guid: 3e72fc1ef8bbc954c8c376c53ce72334
   - enabled: 1
-    path: Assets/Misael/scenasMisa/Misael4.unity
+    path: Assets/Misael/scenasMisa/LilyPov4.unity
     guid: 076f80ec9a94e644cb0f7a3e7758b1d9
   - enabled: 1
-    path: Assets/Misael/scenasMisa/Misael5.unity
+    path: Assets/Misael/scenasMisa/Lilypov5.unity
     guid: e86b8ea8d037e3245b47038fd2a7cfcb
   - enabled: 1
     path: Assets/Misael/scenasMisa/BuscarCarta.unity
