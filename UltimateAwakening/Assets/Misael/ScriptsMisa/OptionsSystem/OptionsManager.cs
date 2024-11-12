@@ -14,26 +14,27 @@ public class OptionsManager : MonoBehaviour
     public TextMeshProUGUI options3;
     public List<int> OptionsIndex;
 
-    private static OptionsManager Instance;
 
-  /*  private void Awake()
-    {
-        //panelOpt.SetActive(false);
-        if (OptionsManager.Instance == null)
-        {
-            OptionsManager.Instance = this;
-            DontDestroyOnLoad(this.gameObject);
-        }
-        else 
-        {
-            Destroy(gameObject);            
-        }
-    }*/
+    public static OptionsManager Instance { get; private set; }
+
+     private void Awake()
+      {
+          //panelOpt.SetActive(false);
+          if (OptionsManager.Instance == null)
+          {
+              OptionsManager.Instance = this;
+              DontDestroyOnLoad(this.gameObject);
+          }
+          else 
+          {
+              Destroy(gameObject);            
+          }
+      }
 
     private int Index;
     void Start()
     {
-       // panelOpt.SetActive(false);
+        panelOpt.SetActive(false);
         preguntas.text = ListOptions.Preguntas[OptionsIndex[0]];
         options1.text = ListOptions.Options1[OptionsIndex[0]];
         options2.text = ListOptions.Options2[OptionsIndex[0]];
@@ -52,12 +53,8 @@ public class OptionsManager : MonoBehaviour
 
     }
 
-    private void ActivarPanel()
+    public void ActivarPanel()
     {
-        if (DialogManger.dialogueTurnsQueue.Count == 0)
-        {
             panelOpt.SetActive(true);
-        }
-   
     }
 }

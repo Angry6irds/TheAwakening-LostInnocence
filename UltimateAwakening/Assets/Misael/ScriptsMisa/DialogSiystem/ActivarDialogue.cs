@@ -5,7 +5,7 @@ using UnityEngine.SceneManagement;
 
 public class SceneManagment : MonoBehaviour
 {
-    [SerializeField] private DialogueRound dialogue;
+    public DialogueRound dialogue;
 
      void Start()
     {

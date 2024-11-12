@@ -25,7 +25,7 @@ public class EscenasCambiar : MonoBehaviour
          }
      }*/
     
-    public AudioSource clip2;
+    //public AudioSource clip2;
     public void EscenaAuido()
     {
         SceneManager.LoadScene("AudioController");
@@ -37,26 +37,26 @@ public class EscenasCambiar : MonoBehaviour
 
     public void CambiarEscena2()
     {
-        StartCoroutine(Delay());
+        //StartCoroutine(Delay());
         SceneManager.LoadScene("Misael2");
     }
     public void CambiarEscena3()
     {
-        StartCoroutine(Delay());
+        //StartCoroutine(Delay());
         SceneManager.LoadScene("Misael3");
     }
     public void CambiarEscena4()
     {
-        StartCoroutine(Delay());
+        //StartCoroutine(Delay());
         SceneManager.LoadScene("Misael4");
     }
     public void CambiarEscena5()
     {
-        StartCoroutine(Delay());
+        //StartCoroutine(Delay());
         SceneManager.LoadScene("Misael5");
     }
 
-    IEnumerator Delay()
+    /*IEnumerator Delay()
 
     {
         clip2.Play();
@@ -64,6 +64,6 @@ public class EscenasCambiar : MonoBehaviour
         {
           yield return null;
         }   
-    }
+    }*/
 
 }

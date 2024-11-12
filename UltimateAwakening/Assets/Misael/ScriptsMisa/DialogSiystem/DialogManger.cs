@@ -53,6 +53,8 @@ public class DialogManger : MonoBehaviour
         }
         dialogueUI.HideDialogBox();
         IsDialogInProgress = false;
+
+        OptionsManager.Instance.ActivarPanel();
     }
 
     private IEnumerator TypeSentence(DialogueTurn dialogTurn)
