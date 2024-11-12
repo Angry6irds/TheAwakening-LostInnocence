@@ -56,6 +56,10 @@ public class MainMenu1 : MonoBehaviour
     {
         SceneManager.LoadScene("SavesScene");
     }
+    public void OpenCredits()
+    {
+        SceneManager.LoadScene("CreditsScene");
+    }
 
     public void QuitGame()
     {

@@ -26,4 +26,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes Alex/GameScene.unity
     guid: 91f9bffa1540d482e8f241b37f0d24be
+  - enabled: 1
+    path: Assets/Scenes Alex/CreditsScene.unity
+    guid: 91cce301d24f14e0dae56e30433a8e11
   m_configObjects: {}
