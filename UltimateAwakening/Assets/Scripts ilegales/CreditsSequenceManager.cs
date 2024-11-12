@@ -1,6 +1,6 @@
 using UnityEngine;
 using System.Collections;
-
+using UnityEngine.SceneManagement;
 public class CreditsSequenceManager : MonoBehaviour
 {
     public GameObject[] panels; 
@@ -36,7 +36,8 @@ public class CreditsSequenceManager : MonoBehaviour
         {
             finalPanel.SetActive(true);
             yield return new WaitForSeconds(finalPanelDuration); 
-            Application.Quit(); 
+            SceneManager.LoadScene("MainMenuScene");
+
         }
     }
 }

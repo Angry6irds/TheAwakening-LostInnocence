@@ -1,5 +1,6 @@
 using UnityEngine;
 using System.Collections;
+using UnityEngine.SceneManagement;
 
 public class CreditsManager : MonoBehaviour
 {
@@ -39,7 +40,7 @@ public class CreditsManager : MonoBehaviour
         }
 
         yield return new WaitForSeconds(3f);
-
-        Application.Quit();
+        SceneManager.LoadScene("MainMenuScene");
+        
     }
 }

@@ -10,12 +10,12 @@ public class MainMenu1 : MonoBehaviour
 
     void Awake()
     {
-        if (instance == false)
+        if (instance == null)
         {
             instance = this;
             DontDestroyOnLoad(gameObject);
         }
-        else if (instance != true)
+        else if (instance != this)
         {
             Destroy(gameObject);
             return;
@@ -36,34 +36,18 @@ public class MainMenu1 : MonoBehaviour
         {
             menuAudio.Stop();
         }
+        if (menuAudio == true && menuAudio.isPlaying && SceneManager.GetActiveScene().name == "CreditsScene")
+        {
+            menuAudio.Stop();
+        }
         else if (menuAudio == false && menuAudio.isPlaying && SceneManager.GetActiveScene().name != "CharacterSelectionScene")
         {
             menuAudio.Play();
         }
-    }
-
-    public void PlayGame()
-    {
-        SceneManager.LoadScene("CharacterSelectionScene");
-    }
-
-    public void OpenSettings()
-    {
-        SceneManager.LoadScene("SettingsScene");
-    }
-
-    public void OpenSaves()
-    {
-        SceneManager.LoadScene("SavesScene");
-    }
-    public void OpenCredits()
-    {
-        SceneManager.LoadScene("CreditsScene");
-    }
-
-    public void QuitGame()
-    {
-        Application.Quit();
+        else if (menuAudio == false && menuAudio.isPlaying && SceneManager.GetActiveScene().name != "CreditsScene")
+        {
+            menuAudio.Play();
+        }
     }
 
     public void PlayAudio()
