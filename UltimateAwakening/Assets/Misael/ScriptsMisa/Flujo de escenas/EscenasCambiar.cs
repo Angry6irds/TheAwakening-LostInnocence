@@ -38,22 +38,22 @@ public class EscenasCambiar : MonoBehaviour
     public void CambiarEscena2()
     {
         //StartCoroutine(Delay());
-        SceneManager.LoadScene("Misael2");
+        SceneManager.LoadScene("LilyPov2");
     }
     public void CambiarEscena3()
     {
         //StartCoroutine(Delay());
-        SceneManager.LoadScene("Misael3");
+        SceneManager.LoadScene("LilyPov3");
     }
     public void CambiarEscena4()
     {
         //StartCoroutine(Delay());
-        SceneManager.LoadScene("Misael4");
+        SceneManager.LoadScene("LilyPov4");
     }
     public void CambiarEscena5()
     {
         //StartCoroutine(Delay());
-        SceneManager.LoadScene("Misael5");
+        SceneManager.LoadScene("LilyPov5");
     }
 
     /*IEnumerator Delay()
