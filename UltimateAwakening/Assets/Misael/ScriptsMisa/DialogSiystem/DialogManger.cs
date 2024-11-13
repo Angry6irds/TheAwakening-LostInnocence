@@ -16,10 +16,12 @@ public class DialogManger : MonoBehaviour
 
     public bool IsDialogInProgress { get; private set; } = false;
 
+    private SaltarPanelOpciones saltarPanelOpciones;
     private void Awake()
     {
         Instance = this;
         dialogueUI.HideDialogBox();
+        saltarPanelOpciones = FindObjectOfType<SaltarPanelOpciones>();
     }
 
     public void StartDialogue(DialogueRound dialogue)
@@ -54,7 +56,14 @@ public class DialogManger : MonoBehaviour
         dialogueUI.HideDialogBox();
         IsDialogInProgress = false;
 
-        OptionsManager.Instance.ActivarPanel();
+        if (saltarPanelOpciones != null)
+        {
+            saltarPanelOpciones.OnDialogEnd();
+        }
+        else
+        {
+            Debug.LogWarning("DialogFlowController no encontrado en la escena.");
+        }
     }
 
     private IEnumerator TypeSentence(DialogueTurn dialogTurn)

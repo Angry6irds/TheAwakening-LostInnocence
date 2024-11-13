@@ -10,19 +10,19 @@ public class OptionsManager : MonoBehaviour
     public GameObject panelOpt;
     public static OptionsManager Instance { get; private set; }
 
-     /*private void Awake()
+     private void Awake()
       {
           //panelOpt.SetActive(false);
-          if (OptionsManager.Instance == null)
+          if (Instance == null)
           {
-              OptionsManager.Instance = this;
-              DontDestroyOnLoad(this.gameObject);
+              Instance = this;
+             
           }
           else 
           {
               Destroy(gameObject);            
           }
-      }*/
+      }
 
     private int Index;
     void Start()
