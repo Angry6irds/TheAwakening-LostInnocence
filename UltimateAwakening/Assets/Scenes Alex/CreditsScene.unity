@@ -581,8 +581,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 200, y: -35.323887}
-  m_SizeDelta: {x: 400, y: 396.5962}
+  m_AnchoredPosition: {x: 200, y: -0.000047684}
+  m_SizeDelta: {x: 400, y: 450}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &264895331
 MonoBehaviour:
@@ -1270,7 +1270,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 200, y: -25.6717}
+  m_AnchoredPosition: {x: 200, y: -17.048}
   m_SizeDelta: {x: 400, y: 415.9046}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &395858108
@@ -1345,7 +1345,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -181.54, y: -58.6632}
+  m_AnchoredPosition: {x: -181.54, y: -50.043}
   m_SizeDelta: {x: 436.92, y: 349.9136}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &446357838
@@ -1499,8 +1499,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -219.24991, y: 35}
-  m_SizeDelta: {x: 328.4311, y: 40.4012}
+  m_AnchoredPosition: {x: -195.10971, y: 35}
+  m_SizeDelta: {x: 376.7115, y: 40.4012}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &532642425
 MonoBehaviour:
@@ -1535,7 +1535,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: 'Software e Innovacion:'
+  m_Text: 'Animacion y Transiciones:'
 --- !u!222 &532642426
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -1631,8 +1631,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.0000038147, y: -153}
-  m_SizeDelta: {x: 334.4087, y: 52.347}
+  m_AnchoredPosition: {x: 29.545, y: -143.35}
+  m_SizeDelta: {x: 367.5, y: 52.347}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &641752501
 MonoBehaviour:
@@ -1667,7 +1667,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Por Definir
+  m_Text: Eduardo Guerrero
 --- !u!222 &641752502
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -1943,8 +1943,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.0000038147, y: -91}
-  m_SizeDelta: {x: 334.4087, y: 52.347}
+  m_AnchoredPosition: {x: 14, y: -91.003}
+  m_SizeDelta: {x: 210.5117, y: 52.347}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &751649293
 MonoBehaviour:
@@ -1979,7 +1979,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: 'Pruebas y Control de Calidad:'
+  m_Text: 'Game Tester:'
 --- !u!222 &751649294
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -2180,7 +2180,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -158.46, y: -21.765}
+  m_AnchoredPosition: {x: -158.46, y: -13.142}
   m_SizeDelta: {x: 316.9196, y: 423.7164}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &948633909
@@ -4104,7 +4104,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: 'Software e Innovacion:'
+  m_Text: 'Lead Programer:'
 --- !u!222 &1833147163
 CanvasRenderer:
   m_ObjectHideFlags: 0
