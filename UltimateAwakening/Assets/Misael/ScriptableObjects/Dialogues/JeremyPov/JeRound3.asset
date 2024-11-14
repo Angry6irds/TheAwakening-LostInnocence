@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01b584f805d8ca541b0e5b060eef85f4, type: 3}
+  m_Name: JeRound3
+  m_EditorClassIdentifier: 
+  dialogueTurnsList:
+  - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
+    dialogueLine: "(Solo veo escombros a mi alrededor, no puedo volver en el tiempo
+      por m\xE1s que quiera, y ahora mi nueva realidad y vida es\u2026\xBF\xE9sto?)"
+    Person1: {fileID: 21300000, guid: 0d2ad052016b9c44296ad11aa5e4353b, type: 3}
+    Person2: {fileID: 21300000, guid: 9bbfe8e8d41492b4dbcc298ff0a0b37b, type: 3}
+  - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
+    dialogueLine: "V\xE1monos"
+    Person1: {fileID: 21300000, guid: 7984f644e8b2aaf4aa4ae9241f3cb698, type: 3}
+    Person2: {fileID: 21300000, guid: 90388dd9476200b479735feeebfb63d2, type: 3}
+  - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
+    dialogueLine: "\xBFPuedo tomar tu mano?\r\n"
+    Person1: {fileID: 21300000, guid: 33277712e946e8e4d957e30ffc0112e9, type: 3}
+    Person2: {fileID: 21300000, guid: 0d2ad052016b9c44296ad11aa5e4353b, type: 3}
+  - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
+    dialogueLine: No
+    Person1: {fileID: 21300000, guid: 7984f644e8b2aaf4aa4ae9241f3cb698, type: 3}
+    Person2: {fileID: 21300000, guid: 90388dd9476200b479735feeebfb63d2, type: 3}
+  - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
+    dialogueLine: "Ya me cans\xE9\u2026\xBFPodemos descansar un rato?\r\n"
+    Person1: {fileID: 21300000, guid: 15aa9bc3121af9b49b46e4e41b7da14d, type: 3}
+    Person2: {fileID: 21300000, guid: 7984f644e8b2aaf4aa4ae9241f3cb698, type: 3}
+  - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
+    dialogueLine: "\xBFQue no entiendes? \xA1Camina!\r\n"
+    Person1: {fileID: 21300000, guid: d25c1a80482c9df4f9bdd875e751d3c5, type: 3}
+    Person2: {fileID: 21300000, guid: 9bbfe8e8d41492b4dbcc298ff0a0b37b, type: 3}
+  - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
+    dialogueLine: "Ahora s\xE9 lo que tengo que hacer.\r\n(Por m\xE1s que lo odie
+      y lo deteste, debo de cuidar de ella de ahora en adelante.\r\nSin importar
+      lo que pase\u2026)\r\n"
+    Person1: {fileID: 21300000, guid: 877c806b7d0ea79428060444e96c25b8, type: 3}
+    Person2: {fileID: 21300000, guid: 15aa9bc3121af9b49b46e4e41b7da14d, type: 3}
+  - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
+    dialogueLine: " Buenas noches. Disculpe, \xBFtendr\xE1 un poco de comida que
+      pudiera darnos? "
+    Person1: {fileID: 21300000, guid: 5bc487ba39527c041a69f05af1b5f414, type: 3}
+    Person2: {fileID: 21300000, guid: 33277712e946e8e4d957e30ffc0112e9, type: 3}
+  - <Character>k__BackingField: {fileID: 11400000, guid: 7e4dd5736fa525e45b58e23856c82381, type: 2}
+    dialogueLine: "Ah\u2026no. Lo siento ni\xF1o. No puedo darte de mi pan.\r\n"
+    Person1: {fileID: 21300000, guid: 9bbfe8e8d41492b4dbcc298ff0a0b37b, type: 3}
+    Person2: {fileID: 21300000, guid: f25ebfbbdaa560b4aae061cf1224d82e, type: 3}
