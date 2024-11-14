@@ -746,6 +746,7 @@ GameObject:
   - component: {fileID: 329913866}
   - component: {fileID: 329913868}
   - component: {fileID: 329913867}
+  - component: {fileID: 329913869}
   m_Layer: 5
   m_Name: Image
   m_TagString: Untagged
@@ -810,6 +811,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 329913865}
   m_CullTransparentMesh: 1
+--- !u!225 &329913869
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 329913865}
+  m_Enabled: 1
+  m_Alpha: 0
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &338776184
 GameObject:
   m_ObjectHideFlags: 0
@@ -997,7 +1010,7 @@ MonoBehaviour:
   - {fileID: 386915183}
   panelDisplayDuration: 6
   finalPanel: {fileID: 1436429333}
-  finalPanelDuration: 13
+  finalPanelDuration: 17
 --- !u!1 &384608232
 GameObject:
   m_ObjectHideFlags: 0
@@ -4382,6 +4395,7 @@ GameObject:
   - component: {fileID: 1967252406}
   - component: {fileID: 1967252408}
   - component: {fileID: 1967252407}
+  - component: {fileID: 1967252409}
   m_Layer: 5
   m_Name: Text (Legacy)
   m_TagString: Untagged
@@ -4450,6 +4464,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1967252405}
   m_CullTransparentMesh: 1
+--- !u!225 &1967252409
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1967252405}
+  m_Enabled: 1
+  m_Alpha: 0
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &2026114981
 GameObject:
   m_ObjectHideFlags: 0
