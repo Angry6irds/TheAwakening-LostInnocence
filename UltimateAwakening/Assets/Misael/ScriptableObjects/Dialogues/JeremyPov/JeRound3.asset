@@ -14,8 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   dialogueTurnsList:
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
-    dialogueLine: "(Solo veo escombros a mi alrededor, no puedo volver en el tiempo
-      por m\xE1s que quiera, y ahora mi nueva realidad y vida es\u2026\xBF\xE9sto?)"
+    dialogueLine: "\xBFQu\xE9 pas\xF3 con el orfanato\u2026 y mi Mam\xE1? No nos
+      fuimos por mucho tiempo, en verdad espero que mi madre est\xE9 bien, donde
+      quiera que est\xE9\u2026"
     Person1: {fileID: 21300000, guid: 0d2ad052016b9c44296ad11aa5e4353b, type: 3}
     Person2: {fileID: 21300000, guid: 9bbfe8e8d41492b4dbcc298ff0a0b37b, type: 3}
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
@@ -39,9 +40,8 @@ MonoBehaviour:
     Person1: {fileID: 21300000, guid: d25c1a80482c9df4f9bdd875e751d3c5, type: 3}
     Person2: {fileID: 21300000, guid: 9bbfe8e8d41492b4dbcc298ff0a0b37b, type: 3}
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
-    dialogueLine: "Ahora s\xE9 lo que tengo que hacer.\r\n(Por m\xE1s que lo odie
-      y lo deteste, debo de cuidar de ella de ahora en adelante.\r\nSin importar
-      lo que pase\u2026)\r\n"
+    dialogueLine: "Por m\xE1s que la deteste, debo de cuidar de ella de ahora en
+      adelante, al menos hasta que encontremos a mi mam\xE1\u2026 \r\n"
     Person1: {fileID: 21300000, guid: 877c806b7d0ea79428060444e96c25b8, type: 3}
     Person2: {fileID: 21300000, guid: 15aa9bc3121af9b49b46e4e41b7da14d, type: 3}
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}

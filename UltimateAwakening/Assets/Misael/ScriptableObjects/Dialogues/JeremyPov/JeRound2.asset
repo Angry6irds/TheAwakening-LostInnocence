@@ -38,6 +38,6 @@ MonoBehaviour:
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "(Estamos completamente solos, no tenemos a nadie m\xE1s y s\xF3lo
       podemos sobrevivir por nuestra propia cuenta.\r\nY \xE9sa, es nuestra nueva
-      realidad.)\r\n"
+      realidad...demonios, \xBFD\xF3nde est\xE1 mam\xE1?)\r\n"
     Person1: {fileID: 21300000, guid: d25c1a80482c9df4f9bdd875e751d3c5, type: 3}
     Person2: {fileID: 21300000, guid: 15aa9bc3121af9b49b46e4e41b7da14d, type: 3}
