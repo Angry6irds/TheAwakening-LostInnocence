@@ -18,13 +18,13 @@ MonoBehaviour:
       y los dem\xE1s ni\xF1os no est\xE1n aqu\xED, y conociendo a mi madre, ella
       no se ir\xEDa sin antes asegurarse de que estemos bien, ni aunque estuviera
       enojada conmigo\u2026\r\n\r\n"
-    Person1: {fileID: 0}
-    Person2: {fileID: 0}
+    Person1: {fileID: 21300000, guid: 2ef574d7711723140a930d618e3e7a55, type: 3}
+    Person2: {fileID: 21300000, guid: 33277712e946e8e4d957e30ffc0112e9, type: 3}
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "\xBFQui\xE9n eres?"
     Person1: {fileID: 0}
-    Person2: {fileID: 0}
+    Person2: {fileID: 21300000, guid: 90388dd9476200b479735feeebfb63d2, type: 3}
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "Mierda\u2026\r\n"
     Person1: {fileID: 0}
-    Person2: {fileID: 0}
+    Person2: {fileID: 21300000, guid: 90388dd9476200b479735feeebfb63d2, type: 3}

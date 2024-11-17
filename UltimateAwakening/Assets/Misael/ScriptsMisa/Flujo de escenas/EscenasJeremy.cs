@@ -1,18 +1,47 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class EscenasJeremy : MonoBehaviour
 {
-    // Start is called before the first frame update
-    void Start()
+    public void EscenaAuido()
     {
-        
+        SceneManager.LoadScene("AudioController");
+    }
+    public void CambiarEscena1()
+    {
+        SceneManager.LoadScene("1JeremyPov");
     }
 
-    // Update is called once per frame
-    void Update()
+    public void CambiarEscena2()
     {
-        
+        //StartCoroutine(Delay());
+        SceneManager.LoadScene("2JeremyPov");
+    }
+    public void CambiarEscena3()
+    {
+        //StartCoroutine(Delay());
+        SceneManager.LoadScene("3JeremyPov");
+    }
+    public void CambiarEscena4()
+    {
+        //StartCoroutine(Delay());
+        SceneManager.LoadScene("4JeremyPov");
+    }
+    public void CambiarEscena5()
+    {
+        //StartCoroutine(Delay());
+        SceneManager.LoadScene("5JeremyPov");
+    }
+    public void CambiarEscena6()
+    {
+        //StartCoroutine(Delay());
+        SceneManager.LoadScene("6JeremyPov");
+    }
+    public void CambiarEscena7()
+    {
+        //StartCoroutine(Delay());
+        SceneManager.LoadScene("7JeremyPov");
     }
 }

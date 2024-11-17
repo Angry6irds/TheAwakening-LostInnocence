@@ -27,9 +27,3 @@ MonoBehaviour:
     dialogueLine: "\xBFPuedo al menos\u2026dormir a tu lado?\r\n\r\n"
     Person1: {fileID: 21300000, guid: 9bbfe8e8d41492b4dbcc298ff0a0b37b, type: 3}
     Person2: {fileID: 21300000, guid: 7984f644e8b2aaf4aa4ae9241f3cb698, type: 3}
-  - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
-    dialogueLine: "\xBF\xA1Qu\xE9 diablos pasa contigo?! \xA1\xA1Me asustaste!! \xBF\xA1Enloqueciste?!
-      \r\n\xA1Si est\xE1s haciendo \xE9sto para molestarme, deja de hacerlo! \xA1\xA1Estoy
-      harto!!\r\n"
-    Person1: {fileID: 21300000, guid: a5f99611efef4c948979eb79a20e4247, type: 3}
-    Person2: {fileID: 21300000, guid: 90388dd9476200b479735feeebfb63d2, type: 3}

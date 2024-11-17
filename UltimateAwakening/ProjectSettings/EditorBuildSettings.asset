@@ -24,6 +24,12 @@ EditorBuildSettings:
     path: Assets/Misael/scenasMisa/lILY/Lilypov5.unity
     guid: e86b8ea8d037e3245b47038fd2a7cfcb
   - enabled: 1
+    path: Assets/Misael/scenasMisa/JeremyPov/6JeremyPOV.unity
+    guid: 6135be61ca0ef0840bcc3b684f479936
+  - enabled: 1
+    path: Assets/Misael/scenasMisa/JeremyPov/7JeremyPov.unity
+    guid: ed01c2d728f9b0e43adb13cb19f21c86
+  - enabled: 1
     path: Assets/Misael/scenasMisa/JeremyPov/1JeremyPov.unity
     guid: cb90b0a241d814d429833072678357bc
   - enabled: 1

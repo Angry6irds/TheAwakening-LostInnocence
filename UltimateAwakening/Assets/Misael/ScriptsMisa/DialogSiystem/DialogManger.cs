@@ -33,7 +33,6 @@ public class DialogManger : MonoBehaviour
         }
         IsDialogInProgress = true;
         dialogueTurnsQueue = new Queue<DialogueTurn>(dialogue.DialogueTurnsList);
-        dialogueTurnsQueue.Dequeue();
         StartCoroutine(DialogueCoroutine());
     }
 
