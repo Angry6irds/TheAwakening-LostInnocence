@@ -5,18 +5,21 @@ using UnityEngine.SceneManagement;
 
 public class EscenasJeremy : MonoBehaviour
 {
+    
+
     public void EscenaAuido()
     {
         SceneManager.LoadScene("AudioController");
     }
     public void CambiarEscena1()
     {
+
         SceneManager.LoadScene("1JeremyPov");
     }
 
     public void CambiarEscena2()
     {
-        //StartCoroutine(Delay());
+       
         SceneManager.LoadScene("2JeremyPov");
     }
     public void CambiarEscena3()

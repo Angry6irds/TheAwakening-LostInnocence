@@ -10,6 +10,7 @@ public class Singleton : MonoBehaviour
         if (Singleton.Instance == null)
         {
             Singleton.Instance = this;
+           
             DontDestroyOnLoad(this.gameObject);
         }
         else

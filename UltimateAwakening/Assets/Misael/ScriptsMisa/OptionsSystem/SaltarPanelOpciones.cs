@@ -6,11 +6,20 @@ using UnityEngine.SceneManagement;
 public class SaltarPanelOpciones : MonoBehaviour
 {
     public bool skipOptionsPanel;
+    [SerializeField] private string nombreEscena;
+
     public void OnDialogEnd()
     {
         if (skipOptionsPanel)
-        {            
-            SceneManager.LoadScene("3JeremyPov"); 
+        {
+            if (!string.IsNullOrEmpty(nombreEscena))
+            {
+                SceneManager.LoadScene(nombreEscena);
+            }
+            else
+            {
+                Debug.LogError("El nombre de la escena no está configurado en SaltarPanelOpciones.");
+            }
         }
         else
         {
