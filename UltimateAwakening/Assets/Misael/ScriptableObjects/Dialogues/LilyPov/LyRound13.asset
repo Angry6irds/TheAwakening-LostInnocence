@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   dialogueTurnsList:
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
-    dialogueLine: ": \xBF\xA1Qu\xE9 diablos te pasa?! \xBF\xA1Enloqueciste?! \xA1\xA1Du\xE9rmete
+    dialogueLine: "\xBF\xA1Qu\xE9 diablos te pasa?! \xBF\xA1Enloqueciste?! \xA1\xA1Du\xE9rmete
       de una vez!!\r\n"
     Person1: {fileID: 0}
     Person2: {fileID: 0}
