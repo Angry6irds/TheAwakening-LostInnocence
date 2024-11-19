@@ -12,5 +12,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0be0d7fd7897fe41a87def8529ee1ee, type: 3}
   m_Name: Mama lily
   m_EditorClassIdentifier: 
-  characterName: '*?'
-  profilePhoto: {fileID: 21300000, guid: f64933c9efbf14d4fbbaf6700ceff976, type: 3}
+  characterName: Madre
