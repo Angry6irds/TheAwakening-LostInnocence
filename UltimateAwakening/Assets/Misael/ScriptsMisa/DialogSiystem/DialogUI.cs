@@ -12,6 +12,7 @@ public class DialogUI : MonoBehaviour
     [SerializeField] private Image Personaje2;
     [SerializeField] private TextMeshProUGUI characterName;
     [SerializeField] private TextMeshProUGUI dialogArea;
+    [SerializeField] private RectTransform posicionName;
 
     public void ShowDialogBox()
     {
