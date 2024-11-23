@@ -7,6 +7,7 @@ public class MainMenu1 : MonoBehaviour
 {
     public static MainMenu1 instance;
     public AudioSource menuAudio;
+    public float fadeDuration = 3f; 
 
     void Awake()
     {
@@ -24,30 +25,38 @@ public class MainMenu1 : MonoBehaviour
 
     void Start()
     {
-        if (menuAudio != null && !menuAudio.isPlaying)
+        if (menuAudio != null)
         {
+            menuAudio.volume = 0; 
             menuAudio.Play();
+            StartCoroutine(FadeInAudio());
         }
     }
 
     void Update()
     {
-        if (menuAudio == true && menuAudio.isPlaying && SceneManager.GetActiveScene().name == "CharacterSelectionScene")
+        if (menuAudio.isPlaying && SceneManager.GetActiveScene().name == "CharacterSelectionScene")
         {
             menuAudio.Stop();
         }
-        if (menuAudio == true && menuAudio.isPlaying && SceneManager.GetActiveScene().name == "CreditsScene")
+        if (menuAudio.isPlaying && SceneManager.GetActiveScene().name == "CreditsScene")
         {
             menuAudio.Stop();
         }
-        else if (menuAudio == false && menuAudio.isPlaying && SceneManager.GetActiveScene().name != "CharacterSelectionScene")
+    }
+
+    private IEnumerator FadeInAudio()
+    {
+        float elapsedTime = 0f;
+
+        while (elapsedTime < fadeDuration)
         {
-            menuAudio.Play();
+            elapsedTime += Time.deltaTime;
+            menuAudio.volume = Mathf.Clamp01(elapsedTime / fadeDuration); 
+            yield return null;
         }
-        else if (menuAudio == false && menuAudio.isPlaying && SceneManager.GetActiveScene().name != "CreditsScene")
-        {
-            menuAudio.Play();
-        }
+
+        menuAudio.volume = 1f; 
     }
 
     public void PlayAudio()
@@ -73,6 +82,7 @@ public class MainMenu1 : MonoBehaviour
             if (!menuAudio.isPlaying)
             {
                 menuAudio.Play();
+                StartCoroutine(FadeInAudio());
             }
         }
     }
