@@ -8,11 +8,21 @@ using UnityEngine.UI;
 public class DialogUI : MonoBehaviour
 {
     [SerializeField][Tooltip("Dialogo que se va amostrar en pantalla")] private RectTransform dialogBox;
+
+    [Header("Personaje 1")]
+    [SerializeField] private Image personaje1Cuadro;
+    [SerializeField] private TextMeshProUGUI personaje1Texto;
+
+    [Header("Personaje 2")]
+    [SerializeField] private Image personaje2Cuadro;
+    [SerializeField] private TextMeshProUGUI personaje2Texto;
+
     [SerializeField] private Image Personaje1;
     [SerializeField] private Image Personaje2;
     [SerializeField] private TextMeshProUGUI characterName;
     [SerializeField] private TextMeshProUGUI dialogArea;
-    [SerializeField] private RectTransform posicionName;
+
+
 
     public void ShowDialogBox()
     {
@@ -28,6 +38,13 @@ public class DialogUI : MonoBehaviour
     {
         if (character == null) return;
         characterName.text = character.Name;
+        character.ShowNameBox();
+    }
+
+    public void HideCharacterInfo(DialogueCharacterSO character)
+    {
+        if (character == null) return;
+        character.HideNameBox();
     }
 
     public void ClearDialogArea()
@@ -51,5 +68,30 @@ public class DialogUI : MonoBehaviour
     public void AppendToDialogArea(char letter)
     {
         dialogArea.text += letter;
+    }
+
+    public void ShowPerson1()
+    {
+        personaje1Cuadro.gameObject.SetActive(true);
+        personaje1Texto.gameObject.SetActive(true);
+    }
+
+    public void HidePerson1()
+    {
+        personaje1Cuadro.gameObject.SetActive(false);
+        personaje1Texto.gameObject.SetActive(false);
+    }
+
+    // Métodos para activar y desactivar Personaje 2
+    public void ShowPerson2()
+    {
+        personaje2Cuadro.gameObject.SetActive(true);
+        personaje2Texto.gameObject.SetActive(true);
+    }
+
+    public void HidePerson2()
+    {
+        personaje2Cuadro.gameObject.SetActive(false);
+        personaje2Texto.gameObject.SetActive(false);
     }
 }

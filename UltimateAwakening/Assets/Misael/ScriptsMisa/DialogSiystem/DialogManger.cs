@@ -28,7 +28,7 @@ public class DialogManger : MonoBehaviour
     {   
         if (IsDialogInProgress)
         {
-            Debug.LogWarning($"Dialogue already in progress");
+            Debug.LogWarning($"Dialogo en proceso");
             return;
         }
         IsDialogInProgress = true;
@@ -39,9 +39,11 @@ public class DialogManger : MonoBehaviour
     private IEnumerator DialogueCoroutine()
     {
         dialogueUI.ShowDialogBox();
+
         while (dialogueTurnsQueue.Count > 0)
         {
             var CurrentTurn = dialogueTurnsQueue.Dequeue();
+            CurrentTurn.UpdateDialogueState(dialogueUI);
             dialogueUI.SetCharacterInfo(CurrentTurn.Character);
             dialogueUI.ClearDialogArea();
             dialogueUI.SetImage1(CurrentTurn.ImagePerson1);

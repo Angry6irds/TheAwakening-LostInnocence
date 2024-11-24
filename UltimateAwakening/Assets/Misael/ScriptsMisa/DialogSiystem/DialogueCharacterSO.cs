@@ -8,8 +8,25 @@ public class DialogueCharacterSO : ScriptableObject
 {
     [Header("Character Info")]
     [SerializeField] private string characterName;
-    [SerializeField] private Image cuadroNombre;
+    [SerializeField] private GameObject cuadroNombre;
+    [SerializeField] private bool isPerson1;
     public string Name => characterName;
-    public Sprite Cuadro => cuadroNombre.sprite;
+    public GameObject Cuadro => cuadroNombre;
 
+    public bool IsPerson1 => isPerson1;
+
+    public void ShowNameBox()
+    {
+        if (cuadroNombre != null)
+        {
+            cuadroNombre.SetActive(true);
+        }
+    }
+    public void HideNameBox()
+    {
+        if (cuadroNombre != null)
+        {
+            cuadroNombre.SetActive(false);
+        }
+    }
 }
