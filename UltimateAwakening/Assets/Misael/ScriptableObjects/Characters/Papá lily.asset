@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: "Pap\xE1 lily"
   m_EditorClassIdentifier: 
   characterName: ???
-  profilePhoto: {fileID: 21300000, guid: bd2af1970d49f6b4fb1d285b8258e5f4, type: 3}
+  cuadroNombre: {fileID: 2035905382890948486, guid: a4d7b31622559f44a9b8d2f35e389850, type: 3}

@@ -14,15 +14,35 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   dialogueTurnsList:
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
-    dialogueLine: "(No me gusta este lugar.\r\nEst\xE1 muy sucio y hace fr\xEDo\u2026
-      \r\nY est\xE1 muy solo\u2026)\r\n"
-    Person1: {fileID: 21300000, guid: 15aa9bc3121af9b49b46e4e41b7da14d, type: 3}
-    Person2: {fileID: 21300000, guid: 7001bec378b267c42b452b060e82b1cf, type: 3}
+    dialogueLine: "(Jeremy luce tan cansado, me alegra no ser la unica. Aunque\u2026\r\nNo
+      me gusta este lugar. Est\xE1 muy sucio y hace fr\xEDo\u2026 Y est\xE1 muy solo\u2026)\r\n"
+    isPerson1: 1
+    Person1: {fileID: 21300000, guid: 0d2ad052016b9c44296ad11aa5e4353b, type: 3}
+    Person2: {fileID: 21300000, guid: d78d57608e63fd14e919650066b2b2e4, type: 3}
+    personajeInvisible: 1
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
-    dialogueLine: " Jeremy\u2026\xBFJugar\xEDas conmigo?\r\n"
-    Person1: {fileID: 21300000, guid: 9bbfe8e8d41492b4dbcc298ff0a0b37b, type: 3}
-    Person2: {fileID: 21300000, guid: 877c806b7d0ea79428060444e96c25b8, type: 3}
+    dialogueLine: "(\xA1Ya s\xE9! \xA1Quiz\xE1s a Jeremy le alegrar\xE1 jugar un
+      poco! Espero que est\xE1 vez acepte\u2026)"
+    isPerson1: 1
+    Person1: {fileID: 21300000, guid: 0d2ad052016b9c44296ad11aa5e4353b, type: 3}
+    Person2: {fileID: 21300000, guid: 5cb2c2be7f26e1f41bbd3b9367dd13d1, type: 3}
+    personajeInvisible: 1
+  - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
+    dialogueLine: "Jeremy\u2026\xBFJugar\xEDas conmigo?\r\nPor lo menos para tener\u2026un
+      buen momento juntos\u2026\r\n"
+    isPerson1: 1
+    Person1: {fileID: 21300000, guid: 6f5af7c2528659b4697eeff2e9ba0387, type: 3}
+    Person2: {fileID: 21300000, guid: dc32f401de7d50c4e9f3596cabd0ad29, type: 3}
+    personajeInvisible: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "No voy a jugar\u2026 du\xE9rmete de una vez.\r\n"
+    isPerson1: 0
+    Person1: {fileID: 21300000, guid: 6cdb3ff30c551bf468812ee8fe666fb1, type: 3}
+    Person2: {fileID: 21300000, guid: d78d57608e63fd14e919650066b2b2e4, type: 3}
+    personajeInvisible: 0
+  - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
+    dialogueLine: "(Lo sab\xEDa \xBFPor qu\xE9 nunca quiere jugar conmigo?)\r\n"
+    isPerson1: 1
     Person1: {fileID: 21300000, guid: 0d2ad052016b9c44296ad11aa5e4353b, type: 3}
-    Person2: {fileID: 21300000, guid: a900af63d00f9824ebcfad4f3f9b5d1d, type: 3}
+    Person2: {fileID: 21300000, guid: 080845c2e71958144a010b83c0629f9d, type: 3}
+    personajeInvisible: 1

@@ -15,50 +15,78 @@ MonoBehaviour:
   dialogueTurnsList:
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "(\xBFQu\xE9\u2026? \xBFD\xF3nde estoy?)\r\n"
-    Person1: {fileID: 0}
-    Person2: {fileID: 21300000, guid: 7984f644e8b2aaf4aa4ae9241f3cb698, type: 3}
+    isPerson1: 1
+    Person1: {fileID: 21300000, guid: 5cb2c2be7f26e1f41bbd3b9367dd13d1, type: 3}
+    Person2: {fileID: 21300000, guid: d2b94de953ff77e4e8201bad6240614f, type: 3}
+    personajeInvisible: 1
   - <Character>k__BackingField: {fileID: 11400000, guid: 839186ab631a8ba49872107c2dfaccad, type: 2}
     dialogueLine: "Shhh\u2026No quieres perder \xE9ste juego. \xBFO s\xED?\r\n"
-    Person1: {fileID: 21300000, guid: 7984f644e8b2aaf4aa4ae9241f3cb698, type: 3}
-    Person2: {fileID: 0}
+    isPerson1: 0
+    Person1: {fileID: 21300000, guid: f25ebfbbdaa560b4aae061cf1224d82e, type: 3}
+    Person2: {fileID: 21300000, guid: d2b94de953ff77e4e8201bad6240614f, type: 3}
+    personajeInvisible: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "(\xBFUn juego? \xBFQu\xE9 juego?\r\n\xBFQu\xE9 est\xE1 haciendo?)\r\n"
+    isPerson1: 1
     Person1: {fileID: 0}
-    Person2: {fileID: 21300000, guid: e197baed25b0b9f498a1edf0a95130a3, type: 3}
+    Person2: {fileID: 21300000, guid: d2b94de953ff77e4e8201bad6240614f, type: 3}
+    personajeInvisible: 1
+  - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
+    dialogueLine: '(Es muy pesado, me duele.) '
+    isPerson1: 1
+    Person1: {fileID: 0}
+    Person2: {fileID: 21300000, guid: 080845c2e71958144a010b83c0629f9d, type: 3}
+    personajeInvisible: 1
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "No\u2026 Detente. No me hagas da\xF1o\u2026 \r\n"
-    Person1: {fileID: 0}
-    Person2: {fileID: 21300000, guid: d25c1a80482c9df4f9bdd875e751d3c5, type: 3}
+    isPerson1: 1
+    Person1: {fileID: 21300000, guid: 2ef574d7711723140a930d618e3e7a55, type: 3}
+    Person2: {fileID: 21300000, guid: 080845c2e71958144a010b83c0629f9d, type: 3}
+    personajeInvisible: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "(Alguien\u2026quien sea\u2026 \r\nPor favor ay\xFAdenme\u2026)\r\n"
+    isPerson1: 1
     Person1: {fileID: 21300000, guid: d25c1a80482c9df4f9bdd875e751d3c5, type: 3}
-    Person2: {fileID: 21300000, guid: d25c1a80482c9df4f9bdd875e751d3c5, type: 3}
+    Person2: {fileID: 21300000, guid: 080845c2e71958144a010b83c0629f9d, type: 3}
+    personajeInvisible: 1
   - <Character>k__BackingField: {fileID: 11400000, guid: 839186ab631a8ba49872107c2dfaccad, type: 2}
-    dialogueLine: "Har\xE9 lo que yo quiera, te guste o no. \xA1Porque s\xF3lo as\xED
-      logras entender que no eres m\xE1s que una molestia para nosotros y nuestras
-      vidas! \r\n"
-    Person1: {fileID: 21300000, guid: d25c1a80482c9df4f9bdd875e751d3c5, type: 3}
-    Person2: {fileID: 0}
+    dialogueLine: "Har\xE9 lo que yo quiera, te guste o no. \xA1Es el castigo por
+      ser una mala ni\xF1a, tu madre est\xE1 muy decepcionada de ti! \r\n\r\n"
+    isPerson1: 0
+    Person1: {fileID: 21300000, guid: 2ef574d7711723140a930d618e3e7a55, type: 3}
+    Person2: {fileID: 21300000, guid: d2b94de953ff77e4e8201bad6240614f, type: 3}
+    personajeInvisible: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
-    dialogueLine: "\xA1No! \xA1Ya basta, detente! \xA1Me duele pap\xE1!\r\n"
-    Person1: {fileID: 0}
-    Person2: {fileID: 21300000, guid: d25c1a80482c9df4f9bdd875e751d3c5, type: 3}
+    dialogueLine: "\xA1No! \xA1Ya basta, detente! \xA1Me duele pap\xE1! \xA1Me voy
+      a portar bien, te lo prometo!\r\n\r\n"
+    isPerson1: 1
+    Person1: {fileID: 21300000, guid: 2ef574d7711723140a930d618e3e7a55, type: 3}
+    Person2: {fileID: 21300000, guid: d2b94de953ff77e4e8201bad6240614f, type: 3}
+    personajeInvisible: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 839186ab631a8ba49872107c2dfaccad, type: 2}
-    dialogueLine: "\xA1C\xE1llate! \xA1Solo c\xE1llate un rato!\r\n"
+    dialogueLine: "\xA1C\xE1llate! \xA1Solo c\xE1llate un rato!  No tardar\xE9 mucho,
+      eres tan bonita, aunque muy desobediente\u2026\r\n\r\n"
+    isPerson1: 0
+    Person1: {fileID: 21300000, guid: 2ef574d7711723140a930d618e3e7a55, type: 3}
+    Person2: {fileID: 21300000, guid: 080845c2e71958144a010b83c0629f9d, type: 3}
+    personajeInvisible: 0
+  - <Character>k__BackingField: {fileID: 11400000, guid: 839186ab631a8ba49872107c2dfaccad, type: 2}
+    dialogueLine: "S\xED te quedas quieta te alimentar\xE9, s\xED? Deber\xE1s agradecerme
+      linda\u2026\r\n"
+    isPerson1: 0
+    Person1: {fileID: 21300000, guid: 2ef574d7711723140a930d618e3e7a55, type: 3}
+    Person2: {fileID: 21300000, guid: 080845c2e71958144a010b83c0629f9d, type: 3}
+    personajeInvisible: 0
+  - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
+    dialogueLine: "(Su\xE9ltame\u2026)\r\n"
+    isPerson1: 1
     Person1: {fileID: 0}
-    Person2: {fileID: 21300000, guid: d25c1a80482c9df4f9bdd875e751d3c5, type: 3}
+    Person2: {fileID: 21300000, guid: 080845c2e71958144a010b83c0629f9d, type: 3}
+    personajeInvisible: 1
   - <Character>k__BackingField: {fileID: 11400000, guid: 2f7d8bf8d4de8754b9a15d564e26d094, type: 2}
-    dialogueLine: "T\xFA\u2026\xA1maldita! estoy harta de ti\u2026no te soporto m\xE1s. 
-      \xA1\xA1Largo de aqu\xED!!\r\n\xA1\xA1Nunca has sido nada m\xE1s que solo una
-      carga y estr\xE9s para nosotros!!\r\n\r\n"
-    Person1: {fileID: 0}
-    Person2: {fileID: 21300000, guid: e197baed25b0b9f498a1edf0a95130a3, type: 3}
-  - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
-    dialogueLine: "(Pap\xE1 y mam\xE1\u2026son monstruos\u2026\r\n\xBFPorqu\xE9 no
-      me aman? \xBFPorqu\xE9 siempre son tan malos conmigo?)\r\n\r\n"
-    Person1: {fileID: 0}
-    Person2: {fileID: 21300000, guid: d25c1a80482c9df4f9bdd875e751d3c5, type: 3}
-  - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
-    dialogueLine: "(Alguien\u2026por favor\u2026ay\xFAdeme\u2026)\r\n"
-    Person1: {fileID: 0}
-    Person2: {fileID: 21300000, guid: d25c1a80482c9df4f9bdd875e751d3c5, type: 3}
+    dialogueLine: "\xA1\xA1\xA1MALDITA!!! \xA1\xBFC\xD3MO PUDISTE HACERME ESTO?! 
+      \xA1\xC9L ES M\xCDO, NO TUYO! \xA1\xA1\xA1LARGATE DE AQUI DE UNA VEZ!!!\r\n\r\n"
+    isPerson1: 0
+    Person1: {fileID: 21300000, guid: 08dc5421d4ca6ef4690d74e0cc014164, type: 3}
+    Person2: {fileID: 21300000, guid: 080845c2e71958144a010b83c0629f9d, type: 3}
+    personajeInvisible: 0
