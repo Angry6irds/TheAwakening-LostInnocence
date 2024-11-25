@@ -2509,8 +2509,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d6f12ed8df6c9a34e96629c221399512, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  skipOptionsPanel: 0
-  nombreEscena: 
+  skipOptionsPanel: 1
+  nombreEscena: Creditos
 --- !u!4 &1397448219
 Transform:
   m_ObjectHideFlags: 0
