@@ -2722,7 +2722,7 @@ MonoBehaviour:
   m_UiScaleMode: 0
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
@@ -2751,7 +2751,7 @@ Canvas:
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_TargetDisplay: 0
 --- !u!224 &1665659048
 RectTransform:
@@ -2955,7 +2955,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   skipOptionsPanel: 1
-  nombreEscena: LilyPov4.5
+  nombreEscena: LyliPov4.5
 --- !u!4 &1818325854
 Transform:
   m_ObjectHideFlags: 0
@@ -3464,6 +3464,6 @@ SceneRoots:
   - {fileID: 235516214}
   - {fileID: 1390680938}
   - {fileID: 614364372}
+  - {fileID: 1665659048}
   - {fileID: 1763386611}
   - {fileID: 275700116}
-  - {fileID: 1665659048}

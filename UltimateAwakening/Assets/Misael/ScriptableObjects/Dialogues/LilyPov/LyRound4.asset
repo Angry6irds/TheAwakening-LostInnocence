@@ -41,7 +41,7 @@ MonoBehaviour:
     personajeInvisible: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "(Jeremy ten\xEDa raz\xF3n, solo hay rocas y madera aqu\xED\u2026
-      oh?)\r\n"
+      oh)\r\n"
     isPerson1: 1
     Person1: {fileID: 21300000, guid: e197baed25b0b9f498a1edf0a95130a3, type: 3}
     Person2: {fileID: 21300000, guid: 080845c2e71958144a010b83c0629f9d, type: 3}

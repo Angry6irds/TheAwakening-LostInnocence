@@ -3310,7 +3310,7 @@ MonoBehaviour:
   m_UiScaleMode: 0
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
@@ -3339,7 +3339,7 @@ Canvas:
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_TargetDisplay: 0
 --- !u!224 &2058712994
 RectTransform:
@@ -3459,7 +3459,6 @@ SceneRoots:
   m_Roots:
   - {fileID: 541074365}
   - {fileID: 1296144770}
-  - {fileID: 117679529}
   - {fileID: 496022555}
   - {fileID: 4753222}
   - {fileID: 416054084}
@@ -3467,3 +3466,4 @@ SceneRoots:
   - {fileID: 984940085}
   - {fileID: 197631}
   - {fileID: 2058712994}
+  - {fileID: 117679529}

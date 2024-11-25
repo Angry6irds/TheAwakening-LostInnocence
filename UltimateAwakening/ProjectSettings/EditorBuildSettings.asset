@@ -5,7 +5,7 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 2cda990e2423bbf4892e6590ba056729
   - enabled: 1
@@ -50,6 +50,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Misael/scenasMisa/lILY/LyliPov13.unity
     guid: c73db4da4366bdc4bab67488f55f00ca
+  - enabled: 1
+    path: Assets/Misael/scenasMisa/lILY/LyliPov14.unity
+    guid: 08891708ad49b794dbcfc5930dafb1b1
+  - enabled: 1
+    path: Assets/Misael/scenasMisa/lILY/LyliPov15.unity
+    guid: 7f879dd08cd8dcf4682b1d61a2a654b0
   - enabled: 1
     path: Assets/Misael/scenasMisa/JeremyPov/6JeremyPOV.unity
     guid: 6135be61ca0ef0840bcc3b684f479936

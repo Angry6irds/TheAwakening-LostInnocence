@@ -77,11 +77,11 @@ public class EscenasLily : MonoBehaviour
     public void CambiarEscena14()
     {
         //StartCoroutine(Delay());
-        SceneManager.LoadScene("LilyPov14");
+        SceneManager.LoadScene("LyliPov14");
     }
     public void CambiarEscena15()
     {
         //StartCoroutine(Delay());
-        SceneManager.LoadScene("LilyPov15");
+        SceneManager.LoadScene("LyliPov15");
     }
 }
