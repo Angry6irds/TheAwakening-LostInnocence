@@ -1049,7 +1049,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 170.77034, y: 15.441369, z: -335.73822, w: -68.07802}
+  m_margin: {x: 127.295555, y: 15.441369, z: -347.33142, w: -76.77298}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -1271,7 +1271,7 @@ GameObject:
   m_Component:
   - component: {fileID: 753986021}
   m_Layer: 0
-  m_Name: PersonajeName1
+  m_Name: PersonajeName2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1359,7 +1359,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: dc32f401de7d50c4e9f3596cabd0ad29, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 080845c2e71958144a010b83c0629f9d, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1496,6 +1496,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   dialogueUI: {fileID: 1539848944}
+  dialogueTurn:
+    <Character>k__BackingField: {fileID: 0}
+    dialogueLine: 
+    isPerson1: 0
+    Person1: {fileID: 0}
+    Person2: {fileID: 0}
   typingSpeed: 0.05
   typingAudioSource: {fileID: 889884750}
 --- !u!4 &889884752
@@ -2244,7 +2250,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1318638214}
   m_Layer: 0
-  m_Name: PersonajeName1 (1)
+  m_Name: PersonajeName1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2404,7 +2410,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: cf75fdfc90aef86448d4a3c78f32f218, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 4cea0e025d08b3e48867cf8bfd04a48d, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -2425,7 +2431,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -0.0254, y: -0.0337, z: 0}
-  m_LocalScale: {x: 1.118601, y: 1.1275175, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -2926,11 +2932,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   dialogBox: {fileID: 1539848945}
+  personaje1Cuadro: {fileID: 312166935}
+  personaje1Texto: {fileID: 1291229036}
+  personaje2Cuadro: {fileID: 1685310623}
+  personaje2Texto: {fileID: 482760107}
   Personaje1: {fileID: 1893483226}
   Personaje2: {fileID: 765457007}
   characterName: {fileID: 482760107}
   dialogArea: {fileID: 604985223}
-  posicionName: {fileID: 0}
 --- !u!224 &1539848945
 RectTransform:
   m_ObjectHideFlags: 0
@@ -3604,7 +3613,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 1df460a2d4ac77b4b8cacbc977243098, type: 3}
+  m_Sprite: {fileID: 21300000, guid: ea7b52346dafabe42b7e08eed5fbda68, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -3638,8 +3647,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 300.9, y: 13.5238}
-  m_SizeDelta: {x: 206.4985, y: 223.516}
+  m_AnchoredPosition: {x: 301.6, y: 18.8}
+  m_SizeDelta: {x: 187.5071, y: 231.1732}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:

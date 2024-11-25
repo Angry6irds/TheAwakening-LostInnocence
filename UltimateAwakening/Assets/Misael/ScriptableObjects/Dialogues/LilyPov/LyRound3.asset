@@ -15,13 +15,19 @@ MonoBehaviour:
   dialogueTurnsList:
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "De acuerdo\u2026pero que sea r\xE1pido.\r\n"
-    Person1: {fileID: 21300000, guid: d374c7a04edba834e89a0b28d5042177, type: 3}
-    Person2: {fileID: 21300000, guid: 9bbfe8e8d41492b4dbcc298ff0a0b37b, type: 3}
+    isPerson1: 0
+    Person1: {fileID: 21300000, guid: b738313eca11bca4a81ddd58df493c42, type: 3}
+    Person2: {fileID: 21300000, guid: 5cb2c2be7f26e1f41bbd3b9367dd13d1, type: 3}
+    personajeInvisible: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "No pienses que lo hago por ti, s\xF3lo quiero que te calles.\r\n\r\n"
-    Person1: {fileID: 21300000, guid: 0d2ad052016b9c44296ad11aa5e4353b, type: 3}
-    Person2: {fileID: 21300000, guid: 33277712e946e8e4d957e30ffc0112e9, type: 3}
+    isPerson1: 0
+    Person1: {fileID: 21300000, guid: 6cdb3ff30c551bf468812ee8fe666fb1, type: 3}
+    Person2: {fileID: 21300000, guid: dc32f401de7d50c4e9f3596cabd0ad29, type: 3}
+    personajeInvisible: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: " Est\xE1 bien\u2026"
-    Person1: {fileID: 21300000, guid: 9bbfe8e8d41492b4dbcc298ff0a0b37b, type: 3}
-    Person2: {fileID: 21300000, guid: 7984f644e8b2aaf4aa4ae9241f3cb698, type: 3}
+    isPerson1: 1
+    Person1: {fileID: 21300000, guid: 6cdb3ff30c551bf468812ee8fe666fb1, type: 3}
+    Person2: {fileID: 21300000, guid: 5cb2c2be7f26e1f41bbd3b9367dd13d1, type: 3}
+    personajeInvisible: 0

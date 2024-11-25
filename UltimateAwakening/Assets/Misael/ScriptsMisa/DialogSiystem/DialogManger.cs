@@ -9,6 +9,7 @@ using Unity.VisualScripting;
 public class DialogManger : MonoBehaviour
 {
     [SerializeField] private DialogUI dialogueUI;
+    [SerializeField] private DialogueTurn dialogueTurn;
     [SerializeField] private float typingSpeed = 0.03f;
     [SerializeField] private AudioSource typingAudioSource;
     public static DialogManger Instance { get; private set; }
@@ -43,8 +44,27 @@ public class DialogManger : MonoBehaviour
         while (dialogueTurnsQueue.Count > 0)
         {
             var CurrentTurn = dialogueTurnsQueue.Dequeue();
-            CurrentTurn.UpdateDialogueState(dialogueUI);
-            dialogueUI.SetCharacterInfo(CurrentTurn.Character);
+            if (CurrentTurn.IsPerson1)
+            {
+                dialogueUI.SetCharacterInfo1(CurrentTurn.Character);
+                dialogueUI.SetPersonaje2Opacity(1f);
+
+                if (CurrentTurn.PersonajeInvisible)
+                    dialogueUI.SetPersonaje1Opacity(0f);
+                else
+                    dialogueUI.SetPersonaje1Opacity(0.5f);
+
+            }
+            else
+            {
+                dialogueUI.SetCharacterInfo2(CurrentTurn.Character);
+                dialogueUI.SetPersonaje1Opacity(1f);
+
+                if (CurrentTurn.PersonajeInvisible)
+                    dialogueUI.SetPersonaje2Opacity(0f);
+                else
+                    dialogueUI.SetPersonaje2Opacity(0.5f);
+            }
             dialogueUI.ClearDialogArea();
             dialogueUI.SetImage1(CurrentTurn.ImagePerson1);
             dialogueUI.SetImage2(CurrentTurn.ImagePerson2);
@@ -80,5 +100,5 @@ public class DialogManger : MonoBehaviour
         }
     }
 
-   
+    
 }

@@ -13,7 +13,16 @@ MonoBehaviour:
   m_Name: LyRound5
   m_EditorClassIdentifier: 
   dialogueTurnsList:
+  - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
+    dialogueLine: "(Me alegra mucho que sigan intactas a pesar del derrumbe, mami
+      debio cuidarlas bien\u2026 Son tan bonitas.)\r\n"
+    isPerson1: 1
+    Person1: {fileID: 21300000, guid: 0d2ad052016b9c44296ad11aa5e4353b, type: 3}
+    Person2: {fileID: 21300000, guid: 5cb2c2be7f26e1f41bbd3b9367dd13d1, type: 3}
+    personajeInvisible: 1
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "V\xE1monos.\r\n"
-    Person1: {fileID: 21300000, guid: 0d2ad052016b9c44296ad11aa5e4353b, type: 3}
-    Person2: {fileID: 21300000, guid: 33277712e946e8e4d957e30ffc0112e9, type: 3}
+    isPerson1: 0
+    Person1: {fileID: 21300000, guid: 6cdb3ff30c551bf468812ee8fe666fb1, type: 3}
+    Person2: {fileID: 21300000, guid: dc32f401de7d50c4e9f3596cabd0ad29, type: 3}
+    personajeInvisible: 0

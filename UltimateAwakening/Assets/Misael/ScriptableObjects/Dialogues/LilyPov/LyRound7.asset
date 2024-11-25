@@ -15,5 +15,13 @@ MonoBehaviour:
   dialogueTurnsList:
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "\xBF\xA1Que no entiendes?! \xA1Camina!\r\n"
-    Person1: {fileID: 21300000, guid: d25c1a80482c9df4f9bdd875e751d3c5, type: 3}
-    Person2: {fileID: 21300000, guid: a900af63d00f9824ebcfad4f3f9b5d1d, type: 3}
+    isPerson1: 0
+    Person1: {fileID: 21300000, guid: b738313eca11bca4a81ddd58df493c42, type: 3}
+    Person2: {fileID: 21300000, guid: d78d57608e63fd14e919650066b2b2e4, type: 3}
+    personajeInvisible: 0
+  - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
+    dialogueLine: Lo siento...
+    isPerson1: 1
+    Person1: {fileID: 21300000, guid: 6cdb3ff30c551bf468812ee8fe666fb1, type: 3}
+    Person2: {fileID: 21300000, guid: dc32f401de7d50c4e9f3596cabd0ad29, type: 3}
+    personajeInvisible: 0

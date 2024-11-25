@@ -2,11 +2,13 @@ using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using UnityEngine.TextCore.Text;
 using UnityEngine.UI;
 
 
 public class DialogUI : MonoBehaviour
 {
+
     [SerializeField][Tooltip("Dialogo que se va amostrar en pantalla")] private RectTransform dialogBox;
 
     [Header("Personaje 1")]
@@ -34,18 +36,26 @@ public class DialogUI : MonoBehaviour
         dialogBox.gameObject.SetActive(false);
     }
 
-    public void SetCharacterInfo(DialogueCharacterSO character)
+    public void SetCharacterInfo1(DialogueCharacterSO character)
     {
         if (character == null) return;
-        characterName.text = character.Name;
-        character.ShowNameBox();
+        HidePerson2();
+        ShowPerson1();
+        personaje1Texto.text = character.Name;
+    }
+    public void SetCharacterInfo2(DialogueCharacterSO character)
+    {
+        if (character == null) return;
+        HidePerson1();
+        ShowPerson2();
+        personaje2Texto.text = character.Name;
     }
 
     public void HideCharacterInfo(DialogueCharacterSO character)
     {
         if (character == null) return;
-        character.HideNameBox();
     }
+    
 
     public void ClearDialogArea()
     {
@@ -94,4 +104,24 @@ public class DialogUI : MonoBehaviour
         personaje2Cuadro.gameObject.SetActive(false);
         personaje2Texto.gameObject.SetActive(false);
     }
+
+    public void SetPersonaje1Opacity(float alpha)
+    {
+        SetImageOpacity(Personaje1, alpha);
+    }
+
+    public void SetPersonaje2Opacity(float alpha)
+    {
+        SetImageOpacity(Personaje2, alpha);
+    }
+
+    public void SetImageOpacity(Image image, float alpha)
+    {
+        if (image == null) return;
+
+        Color color = image.color;
+        color.a = Mathf.Clamp01(alpha);
+        image.color = color;
+    }
+
 }

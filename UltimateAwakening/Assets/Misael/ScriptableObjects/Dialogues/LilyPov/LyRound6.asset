@@ -17,24 +17,46 @@ MonoBehaviour:
     dialogueLine: 'No. Andando.
 
 '
-    Person1: {fileID: 21300000, guid: d25c1a80482c9df4f9bdd875e751d3c5, type: 3}
-    Person2: {fileID: 21300000, guid: a900af63d00f9824ebcfad4f3f9b5d1d, type: 3}
+    isPerson1: 0
+    Person1: {fileID: 21300000, guid: 32b6c501f8bd6d049b67f85cc14d3271, type: 3}
+    Person2: {fileID: 21300000, guid: dc32f401de7d50c4e9f3596cabd0ad29, type: 3}
+    personajeInvisible: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
-    dialogueLine: "(Tengo miedo. Nuestro hogar y a quienes amaba ya no est\xE1n.\r\n\xBFA
-      d\xF3nde iremos? \xBFQu\xE9 ser\xE1 de nosotros?)\r"
+    dialogueLine: Bueno...
+    isPerson1: 1
+    Person1: {fileID: 21300000, guid: 6f5af7c2528659b4697eeff2e9ba0387, type: 3}
+    Person2: {fileID: 21300000, guid: d78d57608e63fd14e919650066b2b2e4, type: 3}
+    personajeInvisible: 0
+  - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
+    dialogueLine: "(Tengo miedo. Mis amigos ya no est\xE1n y mami tampoco, \xBFestar\xE1n
+      bien? \xBFpor qu\xE9 no nos esperaron?)\r\n\r"
+    isPerson1: 1
     Person1: {fileID: 21300000, guid: 15aa9bc3121af9b49b46e4e41b7da14d, type: 3}
-    Person2: {fileID: 21300000, guid: 7984f644e8b2aaf4aa4ae9241f3cb698, type: 3}
+    Person2: {fileID: 21300000, guid: 080845c2e71958144a010b83c0629f9d, type: 3}
+    personajeInvisible: 1
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
-    dialogueLine: "(\xBFPorqu\xE9?\r\n\xBFPorqu\xE9 las personas s\xF3lo nos miran
-      y no nos ayudan?\r\n\xBFPorqu\xE9 nos miran de \xE9sa manera?\r\nNos miran
-      como si fu\xE9ramos unos monstruos. )\r\n"
+    dialogueLine: "(\xBFPor qu\xE9 las personas s\xF3lo nos miran y no nos ayudan?\r\n\xBFPor
+      qu\xE9 nos miran de esa manera?\r\nNo somos monstruos.)\r\n"
+    isPerson1: 1
     Person1: {fileID: 21300000, guid: a900af63d00f9824ebcfad4f3f9b5d1d, type: 3}
-    Person2: {fileID: 21300000, guid: 7984f644e8b2aaf4aa4ae9241f3cb698, type: 3}
+    Person2: {fileID: 21300000, guid: d2b94de953ff77e4e8201bad6240614f, type: 3}
+    personajeInvisible: 1
+  - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
+    dialogueLine: "(Ya ha pasado mucho tiempo. Mami\u2026 \xBFd\xF3nde est\xE1s?
+      se hace de noche y tengo mucha hambre\u2026 )\r\n\r\n"
+    isPerson1: 1
+    Person1: {fileID: 21300000, guid: 7001bec378b267c42b452b060e82b1cf, type: 3}
+    Person2: {fileID: 21300000, guid: 080845c2e71958144a010b83c0629f9d, type: 3}
+    personajeInvisible: 1
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "Ya me cans\xE9\u2026\xBFPodemos descansar un rato?\r\n"
-    Person1: {fileID: 21300000, guid: 33277712e946e8e4d957e30ffc0112e9, type: 3}
-    Person2: {fileID: 21300000, guid: 0d2ad052016b9c44296ad11aa5e4353b, type: 3}
+    isPerson1: 1
+    Person1: {fileID: 21300000, guid: 6f5af7c2528659b4697eeff2e9ba0387, type: 3}
+    Person2: {fileID: 21300000, guid: a24674ee8bc2cbe4bb2b4be0cf790a12, type: 3}
+    personajeInvisible: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "No, tenemos que llegar a alg\xFAn lado.\r\n"
-    Person1: {fileID: 21300000, guid: 7001bec378b267c42b452b060e82b1cf, type: 3}
-    Person2: {fileID: 21300000, guid: a900af63d00f9824ebcfad4f3f9b5d1d, type: 3}
+    isPerson1: 0
+    Person1: {fileID: 21300000, guid: 6cdb3ff30c551bf468812ee8fe666fb1, type: 3}
+    Person2: {fileID: 21300000, guid: d78d57608e63fd14e919650066b2b2e4, type: 3}
+    personajeInvisible: 0
