@@ -61,4 +61,9 @@ public class PanelPausa : MonoBehaviour
         optionsPanel.SetActive(false);
         pausaPanel.SetActive(true);
     }
+
+    public void SalirAlMenu()
+    {
+        SceneManager.LoadScene("MainMenuScene");
+    }
 }

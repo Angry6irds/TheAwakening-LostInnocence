@@ -20,23 +20,23 @@ MonoBehaviour:
       enojada conmigo\u2026)\r\n"
     isPerson1: 1
     Person1: {fileID: 0}
-    Person2: {fileID: 0}
+    Person2: {fileID: 21300000, guid: 6cdb3ff30c551bf468812ee8fe666fb1, type: 3}
     personajeInvisible: 1
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "\xBFQui\xE9n eres?\r\n"
     isPerson1: 1
     Person1: {fileID: 0}
-    Person2: {fileID: 0}
+    Person2: {fileID: 21300000, guid: ea7b52346dafabe42b7e08eed5fbda68, type: 3}
     personajeInvisible: 1
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "\u2026!"
     isPerson1: 1
     Person1: {fileID: 0}
-    Person2: {fileID: 0}
+    Person2: {fileID: 21300000, guid: 6f5af7c2528659b4697eeff2e9ba0387, type: 3}
     personajeInvisible: 1
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "\xBFM-mam\xE1\u2026?"
     isPerson1: 1
     Person1: {fileID: 0}
-    Person2: {fileID: 0}
+    Person2: {fileID: 21300000, guid: ea7b52346dafabe42b7e08eed5fbda68, type: 3}
     personajeInvisible: 1
