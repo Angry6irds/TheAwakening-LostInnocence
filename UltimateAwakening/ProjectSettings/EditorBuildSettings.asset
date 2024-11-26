@@ -35,4 +35,10 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes Alex/CartasSceneJeremy.unity
     guid: 177d0d13a50be44579826e3acadd0da7
+  - enabled: 1
+    path: Assets/Scenes Alex/Lily Dream.unity
+    guid: f66a3dcca9bdd48898f609b98300712a
+  - enabled: 1
+    path: Assets/Scenes Alex/OptionAScene.unity
+    guid: 15f19037a42b94f40b5a5b0873527a41
   m_configObjects: {}
