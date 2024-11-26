@@ -3362,7 +3362,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0fe5c7ed6fc0987499a72dc4deb02ade, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  dialogue: {fileID: 11400000, guid: 739345674d2df3f4fb9ef310024d630b, type: 2}
+  dialogue: {fileID: 11400000, guid: 74e43286bd998714d8e1feb387165b54, type: 2}
 --- !u!4 &2069432438
 Transform:
   m_ObjectHideFlags: 0

@@ -14,17 +14,87 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   dialogueTurnsList:
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
-    dialogueLine: "Aqu\xED estamos de nuevo\u2026\r\nAlgo est\xE1 mal\u2026 Mam\xE1
-      y los dem\xE1s ni\xF1os no est\xE1n aqu\xED, y conociendo a mi madre, ella
-      no se ir\xEDa sin antes asegurarse de que estemos bien, ni aunque estuviera
-      enojada conmigo\u2026\r\n\r\n"
+    dialogueLine: " \xBFSolo fue un sue\xF1o? Me alegro tanto\u2026!\r\n"
+    isPerson1: 1
     Person1: {fileID: 21300000, guid: 2ef574d7711723140a930d618e3e7a55, type: 3}
     Person2: {fileID: 21300000, guid: 33277712e946e8e4d957e30ffc0112e9, type: 3}
+    personajeInvisible: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
-    dialogueLine: "\xBFQui\xE9n eres?"
+    dialogueLine: "\xA1Madre! \xBFD\xF3nde est\xE1s?, te estuve esperand\u2026"
+    isPerson1: 1
     Person1: {fileID: 0}
     Person2: {fileID: 21300000, guid: 90388dd9476200b479735feeebfb63d2, type: 3}
-  - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
-    dialogueLine: "Mierda\u2026\r\n"
+    personajeInvisible: 0
+  - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
+    dialogueLine: " \xA1Juguemos m\xE1s mam\xE1!\r\n"
+    isPerson1: 0
     Person1: {fileID: 0}
     Person2: {fileID: 21300000, guid: 90388dd9476200b479735feeebfb63d2, type: 3}
+    personajeInvisible: 0
+  - <Character>k__BackingField: {fileID: 11400000, guid: 2579ee315c59f7d4390baaf20cee6e3a, type: 2}
+    dialogueLine: "Tienes mucha energ\xEDa Lily\u2026"
+    isPerson1: 0
+    Person1: {fileID: 0}
+    Person2: {fileID: 21300000, guid: 90388dd9476200b479735feeebfb63d2, type: 3}
+    personajeInvisible: 0
+  - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
+    dialogueLine: "(\xBFM-mam\xE1\u2026?)"
+    isPerson1: 1
+    Person1: {fileID: 0}
+    Person2: {fileID: 21300000, guid: 90388dd9476200b479735feeebfb63d2, type: 3}
+    personajeInvisible: 1
+  - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
+    dialogueLine: "\xA1Mam\xE1 me duele!"
+    isPerson1: 0
+    Person1: {fileID: 0}
+    Person2: {fileID: 21300000, guid: 90388dd9476200b479735feeebfb63d2, type: 3}
+    personajeInvisible: 0
+  - <Character>k__BackingField: {fileID: 11400000, guid: 2579ee315c59f7d4390baaf20cee6e3a, type: 2}
+    dialogueLine: "Ya, ya Lily. Mam\xE1 est\xE1 aqu\xED para ti. "
+    isPerson1: 0
+    Person1: {fileID: 0}
+    Person2: {fileID: 21300000, guid: 90388dd9476200b479735feeebfb63d2, type: 3}
+    personajeInvisible: 0
+  - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
+    dialogueLine: "(Tch\u2026)\r\n\r\n"
+    isPerson1: 1
+    Person1: {fileID: 0}
+    Person2: {fileID: 21300000, guid: 90388dd9476200b479735feeebfb63d2, type: 3}
+    personajeInvisible: 1
+  - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
+    dialogueLine: "\r(D\xE9jala\u2026 ya no la atiendas m\xE1s\u2026\r\nS\xF3lo te
+      aparta m\xE1s de m\xED\u2026)\r\n"
+    isPerson1: 1
+    Person1: {fileID: 0}
+    Person2: {fileID: 21300000, guid: 90388dd9476200b479735feeebfb63d2, type: 3}
+    personajeInvisible: 1
+  - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
+    dialogueLine: "(M\xEDrame a m\xED\u2026 cuida de m\xED\u2026)\r\n\r\n"
+    isPerson1: 1
+    Person1: {fileID: 0}
+    Person2: {fileID: 21300000, guid: 90388dd9476200b479735feeebfb63d2, type: 3}
+    personajeInvisible: 1
+  - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
+    dialogueLine: "Qui\xE9reme a m\xED\u2026 "
+    isPerson1: 1
+    Person1: {fileID: 0}
+    Person2: {fileID: 21300000, guid: 90388dd9476200b479735feeebfb63d2, type: 3}
+    personajeInvisible: 1
+  - <Character>k__BackingField: {fileID: 11400000, guid: 4889972fd1e35274f80e518c99546591, type: 2}
+    dialogueLine: "Ella jam\xE1s\u2026  ?!... "
+    isPerson1: 0
+    Person1: {fileID: 0}
+    Person2: {fileID: 21300000, guid: 90388dd9476200b479735feeebfb63d2, type: 3}
+    personajeInvisible: 0
+  - <Character>k__BackingField: {fileID: 11400000, guid: 4889972fd1e35274f80e518c99546591, type: 2}
+    dialogueLine: "Ella jam\xE1s te am\xF3\u2026\r\n!!!..."
+    isPerson1: 0
+    Person1: {fileID: 0}
+    Person2: {fileID: 21300000, guid: 90388dd9476200b479735feeebfb63d2, type: 3}
+    personajeInvisible: 0
+  - <Character>k__BackingField: {fileID: 11400000, guid: 4889972fd1e35274f80e518c99546591, type: 2}
+    dialogueLine: "Ella jam\xE1s te am\xF3\u2026\r\n!!!..."
+    isPerson1: 0
+    Person1: {fileID: 0}
+    Person2: {fileID: 21300000, guid: 90388dd9476200b479735feeebfb63d2, type: 3}
+    personajeInvisible: 0
