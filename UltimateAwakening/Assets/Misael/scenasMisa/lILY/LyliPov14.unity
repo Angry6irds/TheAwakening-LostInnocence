@@ -2619,10 +2619,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
@@ -3460,10 +3460,10 @@ SceneRoots:
   - {fileID: 2119763033}
   - {fileID: 708276038}
   - {fileID: 2060913972}
-  - {fileID: 1893236684}
-  - {fileID: 1863925304}
   - {fileID: 1774907720}
   - {fileID: 1045466542}
   - {fileID: 945133496}
   - {fileID: 1586252842}
   - {fileID: 1995328488}
+  - {fileID: 1863925304}
+  - {fileID: 1893236684}
