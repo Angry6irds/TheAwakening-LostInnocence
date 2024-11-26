@@ -29,4 +29,10 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes Alex/CreditsScene.unity
     guid: 91cce301d24f14e0dae56e30433a8e11
+  - enabled: 1
+    path: Assets/Scenes Alex/CartasScene.unity
+    guid: b59380d4b316640cb960917fc167f1ea
+  - enabled: 1
+    path: Assets/Scenes Alex/CartasSceneJeremy.unity
+    guid: 177d0d13a50be44579826e3acadd0da7
   m_configObjects: {}
