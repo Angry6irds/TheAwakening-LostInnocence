@@ -14,25 +14,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   dialogueTurnsList:
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
-    dialogueLine: "\xBF\xA1Qu\xE9 diablos pasa contigo?! \xA1\xA1Me asustaste!! \xBF\xA1Enloqueciste?!
-      \r\n\xA1Si est\xE1s haciendo \xE9sto para molestarme, deja de hacerlo! \xA1\xA1Estoy
-      harto!!\r\n"
-    Person1: {fileID: 21300000, guid: e197baed25b0b9f498a1edf0a95130a3, type: 3}
-    Person2: {fileID: 21300000, guid: 9bbfe8e8d41492b4dbcc298ff0a0b37b, type: 3}
+    dialogueLine: "Estoy harto.\r\n\xBF\xA1C\xF3mo puede pensar que va pasar algo
+      bonito entre nosotros en un momento como \xE9ste?!\r\n"
+    isPerson1: 1
+    Person1: {fileID: 21300000, guid: d78d57608e63fd14e919650066b2b2e4, type: 3}
+    Person2: {fileID: 21300000, guid: b738313eca11bca4a81ddd58df493c42, type: 3}
+    personajeInvisible: 1
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
-    dialogueLine: "(Ya no se que hacer\u2026 demonios \xBFqu\xE9 le pasa y por qu\xE9
-      se ve tan asustada? que miedo) "
-    Person1: {fileID: 21300000, guid: e197baed25b0b9f498a1edf0a95130a3, type: 3}
-    Person2: {fileID: 21300000, guid: 9bbfe8e8d41492b4dbcc298ff0a0b37b, type: 3}
-  - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
-    dialogueLine: "Esa mano\u2026 \xBFde qui\xE9n ser\xE1? Necesito volver\u2026"
-    Person1: {fileID: 21300000, guid: d25c1a80482c9df4f9bdd875e751d3c5, type: 3}
-    Person2: {fileID: 21300000, guid: 15aa9bc3121af9b49b46e4e41b7da14d, type: 3}
-  - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
-    dialogueLine: "Saldr\xE9 por comida, no te muevas de aqu\xED ni\xF1a.\r\n"
-    Person1: {fileID: 21300000, guid: 7984f644e8b2aaf4aa4ae9241f3cb698, type: 3}
-    Person2: {fileID: 21300000, guid: 15aa9bc3121af9b49b46e4e41b7da14d, type: 3}
-  - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
-    dialogueLine: ...
-    Person1: {fileID: 21300000, guid: 9bbfe8e8d41492b4dbcc298ff0a0b37b, type: 3}
-    Person2: {fileID: 21300000, guid: e197baed25b0b9f498a1edf0a95130a3, type: 3}
+    dialogueLine: "(\xBF\xA1Es que acaso no lo entiende?! \r\nNo hay manera de que
+      pasemos un buen momento juntos\u2026)\r\n"
+    isPerson1: 1
+    Person1: {fileID: 21300000, guid: a24674ee8bc2cbe4bb2b4be0cf790a12, type: 3}
+    Person2: {fileID: 21300000, guid: 6cdb3ff30c551bf468812ee8fe666fb1, type: 3}
+    personajeInvisible: 1

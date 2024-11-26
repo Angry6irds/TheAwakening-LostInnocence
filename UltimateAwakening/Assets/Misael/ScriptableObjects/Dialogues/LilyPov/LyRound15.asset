@@ -14,11 +14,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   dialogueTurnsList:
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
+    dialogueLine: "\r(No quiero ser castigada otra vez\u2026)\r\n(No me puedo mover)\r\n\n"
+    isPerson1: 0
+    Person1: {fileID: 21300000, guid: 9904c1688b136f9439df886d7af97211, type: 3}
+    Person2: {fileID: 21300000, guid: 080845c2e71958144a010b83c0629f9d, type: 3}
+    personajeInvisible: 0
+  - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "(Tengo mucho frio\u2026 Ya no quiero estar aqu\xED) \r\n"
     isPerson1: 1
     Person1: {fileID: 0}
-    Person2: {fileID: 21300000, guid: d78d57608e63fd14e919650066b2b2e4, type: 3}
-    personajeInvisible: 1
+    Person2: {fileID: 21300000, guid: d2b94de953ff77e4e8201bad6240614f, type: 3}
+    personajeInvisible: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "(Pap\xE1 y mam\xE1\u2026 son unos monstruos\r\n\xBFPor qu\xE9
       no me aman? \xBFPor qu\xE9 siempre son tan malos conmigo?)\r\n\r\n"

@@ -16,34 +16,59 @@ MonoBehaviour:
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "\xA1Jeremy, mira! \xA1Hay algo ah\xED!\r\n"
     isPerson1: 0
-    Person1: {fileID: 21300000, guid: 9bbfe8e8d41492b4dbcc298ff0a0b37b, type: 3}
-    Person2: {fileID: 21300000, guid: 877c806b7d0ea79428060444e96c25b8, type: 3}
+    Person1: {fileID: 21300000, guid: 5cb2c2be7f26e1f41bbd3b9367dd13d1, type: 3}
+    Person2: {fileID: 21300000, guid: 6cdb3ff30c551bf468812ee8fe666fb1, type: 3}
+    personajeInvisible: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "(Vaya, s\xED encontr\xF3 algo\u2026)\r\n"
-    isPerson1: 0
+    isPerson1: 1
     Person1: {fileID: 21300000, guid: 877c806b7d0ea79428060444e96c25b8, type: 3}
-    Person2: {fileID: 21300000, guid: 33277712e946e8e4d957e30ffc0112e9, type: 3}
+    Person2: {fileID: 21300000, guid: 32b6c501f8bd6d049b67f85cc14d3271, type: 3}
+    personajeInvisible: 1
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: " (Tch\u2026\xE9sta tonta casa otra vez\u2026)\r\n"
-    isPerson1: 0
+    isPerson1: 1
     Person1: {fileID: 21300000, guid: 7001bec378b267c42b452b060e82b1cf, type: 3}
-    Person2: {fileID: 21300000, guid: 90388dd9476200b479735feeebfb63d2, type: 3}
+    Person2: {fileID: 21300000, guid: b738313eca11bca4a81ddd58df493c42, type: 3}
+    personajeInvisible: 1
+  - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
+    dialogueLine: " Es\u2026esa es\u2026la\u2026\r\n"
+    isPerson1: 0
+    Person1: {fileID: 21300000, guid: 5cb2c2be7f26e1f41bbd3b9367dd13d1, type: 3}
+    Person2: {fileID: 21300000, guid: b738313eca11bca4a81ddd58df493c42, type: 3}
+    personajeInvisible: 0
+  - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
+    dialogueLine: "La casa de mu\xF1ecas de mam\xE1\u2026\r\nBueno, encontraste lo
+      que quer\xEDas.\r\nV\xE1monos ya.\r\n"
+    isPerson1: 1
+    Person1: {fileID: 21300000, guid: f3bea3c6c4f0c7f48a423deae1c34bcd, type: 3}
+    Person2: {fileID: 21300000, guid: 6f5af7c2528659b4697eeff2e9ba0387, type: 3}
+    personajeInvisible: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "(Ahora que tiene otra vez su est\xFApido juguete, espero que me
       deje en paz\u2026)\r\n"
-    isPerson1: 0
+    isPerson1: 1
     Person1: {fileID: 21300000, guid: 0d2ad052016b9c44296ad11aa5e4353b, type: 3}
-    Person2: {fileID: 21300000, guid: 90388dd9476200b479735feeebfb63d2, type: 3}
+    Person2: {fileID: 21300000, guid: 6cdb3ff30c551bf468812ee8fe666fb1, type: 3}
+    personajeInvisible: 1
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "\xBFPorqu\xE9 est\xE1s llorando?\r\n\xA1No puede ser que est\xE9s
       llorando por algo tan insignificante!\r\n\xA1\xA1Deja de llorar!!\r\n"
     isPerson1: 0
-    Person1: {fileID: 21300000, guid: d25c1a80482c9df4f9bdd875e751d3c5, type: 3}
-    Person2: {fileID: 21300000, guid: 33277712e946e8e4d957e30ffc0112e9, type: 3}
+    Person1: {fileID: 21300000, guid: 080845c2e71958144a010b83c0629f9d, type: 3}
+    Person2: {fileID: 21300000, guid: b738313eca11bca4a81ddd58df493c42, type: 3}
+    personajeInvisible: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
-    dialogueLine: "(Estamos completamente solos, no tenemos a nadie m\xE1s y s\xF3lo
-      podemos sobrevivir por nuestra propia cuenta.\r\nY \xE9sa, es nuestra nueva
-      realidad...demonios, \xBFD\xF3nde est\xE1 mam\xE1?)\r\n"
-    isPerson1: 0
+    dialogueLine: "Estamos completamente solos, no tenemos a nadie m\xE1s y s\xF3lo
+      podemos sobrevivir por nuestra propia cuenta.\r\n\r\n"
+    isPerson1: 1
+    Person1: {fileID: 21300000, guid: 7001bec378b267c42b452b060e82b1cf, type: 3}
+    Person2: {fileID: 21300000, guid: 6f5af7c2528659b4697eeff2e9ba0387, type: 3}
+    personajeInvisible: 0
+  - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
+    dialogueLine: "(Y \xE9sa, es nuestra nueva realidad...demonios, \xBFD\xF3nde
+      est\xE1 mam\xE1?)\r\n"
+    isPerson1: 1
     Person1: {fileID: 21300000, guid: d25c1a80482c9df4f9bdd875e751d3c5, type: 3}
-    Person2: {fileID: 21300000, guid: 15aa9bc3121af9b49b46e4e41b7da14d, type: 3}
+    Person2: {fileID: 21300000, guid: 32b6c501f8bd6d049b67f85cc14d3271, type: 3}
+    personajeInvisible: 1
