@@ -39,6 +39,6 @@ public class CardGameManager : MonoBehaviour
 
     public void ContinueGame()
     {
-        SceneManager.LoadScene("NextScene"); 
+        SceneManager.LoadScene("2JeremyPov"); 
     }
 }

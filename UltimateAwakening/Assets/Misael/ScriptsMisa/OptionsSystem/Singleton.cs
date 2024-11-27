@@ -1,9 +1,11 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class Singleton : MonoBehaviour
 {
+    public AudioSource menuAudio;
     public static Singleton Instance;   
     private void Awake()
     {
@@ -13,9 +15,13 @@ public class Singleton : MonoBehaviour
            
             DontDestroyOnLoad(this.gameObject);
         }
-        else
+        /*if (Singleton.Instance == this && SceneManager.GetActiveScene().name == "CreditsScene")
+        {
+            Destroy(this.gameObject);
+        }
+        /*else
         {
             Destroy(gameObject);
-        }
+        }*/
     }
 }

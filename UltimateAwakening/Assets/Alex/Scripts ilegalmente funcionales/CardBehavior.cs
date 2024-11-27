@@ -31,7 +31,7 @@ public class CardBehavior : MonoBehaviour
 
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Escape) && cardPanel != null && cardPanel.activeSelf)
+        if (Input.GetKeyDown(KeyCode.E) && cardPanel != null && cardPanel.activeSelf)
         {
             cardPanel.SetActive(false); 
         }

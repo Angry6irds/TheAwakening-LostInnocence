@@ -1961,7 +1961,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   skipOptionsPanel: 1
-  nombreEscena: 9JeremyPov
+  nombreEscena: CartasSceneJeremy
 --- !u!4 &1175163768
 Transform:
   m_ObjectHideFlags: 0
