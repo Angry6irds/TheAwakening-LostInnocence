@@ -24,5 +24,12 @@ public class DialogueTurn
     public Sprite ImagePerson2 => Person2;
 
     public bool IsPerson1 => isPerson1;
-  
+
+    [SerializeField] private bool apagarSpr1;
+    [SerializeField] private bool apagarSpr2;
+    
+    public bool ApagarSpr1 => apagarSpr1;
+    public bool ApagarSpr2 => apagarSpr2;
+
+
 }
