@@ -47,7 +47,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Alex/Scenes Alex/SavesScene.unity
     guid: b049c3a16bf6747b38131d38e8b32726
-  - enabled: 1
+  - enabled: 0
     path: Assets/Alex/Scenes Alex/SceneManager.LoadScene(_OptionAScene_);.unity
     guid: 054e6a768d94d4da4a7a23c0a6f50fcd
   - enabled: 1
@@ -137,4 +137,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Misael/scenasMisa/JeremyPov/9JeremyPov.unity
     guid: b652f99d841d7444e94d3fbcd069895d
+  - enabled: 1
+    path: Assets/Misael/scenasMisa/lILY/CartasSceneL.unity
+    guid: 43f8c2273640d9b4688f1ca928f1f205
   m_configObjects: {}

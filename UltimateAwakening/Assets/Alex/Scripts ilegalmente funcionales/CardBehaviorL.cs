@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class CardBehavior : MonoBehaviour
+public class CardBehaviorL : MonoBehaviour
 {
     public GameObject cardPanel; 
     public Image cardImage; 
@@ -24,8 +24,7 @@ public class CardBehavior : MonoBehaviour
                 cardImage.sprite = cardSprite; 
                 cardText.text = description; 
             }
-
-            FindObjectOfType<CardGameManager>().CardFound(); 
+            FindObjectOfType<CardGameManagerL>().CardFound();
         }
     }
 

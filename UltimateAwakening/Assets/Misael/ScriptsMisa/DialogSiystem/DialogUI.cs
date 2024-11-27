@@ -124,12 +124,4 @@ public class DialogUI : MonoBehaviour
         image.color = color;
     }
 
-    public void ApagarSprite1()
-    {
-        Personaje1.gameObject.SetActive(false);
-    }
-    public void ApagarSprite2()
-    {
-       Personaje2.gameObject.SetActive(false);
-    }
 }

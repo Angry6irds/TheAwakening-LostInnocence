@@ -44,9 +44,6 @@ public class DialogManger : MonoBehaviour
         while (dialogueTurnsQueue.Count > 0)
         {
             var CurrentTurn = dialogueTurnsQueue.Dequeue();
-            if (CurrentTurn.ApagarSpr1){dialogueUI.ApagarSprite1();}
-            if (CurrentTurn.ApagarSpr2){dialogueUI.ApagarSprite2();}
-            
             if (CurrentTurn.IsPerson1)
             {
                 dialogueUI.SetCharacterInfo1(CurrentTurn.Character);

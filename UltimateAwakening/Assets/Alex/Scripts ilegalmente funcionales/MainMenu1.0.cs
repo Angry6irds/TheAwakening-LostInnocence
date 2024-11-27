@@ -45,6 +45,12 @@ public class MainMenu1 : MonoBehaviour
         }
        else if (menuAudio.isPlaying && SceneManager.GetActiveScene().name == "1JeremyPov") 
         {
+            menuAudio.Stop();
+            Destroy(gameObject);
+        }
+        else if(menuAudio.isPlaying && SceneManager.GetActiveScene().name == "LillyPOV1") 
+        {
+            menuAudio.Stop();
             Destroy(gameObject);
         }
     }

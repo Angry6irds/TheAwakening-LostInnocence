@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class CardBehaviorJeremy : MonoBehaviour
+public class CardBehaviorJ : MonoBehaviour
 {
     public GameObject cardPanel; 
     public Image cardImage; 
@@ -24,14 +24,13 @@ public class CardBehaviorJeremy : MonoBehaviour
                 cardImage.sprite = cardSprite; 
                 cardText.text = description; 
             }
-
-            FindObjectOfType<CardGameManagerJeremy>().CardFound(); 
+            FindObjectOfType<CardGameManager>().CardFound();
         }
     }
 
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Escape) && cardPanel != null && cardPanel.activeSelf)
+        if (Input.GetKeyDown(KeyCode.E) && cardPanel != null && cardPanel.activeSelf)
         {
             cardPanel.SetActive(false); 
         }
