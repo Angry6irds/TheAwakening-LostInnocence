@@ -444,7 +444,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 227955502}
-        m_TargetAssemblyTypeName: CardBehaviorJeremy, Assembly-CSharp
+        m_TargetAssemblyTypeName: CardBehaviorJeremyO, Assembly-CSharp
         m_MethodName: OpenCard
         m_Mode: 1
         m_Arguments:
@@ -502,34 +502,34 @@ MonoBehaviour:
   m_GameObject: {fileID: 227955497}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7b7a5648fac184658922e18c9f1dd5aa, type: 3}
+  m_Script: {fileID: 11500000, guid: fc893d5afaa542746b961cb1b3853181, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   cardPanel: {fileID: 1693954702}
   cardImage: {fileID: 799801970}
   cardText: {fileID: 407007953}
   cardSprite: {fileID: -1510750089, guid: 443051a7668294433bf64e7c1a612379, type: 3}
-  description: "Mi querido Jeremy:\n\nS\xE9 que los \xFAltimos tres a\xF1os no han
+  description: "Mi querido Jeremy:\nS\xE9 que los \xFAltimos tres a\xF1os no han
     sido los mejores para ti. Al estar rodeado por m\xE1s ni\xF1os y al estar menos
     tiempo a mi lado, comprendo que no te sientas bien para poder hablar conmigo
-    y decirme c\xF3mo te sientes con respecto al Orfanato y los ni\xF1os que cuidamos.\n\nNunca
+    y decirme c\xF3mo te sientes con respecto al Orfanato y los ni\xF1os que cuidamos.\nNunca
     te pregunt\xE9 si esto era algo que quisieras hacer junto a mi, o si estabas
     dispuesto a ayudarme. Lamento no haber tomado en cuenta tus sentimientos, mi
-    querido hijo.\n\nA pesar de que no quisieras nada de \xE9sto, estoy feliz de
-    que siguieras ah\xED. Tan solo ser consciente de tu presencia me hace una mujer
-    feliz, Jeremy. Porque t\xFA fuiste mi raz\xF3n de continuar, y de cuidar a los
-    peque\xF1os.\nEstoy segura de que alg\xFAn d\xEDa ser\xE1n unos grandes y valientes
-    chicos. Como t\xFA.\n\nHe notado que te enoja que pase tiempo con la peque\xF1a
-    Lily, m\xE1s que con cualquier otro ni\xF1o. Quiero que entiendas que, ella no
-    ha tenido una buena ni\xF1ez, ha sufrido mucho\u2026 Es por eso que ella vino
-    hasta ac\xE1. Mi deber como madre es hacer de esa ni\xF1a alguien muy feliz,
-    \xBFno crees?. As\xED que, por favor se un buen amigo para ella, si? Me gustar\xEDa
-    que ustedes dos se llevaran bien. No es una mala ni\xF1a, estoy segura de que
-    ser\xE1n grandes amigos. Si te lo permites, te dar\xE1s cuenta de la alegr\xEDa
-    que ambos brindar\xE1n a sus vidas.\n\nSi alg\xFAn d\xEDa lees \xE9sto, espero
-    que puedas perdonarme por no haber sido una buena madre para ti. Aun as\xED,
-    quiero que sepas que no importa qu\xE9 o qui\xE9n, ning\xFAn otro ni\xF1o tendr\xE1
-    mi cari\xF1o y mi amor como t\xFA. Y solamente t\xFA.\n\nTe amo, mi querido Jeremy.\n\n-Mam\xE1.\n"
+    querido hijo.\nA pesar de que no quisieras nada de \xE9sto, estoy feliz de que
+    siguieras ah\xED. Tan solo ser consciente de tu presencia me hace una mujer feliz,
+    Jeremy. Porque t\xFA fuiste mi raz\xF3n de continuar, y de cuidar a los peque\xF1os.\nEstoy
+    segura de que alg\xFAn d\xEDa ser\xE1n unos grandes y valientes chicos. Como
+    t\xFA.\nHe notado que te enoja que pase tiempo con la peque\xF1a Lily, m\xE1s
+    que con cualquier otro ni\xF1o. Quiero que entiendas que, ella no ha tenido una
+    buena ni\xF1ez, ha sufrido mucho\u2026 Es por eso que ella vino hasta ac\xE1.
+    Mi deber como madre es hacer de esa ni\xF1a alguien muy feliz, \xBFno crees?.
+    As\xED que, por favor se un buen amigo para ella, si? Me gustar\xEDa que ustedes
+    dos se llevaran bien. No es una mala ni\xF1a, estoy segura de que ser\xE1n grandes
+    amigos. Si te lo permites, te dar\xE1s cuenta de la alegr\xEDa que ambos brindar\xE1n
+    a sus vidas.\nSi alg\xFAn d\xEDa lees \xE9sto, espero que puedas perdonarme por
+    no haber sido una buena madre para ti. Aun as\xED, quiero que sepas que no importa
+    qu\xE9 o qui\xE9n, ning\xFAn otro ni\xF1o tendr\xE1 mi cari\xF1o y mi amor como
+    t\xFA. Y solamente t\xFA.\nTe amo, mi querido Jeremy.\n\n-Mam\xE1."
 --- !u!1 &407007951
 GameObject:
   m_ObjectHideFlags: 0
@@ -589,7 +589,7 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: c7b279361bf0741b6bb503a81cc95443, type: 3}
-    m_FontSize: 9
+    m_FontSize: 10
     m_FontStyle: 0
     m_BestFit: 0
     m_MinSize: 0
@@ -600,27 +600,27 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "Mi querido Jeremy:\n\nS\xE9 que los \xFAltimos tres a\xF1os no han sido
+  m_Text: "Mi querido Jeremy:\nS\xE9 que los \xFAltimos tres a\xF1os no han sido
     los mejores para ti. Al estar rodeado por m\xE1s ni\xF1os y al estar menos tiempo
     a mi lado, comprendo que no te sientas bien para poder hablar conmigo y decirme
-    c\xF3mo te sientes con respecto al Orfanato y los ni\xF1os que cuidamos.\n\nNunca
+    c\xF3mo te sientes con respecto al Orfanato y los ni\xF1os que cuidamos.\nNunca
     te pregunt\xE9 si esto era algo que quisieras hacer junto a mi, o si estabas
     dispuesto a ayudarme. Lamento no haber tomado en cuenta tus sentimientos, mi
-    querido hijo.\n\nA pesar de que no quisieras nada de \xE9sto, estoy feliz de
-    que siguieras ah\xED. Tan solo ser consciente de tu presencia me hace una mujer
-    feliz, Jeremy. Porque t\xFA fuiste mi raz\xF3n de continuar, y de cuidar a los
-    peque\xF1os.\nEstoy segura de que alg\xFAn d\xEDa ser\xE1n unos grandes y valientes
-    chicos. Como t\xFA.\n\nHe notado que te enoja que pase tiempo con la peque\xF1a
-    Lily, m\xE1s que con cualquier otro ni\xF1o. Quiero que entiendas que, ella no
-    ha tenido una buena ni\xF1ez, ha sufrido mucho\u2026 Es por eso que ella vino
-    hasta ac\xE1. Mi deber como madre es hacer de esa ni\xF1a alguien muy feliz,
-    \xBFno crees?. As\xED que, por favor se un buen amigo para ella, si? Me gustar\xEDa
-    que ustedes dos se llevaran bien. No es una mala ni\xF1a, estoy segura de que
-    ser\xE1n grandes amigos. Si te lo permites, te dar\xE1s cuenta de la alegr\xEDa
-    que ambos brindar\xE1n a sus vidas.\n\nSi alg\xFAn d\xEDa lees \xE9sto, espero
-    que puedas perdonarme por no haber sido una buena madre para ti. Aun as\xED,
-    quiero que sepas que no importa qu\xE9 o qui\xE9n, ning\xFAn otro ni\xF1o tendr\xE1
-    mi cari\xF1o y mi amor como t\xFA. Y solamente t\xFA.\n\nTe amo, mi querido Jeremy.\n\n-Mam\xE1.\n"
+    querido hijo.\nA pesar de que no quisieras nada de \xE9sto, estoy feliz de que
+    siguieras ah\xED. Tan solo ser consciente de tu presencia me hace una mujer feliz,
+    Jeremy. Porque t\xFA fuiste mi raz\xF3n de continuar, y de cuidar a los peque\xF1os.\nEstoy
+    segura de que alg\xFAn d\xEDa ser\xE1n unos grandes y valientes chicos. Como
+    t\xFA.\nHe notado que te enoja que pase tiempo con la peque\xF1a Lily, m\xE1s
+    que con cualquier otro ni\xF1o. Quiero que entiendas que, ella no ha tenido una
+    buena ni\xF1ez, ha sufrido mucho\u2026 Es por eso que ella vino hasta ac\xE1.
+    Mi deber como madre es hacer de esa ni\xF1a alguien muy feliz, \xBFno crees?.
+    As\xED que, por favor se un buen amigo para ella, si? Me gustar\xEDa que ustedes
+    dos se llevaran bien. No es una mala ni\xF1a, estoy segura de que ser\xE1n grandes
+    amigos. Si te lo permites, te dar\xE1s cuenta de la alegr\xEDa que ambos brindar\xE1n
+    a sus vidas.\nSi alg\xFAn d\xEDa lees \xE9sto, espero que puedas perdonarme por
+    no haber sido una buena madre para ti. Aun as\xED, quiero que sepas que no importa
+    qu\xE9 o qui\xE9n, ning\xFAn otro ni\xF1o tendr\xE1 mi cari\xF1o y mi amor como
+    t\xFA. Y solamente t\xFA.\nTe amo, mi querido Jeremy.\n\n-Mam\xE1.\n"
 --- !u!222 &407007954
 CanvasRenderer:
   m_ObjectHideFlags: 0
