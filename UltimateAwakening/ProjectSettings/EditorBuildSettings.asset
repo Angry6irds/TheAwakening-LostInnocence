@@ -117,6 +117,9 @@ EditorBuildSettings:
     path: Assets/Misael/scenasMisa/JeremyPov/3JeremyPov.unity
     guid: 1795bfd94dc201e43952302e3bbede6a
   - enabled: 1
+    path: Assets/Misael/scenasMisa/JeremyPov/3.5JeremyPov.unity
+    guid: fefc7cc4b9a2d684c831f8bf58433992
+  - enabled: 1
     path: Assets/Misael/scenasMisa/JeremyPov/4JeremyPov.unity
     guid: 179f62e38d1f18a4bb181312d8aef6ae
   - enabled: 1
