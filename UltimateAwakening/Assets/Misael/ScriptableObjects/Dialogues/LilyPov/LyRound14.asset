@@ -20,6 +20,8 @@ MonoBehaviour:
     Person1: {fileID: 21300000, guid: 08dc5421d4ca6ef4690d74e0cc014164, type: 3}
     Person2: {fileID: 21300000, guid: d78d57608e63fd14e919650066b2b2e4, type: 3}
     personajeInvisible: 0
+    hideImagePerson1: 1
+    hideImagePerson2: 1
   - <Character>k__BackingField: {fileID: 11400000, guid: 2f7d8bf8d4de8754b9a15d564e26d094, type: 2}
     dialogueLine: "\xA1Ya callate! \xBFQui\xE9n te hizo creer que un perd\xF3n ser\xE1
       suficiente?! La pagaras muy caro ni\xF1a idiota.!\r\n"
@@ -27,12 +29,16 @@ MonoBehaviour:
     Person1: {fileID: 21300000, guid: 08dc5421d4ca6ef4690d74e0cc014164, type: 3}
     Person2: {fileID: 21300000, guid: 080845c2e71958144a010b83c0629f9d, type: 3}
     personajeInvisible: 0
+    hideImagePerson1: 1
+    hideImagePerson2: 1
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "No! Mam\xE1, \xA1no me dejes!\r\n"
     isPerson1: 1
     Person1: {fileID: 21300000, guid: 08dc5421d4ca6ef4690d74e0cc014164, type: 3}
     Person2: {fileID: 21300000, guid: 080845c2e71958144a010b83c0629f9d, type: 3}
     personajeInvisible: 0
+    hideImagePerson1: 1
+    hideImagePerson2: 1
   - <Character>k__BackingField: {fileID: 11400000, guid: 839186ab631a8ba49872107c2dfaccad, type: 2}
     dialogueLine: "Te dije que te quedaras callada ni\xF1a\u2026Esto ser\xE1 peor
       para ti\r\n"
@@ -40,3 +46,5 @@ MonoBehaviour:
     Person1: {fileID: 21300000, guid: 2ef574d7711723140a930d618e3e7a55, type: 3}
     Person2: {fileID: 21300000, guid: d2b94de953ff77e4e8201bad6240614f, type: 3}
     personajeInvisible: 0
+    hideImagePerson1: 1
+    hideImagePerson2: 1

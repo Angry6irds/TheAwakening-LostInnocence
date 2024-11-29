@@ -1089,8 +1089,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 97.089195, y: -39.388504}
-  m_SizeDelta: {x: 802.349, y: 159.2542}
+  m_AnchoredPosition: {x: 97.089195, y: -42.18761}
+  m_SizeDelta: {x: 802.349, y: 151.6116}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &844067866
 MonoBehaviour:
@@ -2422,6 +2422,8 @@ MonoBehaviour:
     Person1: {fileID: 0}
     Person2: {fileID: 0}
     personajeInvisible: 0
+    hideImagePerson1: 0
+    hideImagePerson2: 0
   typingSpeed: 0.05
   typingAudioSource: {fileID: 1605589215}
 --- !u!4 &1605589217
