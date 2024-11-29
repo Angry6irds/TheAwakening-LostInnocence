@@ -44,6 +44,7 @@ public class DialogManger : MonoBehaviour
         while (dialogueTurnsQueue.Count > 0)
         {
             var CurrentTurn = dialogueTurnsQueue.Dequeue();
+
             if (CurrentTurn.IsPerson1)
             {
                 dialogueUI.SetCharacterInfo1(CurrentTurn.Character);
@@ -53,7 +54,6 @@ public class DialogManger : MonoBehaviour
                     dialogueUI.SetPersonaje1Opacity(0f);
                 else
                     dialogueUI.SetPersonaje1Opacity(0.5f);
-
             }
             else
             {
@@ -65,6 +65,9 @@ public class DialogManger : MonoBehaviour
                 else
                     dialogueUI.SetPersonaje2Opacity(0.5f);
             }
+
+            dialogueUI.SetPersonImageVisibility(!CurrentTurn.HideImagePerson1, !CurrentTurn.HideImagePerson2);
+
             dialogueUI.ClearDialogArea();
             dialogueUI.SetImage1(CurrentTurn.ImagePerson1);
             dialogueUI.SetImage2(CurrentTurn.ImagePerson2);

@@ -124,4 +124,10 @@ public class DialogUI : MonoBehaviour
         image.color = color;
     }
 
+    public void SetPersonImageVisibility(bool showPerson1, bool showPerson2)
+    {
+        Personaje1.gameObject.SetActive(showPerson1);
+        Personaje2.gameObject.SetActive(showPerson2);
+    }
+
 }

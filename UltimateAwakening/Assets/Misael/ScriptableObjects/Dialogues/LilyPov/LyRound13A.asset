@@ -20,15 +20,21 @@ MonoBehaviour:
     Person1: {fileID: 0}
     Person2: {fileID: 21300000, guid: d78d57608e63fd14e919650066b2b2e4, type: 3}
     personajeInvisible: 1
+    hideImagePerson1: 0
+    hideImagePerson2: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "(\xBFPor qu\xE9 nac\xED?)\r\n"
     isPerson1: 1
     Person1: {fileID: 0}
     Person2: {fileID: 21300000, guid: 080845c2e71958144a010b83c0629f9d, type: 3}
     personajeInvisible: 1
+    hideImagePerson1: 0
+    hideImagePerson2: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "(Alguien\u2026por favor\u2026ay\xFAdeme\u2026)\r\n"
     isPerson1: 1
     Person1: {fileID: 0}
     Person2: {fileID: 21300000, guid: 080845c2e71958144a010b83c0629f9d, type: 3}
     personajeInvisible: 1
+    hideImagePerson1: 0
+    hideImagePerson2: 0
