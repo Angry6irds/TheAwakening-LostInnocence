@@ -21,6 +21,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
+    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "(Vaya, s\xED encontr\xF3 algo\u2026)\r\n"
     isPerson1: 1
@@ -29,6 +30,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
+    dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: " (Tch\u2026\xE9sta tonta casa otra vez\u2026)\r\n"
     isPerson1: 1
@@ -37,6 +39,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
+    dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: " Es\u2026esa es\u2026la\u2026\r\n"
     isPerson1: 0
@@ -45,6 +48,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
+    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "La casa de mu\xF1ecas de mam\xE1\u2026\r\nBueno, encontraste lo
       que quer\xEDas.\r\nV\xE1monos ya.\r\n"
@@ -54,6 +58,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
+    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "(Ahora que tiene otra vez su est\xFApido juguete, espero que me
       deje en paz\u2026)\r\n"
@@ -63,6 +68,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
+    dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "\xBFPorqu\xE9 est\xE1s llorando?\r\n\xA1No puede ser que est\xE9s
       llorando por algo tan insignificante!\r\n\xA1\xA1Deja de llorar!!\r\n"
@@ -72,6 +78,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
+    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "Estamos completamente solos, no tenemos a nadie m\xE1s y s\xF3lo
       podemos sobrevivir por nuestra propia cuenta.\r\n\r\n"
@@ -81,6 +88,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
+    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "(Y \xE9sa, es nuestra nueva realidad...demonios, \xBFD\xF3nde
       est\xE1 mam\xE1?)\r\n"
@@ -90,3 +98,4 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
+    dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
