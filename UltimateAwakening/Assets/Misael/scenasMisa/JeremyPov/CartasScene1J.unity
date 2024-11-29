@@ -133,6 +133,7 @@ GameObject:
   - component: {fileID: 41694019}
   - component: {fileID: 41694021}
   - component: {fileID: 41694020}
+  - component: {fileID: 41694022}
   m_Layer: 5
   m_Name: CardPanel3
   m_TagString: Untagged
@@ -198,6 +199,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 41694018}
   m_CullTransparentMesh: 1
+--- !u!225 &41694022
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 41694018}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &49527034
 GameObject:
   m_ObjectHideFlags: 0
@@ -590,6 +603,7 @@ MonoBehaviour:
     las obras de construcci\xF3n este pr\xF3ximo 8 de Junio.\nLe solicitamos estar
     en comunicaci\xF3n mediante este medio en caso de cualquier situaci\xF3n que
     se pueda presentar, y estaremos pendientes al quedamos atentos a su disposici\xF3n.\n\n25/04/1925"
+  backgroundCanvasGroup: {fileID: 2143912119}
 --- !u!1 &282114329
 GameObject:
   m_ObjectHideFlags: 0
@@ -653,6 +667,7 @@ MonoBehaviour:
     pago, le recomendamos evacuar el edificio con sus integrantes en caso de una
     situaci\xF3n m\xE1s grave.\n\nEsperamos su respuesta y agradezco su atenci\xF3n
     a este asunto.\n"
+  backgroundCanvasGroup: {fileID: 2143912119}
 --- !u!114 &282114332
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1505,6 +1520,7 @@ MonoBehaviour:
     posible para evitar cualquier cargo adicional o inconveniente.\n\nLe solicitamos
     que haga su pago antes de la siguiente fecha: 12/07/1928.\n\nPor su cooperaci\xF3n,
     gracias.\n"
+  backgroundCanvasGroup: {fileID: 2143912119}
 --- !u!114 &1215116592
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1699,6 +1715,7 @@ RectTransform:
   - {fileID: 1359318064}
   - {fileID: 41694019}
   - {fileID: 1315771144}
+  - {fileID: 2056224043}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -1793,6 +1810,7 @@ GameObject:
   - component: {fileID: 1315771144}
   - component: {fileID: 1315771146}
   - component: {fileID: 1315771145}
+  - component: {fileID: 1315771147}
   m_Layer: 5
   m_Name: CardPanel4
   m_TagString: Untagged
@@ -1858,6 +1876,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1315771143}
   m_CullTransparentMesh: 1
+--- !u!225 &1315771147
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1315771143}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &1338891919
 GameObject:
   m_ObjectHideFlags: 0
@@ -1953,6 +1983,7 @@ GameObject:
   - component: {fileID: 1359318064}
   - component: {fileID: 1359318066}
   - component: {fileID: 1359318065}
+  - component: {fileID: 1359318067}
   m_Layer: 5
   m_Name: CardPanel2
   m_TagString: Untagged
@@ -2018,6 +2049,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1359318063}
   m_CullTransparentMesh: 1
+--- !u!225 &1359318067
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1359318063}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &1410844997
 GameObject:
   m_ObjectHideFlags: 0
@@ -2313,6 +2356,7 @@ GameObject:
   - component: {fileID: 1693954703}
   - component: {fileID: 1693954705}
   - component: {fileID: 1693954704}
+  - component: {fileID: 1693954706}
   m_Layer: 5
   m_Name: CardPanel1
   m_TagString: Untagged
@@ -2378,6 +2422,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1693954702}
   m_CullTransparentMesh: 1
+--- !u!225 &1693954706
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1693954702}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &1917062635
 GameObject:
   m_ObjectHideFlags: 0
@@ -2454,6 +2510,85 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1917062635}
   m_CullTransparentMesh: 1
+--- !u!1 &2056224042
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2056224043}
+  - component: {fileID: 2056224045}
+  - component: {fileID: 2056224044}
+  m_Layer: 5
+  m_Name: Text (Legacy)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &2056224043
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2056224042}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1250198176}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -336, y: 205.28}
+  m_SizeDelta: {x: 114.7166, y: 39.434}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &2056224044
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2056224042}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 0, g: 0, b: 0, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FontData:
+    m_Font: {fileID: 12800000, guid: c7b279361bf0741b6bb503a81cc95443, type: 3}
+    m_FontSize: 14
+    m_FontStyle: 0
+    m_BestFit: 0
+    m_MinSize: 10
+    m_MaxSize: 40
+    m_Alignment: 0
+    m_AlignByGeometry: 0
+    m_RichText: 1
+    m_HorizontalOverflow: 0
+    m_VerticalOverflow: 0
+    m_LineSpacing: 1
+  m_Text: Presiona E para cerrar la carta
+--- !u!222 &2056224045
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2056224042}
+  m_CullTransparentMesh: 1
 --- !u!1 &2110190655
 GameObject:
   m_ObjectHideFlags: 0
@@ -2515,6 +2650,7 @@ MonoBehaviour:
     de la fecha l\xEDmite, nos veremos obligados a tratar \xE9ste problema.\n\nPor
     favor, env\xEDe su pago por \xE9ste medio antes del\n12/06/1929\n\nPor su cooperaci\xF3n,
     gracias."
+  backgroundCanvasGroup: {fileID: 2143912119}
 --- !u!114 &2110190658
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2620,6 +2756,7 @@ GameObject:
   - component: {fileID: 2143912116}
   - component: {fileID: 2143912118}
   - component: {fileID: 2143912117}
+  - component: {fileID: 2143912119}
   m_Layer: 5
   m_Name: Fondo
   m_TagString: Untagged
@@ -2689,6 +2826,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2143912115}
   m_CullTransparentMesh: 1
+--- !u!225 &2143912119
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2143912115}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

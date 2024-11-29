@@ -256,6 +256,8 @@ MonoBehaviour:
     Person1: {fileID: 0}
     Person2: {fileID: 0}
     personajeInvisible: 0
+    hideImagePerson1: 0
+    hideImagePerson2: 0
   typingSpeed: 0.05
   typingAudioSource: {fileID: 42883406}
 --- !u!4 &42883408
@@ -615,7 +617,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   skipOptionsPanel: 1
-  nombreEscena: 7JeremyPov
+  nombreEscena: Jeremy Dream
 --- !u!4 &473233661
 Transform:
   m_ObjectHideFlags: 0

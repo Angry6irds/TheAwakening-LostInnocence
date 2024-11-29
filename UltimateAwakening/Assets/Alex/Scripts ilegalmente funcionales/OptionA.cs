@@ -4,29 +4,26 @@ using UnityEngine;
 using UnityEngine.Video;
 using UnityEngine.SceneManagement;
 
+
 public class OptionA : MonoBehaviour
 {
     public VideoPlayer videoPlayer;
-    public GameObject buttonPanel;
-    public VideoClip firstVideo;
-
-
+    public GameObject buttonPanel; 
+    public VideoClip firstVideo; 
+    public string nextSceneName = "LyliPov15"; 
 
     void Start()
     {
         if (videoPlayer != null)
         {
-            videoPlayer.clip = firstVideo;
-            videoPlayer.Play();
+            videoPlayer.clip = firstVideo; 
+            videoPlayer.Play(); 
+            videoPlayer.loopPointReached += OnVideoEnd; 
         }
-
-
     }
-    private void Update()
+
+    void OnVideoEnd(VideoPlayer vp)
     {
-        if (videoPlayer == this)
-        {
-            SceneManager.LoadScene("LyliPov15");
-        }
+        SceneManager.LoadScene("LyliPov15");
     }
 }

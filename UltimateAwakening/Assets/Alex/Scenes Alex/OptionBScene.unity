@@ -206,6 +206,7 @@ MonoBehaviour:
   videoPlayer: {fileID: 834685742}
   buttonPanel: {fileID: 0}
   firstVideo: {fileID: 32900000, guid: ba055f90ddbe8154ca3d4b8eb1c3201b, type: 3}
+  nextSceneName: LyliPov15
 --- !u!1 &2108712572
 GameObject:
   m_ObjectHideFlags: 0

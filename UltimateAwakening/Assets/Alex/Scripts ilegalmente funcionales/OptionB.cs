@@ -1,18 +1,28 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
+using UnityEngine.Video;
 
 public class OptionB : MonoBehaviour
 {
-    // Start is called before the first frame update
+    public VideoPlayer videoPlayer;
+    public GameObject buttonPanel;
+    public VideoClip firstVideo;
+    public string nextSceneName = "LyliPov15";
+
     void Start()
     {
-        
+        if (videoPlayer != null)
+        {
+            videoPlayer.clip = firstVideo; 
+            videoPlayer.Play(); 
+            videoPlayer.loopPointReached += OnVideoEnd; 
+        }
     }
 
-    // Update is called once per frame
-    void Update()
+    void OnVideoEnd(VideoPlayer vp)
     {
-        
+        SceneManager.LoadScene("LyliPov15");
     }
 }

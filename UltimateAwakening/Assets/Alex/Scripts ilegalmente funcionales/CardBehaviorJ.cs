@@ -10,13 +10,17 @@ public class CardBehaviorJ : MonoBehaviour
     public Text cardText; 
     public Sprite cardSprite; 
     [TextArea] public string description; 
-    private bool isFound = false; 
+    private bool isFound = false;
+    public CanvasGroup backgroundCanvasGroup;
+    public static bool isCardOpen = false;
+
 
     public void OpenCard()
     {
         if (!isFound)
         {
             isFound = true;
+            isCardOpen = true;
 
             if (cardPanel != null)
             {
@@ -24,7 +28,12 @@ public class CardBehaviorJ : MonoBehaviour
                 cardImage.sprite = cardSprite; 
                 cardText.text = description; 
             }
-            FindObjectOfType<CardGameManager>().CardFound();
+            if (backgroundCanvasGroup != null)
+            {
+                backgroundCanvasGroup.interactable = false; 
+                backgroundCanvasGroup.blocksRaycasts = false; 
+            }
+            FindObjectOfType<CardGameManagerJ>().CardFound();
         }
     }
 
@@ -34,5 +43,11 @@ public class CardBehaviorJ : MonoBehaviour
         {
             cardPanel.SetActive(false); 
         }
+        if (backgroundCanvasGroup != null)
+        {
+            backgroundCanvasGroup.interactable = true; 
+            backgroundCanvasGroup.blocksRaycasts = true; 
+        }
+        isCardOpen = false;
     }
 }

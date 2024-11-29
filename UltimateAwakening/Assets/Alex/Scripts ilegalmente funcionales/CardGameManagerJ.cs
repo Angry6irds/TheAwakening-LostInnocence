@@ -2,7 +2,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
-public class CardGameManager : MonoBehaviour
+public class CardGameManagerJ : MonoBehaviour
 {
     public GameObject continueButton; 
     public Text progressText; 
