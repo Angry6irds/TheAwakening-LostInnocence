@@ -6,23 +6,27 @@ using UnityEngine.SceneManagement;
 
 public class OptionA : MonoBehaviour
 {
-    public VideoPlayer videoPlayer; 
-    public GameObject buttonPanel; 
-    public VideoClip firstVideo; 
+    public VideoPlayer videoPlayer;
+    public GameObject buttonPanel;
+    public VideoClip firstVideo;
 
 
-   
+
     void Start()
     {
         if (videoPlayer != null)
         {
-            videoPlayer.clip = firstVideo;  
-            videoPlayer.Play(); 
+            videoPlayer.clip = firstVideo;
+            videoPlayer.Play();
         }
-        else if(videoPlayer == null)
+
+
+    }
+    private void Update()
+    {
+        if (videoPlayer == this)
         {
-            SceneManager.LoadScene("OptionAScene"); 
+            SceneManager.LoadScene("LyliPov15");
         }
-        
     }
 }

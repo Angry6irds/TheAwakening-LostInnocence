@@ -18,7 +18,7 @@ EditorBuildSettings:
     path: Assets/Alex/Scenes Alex/CartasScene.unity
     guid: b59380d4b316640cb960917fc167f1ea
   - enabled: 1
-    path: Assets/Alex/Scenes Alex/CartasSceneJeremy.unity
+    path: Assets/Misael/scenasMisa/JeremyPov/CartasSceneJeremy.unity
     guid: 177d0d13a50be44579826e3acadd0da7
   - enabled: 1
     path: Assets/Alex/Scenes Alex/CharacterSelectionScene.unity
@@ -47,7 +47,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Alex/Scenes Alex/SavesScene.unity
     guid: b049c3a16bf6747b38131d38e8b32726
-  - enabled: 1
+  - enabled: 0
     path: Assets/Alex/Scenes Alex/SceneManager.LoadScene(_OptionAScene_);.unity
     guid: 054e6a768d94d4da4a7a23c0a6f50fcd
   - enabled: 1
@@ -126,6 +126,21 @@ EditorBuildSettings:
     path: Assets/Misael/scenasMisa/JeremyPov/4.5JeremyPov.unity
     guid: 5636036d2f6c5ba44b3b15888e5c2dd5
   - enabled: 1
+    path: Assets/Misael/scenasMisa/JeremyPov/8JeremyPov.unity
+    guid: 8cfd66752b83506408ea584204fc420c
+  - enabled: 1
+    path: Assets/Misael/scenasMisa/JeremyPov/3.5JeremyPov.unity
+    guid: fefc7cc4b9a2d684c831f8bf58433992
+  - enabled: 1
     path: Assets/Misael/scenasMisa/JeremyPov/5JeremyPov.unity
     guid: 71c8081087906204e955e4d68aaeb219
+  - enabled: 1
+    path: Assets/Misael/scenasMisa/JeremyPov/CartasScene1J.unity
+    guid: d7f317aebd527394dbbc3ca01cc43802
+  - enabled: 1
+    path: Assets/Misael/scenasMisa/JeremyPov/9JeremyPov.unity
+    guid: b652f99d841d7444e94d3fbcd069895d
+  - enabled: 1
+    path: Assets/Misael/scenasMisa/lILY/CartasSceneL.unity
+    guid: 43f8c2273640d9b4688f1ca928f1f205
   m_configObjects: {}

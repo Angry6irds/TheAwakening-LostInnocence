@@ -2327,8 +2327,6 @@ MonoBehaviour:
     Person1: {fileID: 0}
     Person2: {fileID: 0}
     personajeInvisible: 0
-    apagarSpr1: 0
-    apagarSpr2: 0
   typingSpeed: 0.05
   typingAudioSource: {fileID: 1294902094}
 --- !u!4 &1294902096
@@ -3317,7 +3315,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   skipOptionsPanel: 1
-  nombreEscena: LyliPov12
+  nombreEscena: Lily Dream
 --- !u!4 &2096517232
 Transform:
   m_ObjectHideFlags: 0

@@ -553,6 +553,8 @@ MonoBehaviour:
     Person1: {fileID: 0}
     Person2: {fileID: 0}
     personajeInvisible: 0
+    apagarSpr1: 0
+    apagarSpr2: 0
   typingSpeed: 0.05
   typingAudioSource: {fileID: 235516212}
 --- !u!4 &235516214
@@ -2955,7 +2957,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   skipOptionsPanel: 1
-  nombreEscena: LyliPov4.5
+  nombreEscena: CartasSceneL
 --- !u!4 &1818325854
 Transform:
   m_ObjectHideFlags: 0

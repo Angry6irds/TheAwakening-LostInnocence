@@ -953,7 +953,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   skipOptionsPanel: 1
-  nombreEscena: CREDITOS
+  nombreEscena: CreditsScene
 --- !u!4 &730354611
 Transform:
   m_ObjectHideFlags: 0

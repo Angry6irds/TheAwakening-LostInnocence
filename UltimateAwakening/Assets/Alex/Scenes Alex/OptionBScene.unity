@@ -132,7 +132,7 @@ GameObject:
   m_Component:
   - component: {fileID: 834685743}
   - component: {fileID: 834685742}
-  - component: {fileID: 834685741}
+  - component: {fileID: 834685744}
   m_Layer: 0
   m_Name: OptionB
   m_TagString: Untagged
@@ -140,21 +140,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &834685741
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 834685740}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4b88ef16cd9834c3d986ceef64e35e85, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  videoPlayer: {fileID: 834685742}
-  buttonPanel: {fileID: 0}
-  firstVideo: {fileID: 32900000, guid: ba055f90ddbe8154ca3d4b8eb1c3201b, type: 3}
 --- !u!328 &834685742
 VideoPlayer:
   m_ObjectHideFlags: 0
@@ -206,6 +191,21 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &834685744
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 834685740}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31dd2de49ce77474bb9cfa6b9d18f7f9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  videoPlayer: {fileID: 834685742}
+  buttonPanel: {fileID: 0}
+  firstVideo: {fileID: 32900000, guid: ba055f90ddbe8154ca3d4b8eb1c3201b, type: 3}
 --- !u!1 &2108712572
 GameObject:
   m_ObjectHideFlags: 0
