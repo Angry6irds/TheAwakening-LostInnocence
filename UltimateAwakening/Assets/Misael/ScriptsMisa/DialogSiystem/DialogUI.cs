@@ -24,8 +24,17 @@ public class DialogUI : MonoBehaviour
     [SerializeField] private TextMeshProUGUI characterName;
     [SerializeField] private TextMeshProUGUI dialogArea;
 
-
-
+    public void SetDialogueFont(TMP_FontAsset font)
+    {
+        if (font != null)
+        {
+            dialogArea.font = font;
+        }
+        else
+        {
+            Debug.Log("Fuente no asignada en el turno de diálogo.");
+        }
+    }
     public void ShowDialogBox()
     {
         dialogBox.gameObject.SetActive(true);

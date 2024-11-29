@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
 [System.Serializable]
 public class DialogueTurn 
@@ -31,4 +32,7 @@ public class DialogueTurn
 
     public bool HideImagePerson1 => hideImagePerson1;
     public bool HideImagePerson2 => hideImagePerson2;
+
+    [SerializeField] private TMP_FontAsset dialogueFont;
+    public TMP_FontAsset DialogueFont => dialogueFont;
 }
