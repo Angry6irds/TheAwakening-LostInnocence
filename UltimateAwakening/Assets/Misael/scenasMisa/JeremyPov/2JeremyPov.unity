@@ -928,6 +928,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 0
     hideImagePerson2: 0
+    dialogueFont: {fileID: 0}
   typingSpeed: 0.05
   typingAudioSource: {fileID: 522563941}
 --- !u!4 &522563943
@@ -1470,7 +1471,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1039902742
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3055,7 +3056,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: 3d6377f173b6f96498db09be22fcb2dc, type: 3}
+  m_Sprite: {fileID: 21300000, guid: d340764bad3f2094ab4056f2ba78f92a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0

@@ -71,6 +71,8 @@ public class DialogManger : MonoBehaviour
             dialogueUI.ClearDialogArea();
             dialogueUI.SetImage1(CurrentTurn.ImagePerson1);
             dialogueUI.SetImage2(CurrentTurn.ImagePerson2);
+            dialogueUI.SetDialogueFont(CurrentTurn.DialogueFont);
+
             yield return StartCoroutine(TypeSentence(CurrentTurn));
 
 
