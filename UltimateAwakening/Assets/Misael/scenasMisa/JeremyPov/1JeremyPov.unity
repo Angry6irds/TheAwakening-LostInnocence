@@ -749,41 +749,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pausaPanel: {fileID: 54799259}
   optionsPanel: {fileID: 1102816639}
-  mainMenuSceneName: MainMenuScene
-  allowedScenes:
-  - 1JeremyPov
-  - 2JeremyPov
-  - 3.5JeremyPov
-  - 3JeremyPov
-  - 4.5JeremyPov
-  - 4JeremyPov
-  - 5JeremyPov
-  - 6JeremyPOV
-  - 7JeremyPov
-  - 8JeremyPov
-  - 9JeremyPov
-  - LillyPOV1
-  - LilyPov2
-  - LilyPov3
-  - LilyPov4
-  - Lilypov5
-  - LilyPov6
-  - LilyPov7
-  - LilyPov8
-  - LilyPov9
-  - LilyPov10
-  - LilyPov11
-  - LyliPov4.5
-  - LyliPov12
-  - LyliPov13
-  - LyliPov14
-  - LyliPov15
-  restrictedScenes:
-  - MainMenuScene
-  - CharacterSelectionScene
-  - CreditsScene
-  - SavesScene
-  - SettingsScene
+  clipPausa: {fileID: 0}
 --- !u!4 &120870331
 Transform:
   m_ObjectHideFlags: 0
@@ -2769,8 +2735,8 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 474263716}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMin: {x: 1, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 20, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -3254,7 +3220,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1102816640
 RectTransform:
   m_ObjectHideFlags: 0
@@ -3769,7 +3735,7 @@ RectTransform:
   m_Father: {fileID: 1098333194}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 10, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
