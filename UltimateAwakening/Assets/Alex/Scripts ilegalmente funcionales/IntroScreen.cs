@@ -30,7 +30,7 @@ public class IntroScreen : MonoBehaviour
         if (warningPanel != null && warningText != null)
         {
             warningPanel.SetActive(true); 
-            warningText.text = "Este material puede no ser apto para todo público, se recomienda discreción...";
+            warningText.text = "Este material contiene escenas y situaciones que no pueden ser aptas para todo público, se recomienda discrecion...";
         }
         else
         {

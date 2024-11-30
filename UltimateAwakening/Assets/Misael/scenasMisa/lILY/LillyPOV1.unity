@@ -374,7 +374,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 716294818}
         m_TargetAssemblyTypeName: PanelPausa, Assembly-CSharp
-        m_MethodName: SalirAlMenu
+        m_MethodName: BackToMainMenu
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -2890,7 +2890,41 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pausaPanel: {fileID: 1481807703}
   optionsPanel: {fileID: 710870559}
-  clipPausa: {fileID: 0}
+  mainMenuSceneName: MainMenuScene
+  allowedScenes:
+  - 1JeremyPov
+  - 2JeremyPov
+  - 3.5JeremyPov
+  - 3JeremyPov
+  - 4.5JeremyPov
+  - 4JeremyPov
+  - 5JeremyPov
+  - 6JeremyPOV
+  - 7JeremyPov
+  - 8JeremyPov
+  - 9JeremyPov
+  - LillyPOV1
+  - LilyPov2
+  - LilyPov3
+  - LilyPov4
+  - Lilypov5
+  - LilyPov6
+  - LilyPov7
+  - LilyPov8
+  - LilyPov9
+  - LilyPov10
+  - LilyPov11
+  - LyliPov4.5
+  - LyliPov12
+  - LyliPov13
+  - LyliPov14
+  - LyliPov15
+  restrictedScenes:
+  - MainMenuScene
+  - CharacterSelectionScene
+  - CreditsScene
+  - SavesScene
+  - SettingsScene
 --- !u!4 &716294819
 Transform:
   m_ObjectHideFlags: 0
@@ -3300,6 +3334,9 @@ MonoBehaviour:
     Person1: {fileID: 0}
     Person2: {fileID: 0}
     personajeInvisible: 0
+    hideImagePerson1: 0
+    hideImagePerson2: 0
+    dialogueFont: {fileID: 0}
   typingSpeed: 0.05
   typingAudioSource: {fileID: 791702087}
 --- !u!4 &791702089
@@ -3758,6 +3795,7 @@ GameObject:
   m_Component:
   - component: {fileID: 921210668}
   - component: {fileID: 921210669}
+  - component: {fileID: 921210670}
   m_Layer: 0
   m_Name: AudioManager
   m_TagString: Untagged
@@ -3876,6 +3914,29 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &921210670
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 921210667}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ddb91f80e98f9ad44b8793c0e359dd83, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  globalAudioSource: {fileID: 921210669}
+  scenesToMute:
+  - MainMenuScene
+  - CreditsScene
+  - Lily Dream
+  - OptionAScene
+  - OptionBScene
+  - Jeremy Dream
+  - CharacterSelectionScene
+  - SavesScene
+  - SettingsScene
 --- !u!1 &962311857
 GameObject:
   m_ObjectHideFlags: 0
