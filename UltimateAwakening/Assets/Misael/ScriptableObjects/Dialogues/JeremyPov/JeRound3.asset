@@ -69,7 +69,7 @@ MonoBehaviour:
     Person2: {fileID: 21300000, guid: 32b6c501f8bd6d049b67f85cc14d3271, type: 3}
     personajeInvisible: 0
     hideImagePerson1: 1
-    hideImagePerson2: 1
+    hideImagePerson2: 0
     dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: 7e4dd5736fa525e45b58e23856c82381, type: 2}
     dialogueLine: "Ah\u2026no. Lo siento ni\xF1o. No puedo darte de mi pan.\r\n"
@@ -78,5 +78,5 @@ MonoBehaviour:
     Person2: {fileID: 21300000, guid: b738313eca11bca4a81ddd58df493c42, type: 3}
     personajeInvisible: 0
     hideImagePerson1: 1
-    hideImagePerson2: 1
+    hideImagePerson2: 0
     dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}

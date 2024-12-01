@@ -21,7 +21,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 0
     hideImagePerson2: 0
-    dialogueFont: {fileID: 0}
+    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "\r\u2026Bueno, podr\xEDa estar peor\r\nAl menos servir\xE1 para
       refugiarnos.\r\n\r\n"

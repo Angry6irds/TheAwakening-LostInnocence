@@ -2890,7 +2890,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pausaPanel: {fileID: 1481807703}
   optionsPanel: {fileID: 710870559}
-  clipPausa: {fileID: 0}
+  mainMenuSceneName: MainMenuScene
+  allowedScenes: []
+  restrictedScenes: []
 --- !u!4 &716294819
 Transform:
   m_ObjectHideFlags: 0
