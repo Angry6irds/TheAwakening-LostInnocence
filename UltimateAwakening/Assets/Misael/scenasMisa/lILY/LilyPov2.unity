@@ -2259,7 +2259,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   skipOptionsPanel: 0
-  nombreEscena: 
+  nombreEscena: LilyPov3
 --- !u!4 &1296144770
 Transform:
   m_ObjectHideFlags: 0

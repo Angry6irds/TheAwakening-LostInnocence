@@ -8,7 +8,8 @@ public class FadeToScene : MonoBehaviour
     public GameObject fadePanel; 
     public float fadeDuration = 5f; 
     public string nextSceneName = "Lily Dream"; 
-    public TextMeshProUGUI dialogueText; 
+    public TextMeshProUGUI dialogueText;
+    public string dialogueline;
 
     private CanvasGroup canvasGroup; 
     private bool isDialogueFinished = false;
@@ -32,7 +33,7 @@ public class FadeToScene : MonoBehaviour
     {
         while (!isDialogueFinished)
         {
-            if (dialogueText != null && dialogueText.text == "(Buenas noches muñequitas)")
+            if (dialogueText != null && dialogueText.text == dialogueline)
             {
                 isDialogueFinished = true;
             }
