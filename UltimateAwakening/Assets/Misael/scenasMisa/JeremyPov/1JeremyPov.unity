@@ -1068,6 +1068,61 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 190490633}
   m_CullTransparentMesh: 1
+--- !u!1 &207002619
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 207002620}
+  - component: {fileID: 207002621}
+  m_Layer: 0
+  m_Name: SingletonGlobal
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &207002620
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 207002619}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -16.151245, y: 148.97787, z: -2.8284874}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1092737056}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &207002621
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 207002619}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ddb91f80e98f9ad44b8793c0e359dd83, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  globalAudioSource: {fileID: 816224851}
+  scenesToMute:
+  - CharacterSelectionScene
+  - CreditsScene
+  - Jeremy Dream
+  - Lily Dream
+  - MainMenuScene
+  - OptionAScene
+  - OptionBScene
+  - SavesScene
+  - SettingsScene
 --- !u!1 &234507921
 GameObject:
   m_ObjectHideFlags: 0
@@ -2229,7 +2284,6 @@ GameObject:
   m_Component:
   - component: {fileID: 816224849}
   - component: {fileID: 816224851}
-  - component: {fileID: 816224850}
   m_Layer: 0
   m_Name: AudioManager
   m_TagString: Untagged
@@ -2252,29 +2306,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1092737056}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &816224850
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 816224848}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ddb91f80e98f9ad44b8793c0e359dd83, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  globalAudioSource: {fileID: 816224851}
-  scenesToMute:
-  - MainMenuScene
-  - CreditsScene
-  - Lily Dream
-  - OptionAScene
-  - OptionBScene
-  - Jeremy Dream
-  - CharacterSelectionScene
-  - SavesScene
-  - SettingsScene
 --- !u!82 &816224851
 AudioSource:
   m_ObjectHideFlags: 0
@@ -3199,6 +3230,7 @@ Transform:
   - {fileID: 120870331}
   - {fileID: 1640321447}
   - {fileID: 816224849}
+  - {fileID: 207002620}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1098333193
