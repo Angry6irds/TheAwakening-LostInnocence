@@ -22,6 +22,7 @@ MonoBehaviour:
     personajeInvisible: 1
     hideImagePerson1: 1
     hideImagePerson2: 1
+    dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "(\xBFPor qu\xE9 nac\xED?)\r\n"
     isPerson1: 1
@@ -30,6 +31,7 @@ MonoBehaviour:
     personajeInvisible: 1
     hideImagePerson1: 0
     hideImagePerson2: 0
+    dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "(Alguien\u2026por favor\u2026ay\xFAdeme\u2026)\r\n"
     isPerson1: 1
@@ -38,3 +40,4 @@ MonoBehaviour:
     personajeInvisible: 1
     hideImagePerson1: 0
     hideImagePerson2: 0
+    dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}

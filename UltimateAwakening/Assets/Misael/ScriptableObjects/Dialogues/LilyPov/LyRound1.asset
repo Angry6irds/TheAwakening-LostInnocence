@@ -21,6 +21,9 @@ MonoBehaviour:
     Person1: {fileID: 21300000, guid: 6b4447a097738a74095bd238f4287617, type: 3}
     Person2: {fileID: 21300000, guid: 080845c2e71958144a010b83c0629f9d, type: 3}
     personajeInvisible: 0
+    hideImagePerson1: 0
+    hideImagePerson2: 0
+    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "Tch\u2026pat\xE9tico. Apuesto a que los dem\xE1s ni\xF1os estar\xE1n
       llorando por \xE9ste lugar.\r\n"
@@ -28,6 +31,9 @@ MonoBehaviour:
     Person1: {fileID: 21300000, guid: 6cdb3ff30c551bf468812ee8fe666fb1, type: 3}
     Person2: {fileID: 21300000, guid: 080845c2e71958144a010b83c0629f9d, type: 3}
     personajeInvisible: 0
+    hideImagePerson1: 0
+    hideImagePerson2: 0
+    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "Tengo miedo\u2026\xBFQu\xE9 pas\xF3 con la casa?\r\n\xBFQu\xE9
       vamos a hacer? \xBFMam\xE1 y los dem\xE1s d\xF3nde est\xE1n?\r\n"
@@ -35,6 +41,9 @@ MonoBehaviour:
     Person1: {fileID: 21300000, guid: 32b6c501f8bd6d049b67f85cc14d3271, type: 3}
     Person2: {fileID: 21300000, guid: d78d57608e63fd14e919650066b2b2e4, type: 3}
     personajeInvisible: 0
+    hideImagePerson1: 0
+    hideImagePerson2: 0
+    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "\xBFPorqu\xE9 estar\xEDas asustada?...\xBFNo lo ves?\n\xC9ste
       lugar ahora es nuestro, y no hay m\xE1s ni\xF1os molestos y podemos hacer lo
@@ -43,6 +52,9 @@ MonoBehaviour:
     Person1: {fileID: 21300000, guid: 32b6c501f8bd6d049b67f85cc14d3271, type: 3}
     Person2: {fileID: 21300000, guid: d78d57608e63fd14e919650066b2b2e4, type: 3}
     personajeInvisible: 0
+    hideImagePerson1: 0
+    hideImagePerson2: 0
+    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: " \xBFNo\u2026tienes miedo? \xBFPorqu\xE9 te alegra que no est\xE9n
       los dem\xE1s ni\xF1os?\r\nNuestra casa est\xE1 destruida\u2026\r\n\xBFQu\xE9
@@ -51,6 +63,9 @@ MonoBehaviour:
     Person1: {fileID: 21300000, guid: 6f5af7c2528659b4697eeff2e9ba0387, type: 3}
     Person2: {fileID: 21300000, guid: a24674ee8bc2cbe4bb2b4be0cf790a12, type: 3}
     personajeInvisible: 0
+    hideImagePerson1: 0
+    hideImagePerson2: 0
+    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "Pues tendremos que encontrar otro lugar para vivir, no tiene sentido
       quedarnos aqu\xED, todo est\xE1 destruido, solo conseguiremos morir de fr\xEDo.
@@ -59,3 +74,6 @@ MonoBehaviour:
     Person1: {fileID: 21300000, guid: 6cdb3ff30c551bf468812ee8fe666fb1, type: 3}
     Person2: {fileID: 21300000, guid: 080845c2e71958144a010b83c0629f9d, type: 3}
     personajeInvisible: 0
+    hideImagePerson1: 0
+    hideImagePerson2: 0
+    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}

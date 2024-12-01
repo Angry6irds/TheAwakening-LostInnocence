@@ -749,7 +749,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pausaPanel: {fileID: 54799259}
   optionsPanel: {fileID: 1102816639}
-  clipPausa: {fileID: 0}
+  mainMenuSceneName: MainMenuScene
+  allowedScenes: []
+  restrictedScenes: []
 --- !u!4 &120870331
 Transform:
   m_ObjectHideFlags: 0
@@ -1334,7 +1336,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1485607608}
         m_TargetAssemblyTypeName: EscenasJeremy, Assembly-CSharp
-        m_MethodName: CambiarEscena2
+        m_MethodName: CambiarEscena15
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1862,7 +1864,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Back
+  m_text: Regresar
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: b8a73ce1dc40b934896e9ca33774b3c8, type: 2}
   m_sharedMaterial: {fileID: 3564356279882549179, guid: b8a73ce1dc40b934896e9ca33774b3c8, type: 2}
@@ -2230,17 +2232,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ddb91f80e98f9ad44b8793c0e359dd83, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  globalAudioSource: {fileID: 816224851}
-  scenesToMute:
-  - MainMenuScene
-  - CreditsScene
-  - Lily Dream
-  - OptionAScene
-  - OptionBScene
-  - Jeremy Dream
-  - CharacterSelectionScene
-  - SavesScene
-  - SettingsScene
+  globalAudioSource: {fileID: 0}
+  scenesToMute: []
 --- !u!82 &816224851
 AudioSource:
   m_ObjectHideFlags: 0
@@ -2735,8 +2728,8 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 474263716}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 1, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 20, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -3163,8 +3156,8 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 120870331}
-  - {fileID: 1640321447}
   - {fileID: 816224849}
+  - {fileID: 1640321447}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1098333193
@@ -3220,7 +3213,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1102816640
 RectTransform:
   m_ObjectHideFlags: 0
@@ -3735,7 +3728,7 @@ RectTransform:
   m_Father: {fileID: 1098333194}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
+  m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 10, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -4061,7 +4054,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1485607608}
         m_TargetAssemblyTypeName: EscenasJeremy, Assembly-CSharp
-        m_MethodName: CambiarEscena2
+        m_MethodName: CambiarEscena15
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}

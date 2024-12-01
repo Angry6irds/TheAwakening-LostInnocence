@@ -21,7 +21,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
-    dialogueFont: {fileID: 11400000, guid: 72cd3fc0fe3ccae4ab6633c31ee8db23, type: 2}
+    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "Bueno, encontraste lo que quer\xEDas.\r\nV\xE1monos ya.\r\n"
     isPerson1: 0

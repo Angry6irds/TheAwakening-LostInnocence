@@ -747,7 +747,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Back
+  m_text: Regresar
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: b8a73ce1dc40b934896e9ca33774b3c8, type: 2}
   m_sharedMaterial: {fileID: 3564356279882549179, guid: b8a73ce1dc40b934896e9ca33774b3c8, type: 2}
@@ -2890,41 +2890,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pausaPanel: {fileID: 1481807703}
   optionsPanel: {fileID: 710870559}
-  mainMenuSceneName: MainMenuScene
-  allowedScenes:
-  - 1JeremyPov
-  - 2JeremyPov
-  - 3.5JeremyPov
-  - 3JeremyPov
-  - 4.5JeremyPov
-  - 4JeremyPov
-  - 5JeremyPov
-  - 6JeremyPOV
-  - 7JeremyPov
-  - 8JeremyPov
-  - 9JeremyPov
-  - LillyPOV1
-  - LilyPov2
-  - LilyPov3
-  - LilyPov4
-  - Lilypov5
-  - LilyPov6
-  - LilyPov7
-  - LilyPov8
-  - LilyPov9
-  - LilyPov10
-  - LilyPov11
-  - LyliPov4.5
-  - LyliPov12
-  - LyliPov13
-  - LyliPov14
-  - LyliPov15
-  restrictedScenes:
-  - MainMenuScene
-  - CharacterSelectionScene
-  - CreditsScene
-  - SavesScene
-  - SettingsScene
+  clipPausa: {fileID: 0}
 --- !u!4 &716294819
 Transform:
   m_ObjectHideFlags: 0
