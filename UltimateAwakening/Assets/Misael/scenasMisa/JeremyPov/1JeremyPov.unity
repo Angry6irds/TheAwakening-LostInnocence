@@ -2232,7 +2232,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ddb91f80e98f9ad44b8793c0e359dd83, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  globalAudioSource: {fileID: 0}
+  globalAudioSource: {fileID: 816224851}
   scenesToMute: []
 --- !u!82 &816224851
 AudioSource:
