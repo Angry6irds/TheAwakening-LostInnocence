@@ -1729,9 +1729,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 494435096}
-  - component: {fileID: 494435098}
+  - component: {fileID: 494435097}
   m_Layer: 0
-  m_Name: Main menu
+  m_Name: SceneAudioManager
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1745,14 +1745,14 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 494435095}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1050.7625, y: 487.54913, z: -7.7122636}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -60.450806, y: 155.33847, z: -0.987802}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 1092737056}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &494435098
+--- !u!114 &494435097
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1761,9 +1761,34 @@ MonoBehaviour:
   m_GameObject: {fileID: 494435095}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f3eae93830214e6ba4e27b4ec16523a, type: 3}
+  m_Script: {fileID: 11500000, guid: 9dfc131c90e436940808d66b11a23afc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  sceneAudioSource: {fileID: 816224851}
+  sceneAudios:
+  - sceneNames:
+    - 1JeremyPov
+    - CartasScene1J
+    audioClip: {fileID: 8300000, guid: 1a9cd9b603caa9b478646ed0fe35731d, type: 3}
+  - sceneNames:
+    - 1.5JeremyPov
+    - 2JeremyPov
+    audioClip: {fileID: 8300000, guid: a67c4af87f901e24183d1ce333206cee, type: 3}
+  - sceneNames:
+    - 3JeremyPov
+    - 3.5JeremyPov
+    audioClip: {fileID: 8300000, guid: 653267a6b19d2e94db109ee20db234bd, type: 3}
+  - sceneNames:
+    - 4JeremyPov
+    - 4.5JeremyPov
+    - 5JeremyPov
+    - 6JeremyPOV
+    - 7JeremyPov
+    - 8JeremyPov
+    audioClip: {fileID: 8300000, guid: bff5fd4f8a401754096bcca68546666e, type: 3}
+  - sceneNames:
+    - 9JeremyPov
+    audioClip: {fileID: 8300000, guid: 1a9cd9b603caa9b478646ed0fe35731d, type: 3}
 --- !u!1 &547899893
 GameObject:
   m_ObjectHideFlags: 0
@@ -3199,6 +3224,7 @@ Transform:
   - {fileID: 120870331}
   - {fileID: 1640321447}
   - {fileID: 816224849}
+  - {fileID: 494435096}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1098333193
@@ -5806,4 +5832,3 @@ SceneRoots:
   - {fileID: 850550841}
   - {fileID: 1857732608}
   - {fileID: 1092737056}
-  - {fileID: 494435096}
