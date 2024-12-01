@@ -750,8 +750,40 @@ MonoBehaviour:
   pausaPanel: {fileID: 54799259}
   optionsPanel: {fileID: 1102816639}
   mainMenuSceneName: MainMenuScene
-  allowedScenes: []
-  restrictedScenes: []
+  allowedScenes:
+  - 1JeremyPov
+  - 2JeremyPov
+  - 3.5JeremyPov
+  - 3JeremyPov
+  - 4.5JeremyPov
+  - 4JeremyPov
+  - 5JeremyPov
+  - 6JeremyPOV
+  - 7JeremyPov
+  - 8JeremyPov
+  - 9JeremyPov
+  - LillyPOV1
+  - LilyPov2
+  - LilyPov3
+  - LilyPov4
+  - Lilypov5
+  - LilyPov6
+  - LilyPov7
+  - LilyPov8
+  - LilyPov9
+  - LilyPov10
+  - LilyPov11
+  - LyliPov4.5
+  - LyliPov12
+  - LyliPov13
+  - LyliPov14
+  - LyliPov15
+  restrictedScenes:
+  - MainMenuScene
+  - CharacterSelectionScene
+  - CreditsScene
+  - SavesScene
+  - SettingsScene
 --- !u!4 &120870331
 Transform:
   m_ObjectHideFlags: 0
@@ -1036,61 +1068,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 190490633}
   m_CullTransparentMesh: 1
---- !u!1 &207002619
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 207002620}
-  - component: {fileID: 207002621}
-  m_Layer: 0
-  m_Name: SingletonGlobal
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &207002620
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 207002619}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -16.151245, y: 148.97787, z: -2.8284874}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1092737056}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &207002621
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 207002619}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ddb91f80e98f9ad44b8793c0e359dd83, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  globalAudioSource: {fileID: 816224851}
-  scenesToMute:
-  - CharacterSelectionScene
-  - CreditsScene
-  - Jeremy Dream
-  - Lily Dream
-  - MainMenuScene
-  - OptionAScene
-  - OptionBScene
-  - SavesScene
-  - SettingsScene
 --- !u!1 &234507921
 GameObject:
   m_ObjectHideFlags: 0
@@ -1391,7 +1368,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1485607608}
         m_TargetAssemblyTypeName: EscenasJeremy, Assembly-CSharp
-        m_MethodName: CambiarEscena15
+        m_MethodName: CambiarEscena2
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1919,7 +1896,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Regresar
+  m_text: Back
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: b8a73ce1dc40b934896e9ca33774b3c8, type: 2}
   m_sharedMaterial: {fileID: 3564356279882549179, guid: b8a73ce1dc40b934896e9ca33774b3c8, type: 2}
@@ -2252,6 +2229,7 @@ GameObject:
   m_Component:
   - component: {fileID: 816224849}
   - component: {fileID: 816224851}
+  - component: {fileID: 816224850}
   m_Layer: 0
   m_Name: AudioManager
   m_TagString: Untagged
@@ -2274,8 +2252,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1092737056}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-<<<<<<< HEAD
-=======
 --- !u!114 &816224850
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2289,8 +2265,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   globalAudioSource: {fileID: 816224851}
-  scenesToMute: []
->>>>>>> ed03b6581f35742d642bd2321e890983a953acfb
+  scenesToMute:
+  - MainMenuScene
+  - CreditsScene
+  - Lily Dream
+  - OptionAScene
+  - OptionBScene
+  - Jeremy Dream
+  - CharacterSelectionScene
+  - SavesScene
+  - SettingsScene
 --- !u!82 &816224851
 AudioSource:
   m_ObjectHideFlags: 0
@@ -3213,12 +3197,8 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 120870331}
-  - {fileID: 816224849}
-<<<<<<< HEAD
-  - {fileID: 207002620}
-=======
   - {fileID: 1640321447}
->>>>>>> ed03b6581f35742d642bd2321e890983a953acfb
+  - {fileID: 816224849}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1098333193
@@ -4115,7 +4095,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1485607608}
         m_TargetAssemblyTypeName: EscenasJeremy, Assembly-CSharp
-        m_MethodName: CambiarEscena15
+        m_MethodName: CambiarEscena2
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
