@@ -22,6 +22,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 0
     hideImagePerson2: 0
+    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "\xBFJeremy? \xBFD\xF3nde est\xE1s? Te\u2026\xBFfuiste?\r\n"
     isPerson1: 0
@@ -30,6 +31,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 0
     hideImagePerson2: 0
+    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: 4889972fd1e35274f80e518c99546591, type: 2}
     dialogueLine: " Es como \xE9l\u2026\xBFno es as\xED? \r\n"
     isPerson1: 0
@@ -38,6 +40,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
+    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: " \xBFQui\xE9n dijo eso?\r\n"
     isPerson1: 0
@@ -46,6 +49,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 0
     hideImagePerson2: 0
+    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: 7e4dd5736fa525e45b58e23856c82381, type: 2}
     dialogueLine: "Solo te lastimar\xE1 al final\u2026"
     isPerson1: 0
@@ -54,3 +58,4 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
+    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}

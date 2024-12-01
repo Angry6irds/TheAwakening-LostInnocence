@@ -17,6 +17,12 @@ public class EscenasJeremy : MonoBehaviour
         SceneManager.LoadScene("1JeremyPov");
     }
 
+    public void CambiarEscena15()
+    {
+
+        SceneManager.LoadScene("1.5JeremyPov");
+    }
+
     public void CambiarEscena2()
     {
        

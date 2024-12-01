@@ -21,6 +21,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
+    dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: 839186ab631a8ba49872107c2dfaccad, type: 2}
     dialogueLine: "Shhh\u2026No quieres perder \xE9ste juego. \xBFO s\xED?\r\n"
     isPerson1: 0
@@ -29,6 +30,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
+    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "(\xBFUn juego? \xBFQu\xE9 juego?\r\n\xBFQu\xE9 est\xE1 haciendo?)\r\n"
     isPerson1: 1
@@ -37,6 +39,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
+    dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: '(Es muy pesado, me duele.) '
     isPerson1: 1
@@ -45,6 +48,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
+    dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "No\u2026 Detente. No me hagas da\xF1o\u2026 \r\n"
     isPerson1: 1
@@ -53,6 +57,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
+    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "(Alguien\u2026quien sea\u2026 \r\nPor favor ay\xFAdenme\u2026)\r\n"
     isPerson1: 1
@@ -61,6 +66,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
+    dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: 839186ab631a8ba49872107c2dfaccad, type: 2}
     dialogueLine: "Har\xE9 lo que yo quiera, te guste o no. \xA1Es el castigo por
       ser una mala ni\xF1a, tu madre est\xE1 muy decepcionada de ti! \r\n\r\n"
@@ -70,6 +76,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
+    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "\xA1No! \xA1Ya basta, detente! \xA1Me duele pap\xE1! \xA1Me voy
       a portar bien, te lo prometo!\r\n\r\n"
@@ -79,6 +86,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
+    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: 839186ab631a8ba49872107c2dfaccad, type: 2}
     dialogueLine: "\xA1C\xE1llate! \xA1Solo c\xE1llate un rato!  No tardar\xE9 mucho,
       eres tan bonita, aunque muy desobediente\u2026\r\n\r\n"
@@ -88,6 +96,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
+    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: 839186ab631a8ba49872107c2dfaccad, type: 2}
     dialogueLine: "S\xED te quedas quieta te alimentar\xE9, s\xED? Deber\xE1s agradecerme
       linda\u2026\r\n"
@@ -97,6 +106,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
+    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "(Su\xE9ltame\u2026)\r\n"
     isPerson1: 1
@@ -105,6 +115,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
+    dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: 2f7d8bf8d4de8754b9a15d564e26d094, type: 2}
     dialogueLine: "\xA1\xA1\xA1MALDITA!!! \xA1\xBFC\xD3MO PUDISTE HACERME ESTO?! 
       \xA1\xC9L ES M\xCDO, NO TUYO! \xA1\xA1\xA1LARGATE DE AQUI DE UNA VEZ!!!\r\n\r\n"
@@ -114,3 +125,4 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
+    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}

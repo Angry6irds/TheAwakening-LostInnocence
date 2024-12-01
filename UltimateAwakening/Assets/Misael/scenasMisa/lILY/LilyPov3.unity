@@ -390,6 +390,9 @@ MonoBehaviour:
     Person1: {fileID: 0}
     Person2: {fileID: 0}
     personajeInvisible: 0
+    hideImagePerson1: 0
+    hideImagePerson2: 0
+    dialogueFont: {fileID: 0}
   typingSpeed: 0.05
   typingAudioSource: {fileID: 98071529}
 --- !u!4 &98071531
@@ -2430,7 +2433,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: c2b2366288dafb74cb17169a81fada4b, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 8a19a6ddd01ed1f43a938dc4bde62295, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0

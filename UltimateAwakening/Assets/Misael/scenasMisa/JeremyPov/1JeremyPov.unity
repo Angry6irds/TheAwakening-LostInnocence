@@ -750,40 +750,8 @@ MonoBehaviour:
   pausaPanel: {fileID: 54799259}
   optionsPanel: {fileID: 1102816639}
   mainMenuSceneName: MainMenuScene
-  allowedScenes:
-  - 1JeremyPov
-  - 2JeremyPov
-  - 3.5JeremyPov
-  - 3JeremyPov
-  - 4.5JeremyPov
-  - 4JeremyPov
-  - 5JeremyPov
-  - 6JeremyPOV
-  - 7JeremyPov
-  - 8JeremyPov
-  - 9JeremyPov
-  - LillyPOV1
-  - LilyPov2
-  - LilyPov3
-  - LilyPov4
-  - Lilypov5
-  - LilyPov6
-  - LilyPov7
-  - LilyPov8
-  - LilyPov9
-  - LilyPov10
-  - LilyPov11
-  - LyliPov4.5
-  - LyliPov12
-  - LyliPov13
-  - LyliPov14
-  - LyliPov15
-  restrictedScenes:
-  - MainMenuScene
-  - CharacterSelectionScene
-  - CreditsScene
-  - SavesScene
-  - SettingsScene
+  allowedScenes: []
+  restrictedScenes: []
 --- !u!4 &120870331
 Transform:
   m_ObjectHideFlags: 0
@@ -1423,7 +1391,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1485607608}
         m_TargetAssemblyTypeName: EscenasJeremy, Assembly-CSharp
-        m_MethodName: CambiarEscena2
+        m_MethodName: CambiarEscena15
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1951,7 +1919,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Back
+  m_text: Regresar
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: b8a73ce1dc40b934896e9ca33774b3c8, type: 2}
   m_sharedMaterial: {fileID: 3564356279882549179, guid: b8a73ce1dc40b934896e9ca33774b3c8, type: 2}
@@ -2306,6 +2274,23 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1092737056}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+<<<<<<< HEAD
+=======
+--- !u!114 &816224850
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 816224848}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ddb91f80e98f9ad44b8793c0e359dd83, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  globalAudioSource: {fileID: 0}
+  scenesToMute: []
+>>>>>>> ed03b6581f35742d642bd2321e890983a953acfb
 --- !u!82 &816224851
 AudioSource:
   m_ObjectHideFlags: 0
@@ -3228,9 +3213,12 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 120870331}
-  - {fileID: 1640321447}
   - {fileID: 816224849}
+<<<<<<< HEAD
   - {fileID: 207002620}
+=======
+  - {fileID: 1640321447}
+>>>>>>> ed03b6581f35742d642bd2321e890983a953acfb
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1098333193
@@ -4127,7 +4115,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1485607608}
         m_TargetAssemblyTypeName: EscenasJeremy, Assembly-CSharp
-        m_MethodName: CambiarEscena2
+        m_MethodName: CambiarEscena15
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}

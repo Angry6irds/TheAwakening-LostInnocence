@@ -22,6 +22,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
+    dialogueFont: {fileID: 0}
   - <Character>k__BackingField: {fileID: 11400000, guid: 2f7d8bf8d4de8754b9a15d564e26d094, type: 2}
     dialogueLine: "\xA1Ya callate! \xBFQui\xE9n te hizo creer que un perd\xF3n ser\xE1
       suficiente?! La pagaras muy caro ni\xF1a idiota.!\r\n"
@@ -31,6 +32,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
+    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "No! Mam\xE1, \xA1no me dejes!\r\n"
     isPerson1: 1
@@ -39,6 +41,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
+    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
   - <Character>k__BackingField: {fileID: 11400000, guid: 839186ab631a8ba49872107c2dfaccad, type: 2}
     dialogueLine: "Te dije que te quedaras callada ni\xF1a\u2026Esto ser\xE1 peor
       para ti\r\n"
@@ -48,3 +51,4 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
+    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
