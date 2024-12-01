@@ -2437,14 +2437,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a2f7e19aa0de9b946be844e50ab9225a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-<<<<<<< HEAD
-  pausaPanel: {fileID: 1481807703}
-  optionsPanel: {fileID: 710870559}
-  mainMenuSceneName: MainMenuScene
-  allowedScenes: []
-  restrictedScenes: []
---- !u!4 &716294819
-=======
   pausaPanel: {fileID: 1228889841}
   optionsPanel: {fileID: 15671893}
   mainMenuSceneName: MainMenuScene
@@ -2483,7 +2475,6 @@ MonoBehaviour:
   - SavesScene
   - SettingsScene
 --- !u!4 &682580092
->>>>>>> 698a9e1b1216cc4ac860ced1653c4a09e8401cab
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
