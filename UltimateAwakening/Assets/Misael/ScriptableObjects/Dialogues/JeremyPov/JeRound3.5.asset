@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   dialogueTurnsList:
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
-    dialogueLine: "Ya me cans\xE9\u2026\xBFPodemos descansar un rato?"
+    dialogueLine: "Ya me cans\xE9\u2026 \xBFPodemos descansar un rato?"
     isPerson1: 0
     Person1: {fileID: 21300000, guid: dc32f401de7d50c4e9f3596cabd0ad29, type: 3}
     Person2: {fileID: 21300000, guid: 32b6c501f8bd6d049b67f85cc14d3271, type: 3}
@@ -22,8 +22,9 @@ MonoBehaviour:
     hideImagePerson1: 0
     hideImagePerson2: 0
     dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
-    dialogueLine: "\xBFQu\xE9 no entiendes? \xA1Camina!\r\n"
+    dialogueLine: "\xBFQu\xE9 parte no entiendes? \xA1Camina!\r\n"
     isPerson1: 1
     Person1: {fileID: 21300000, guid: d78d57608e63fd14e919650066b2b2e4, type: 3}
     Person2: {fileID: 21300000, guid: 6cdb3ff30c551bf468812ee8fe666fb1, type: 3}
@@ -31,3 +32,4 @@ MonoBehaviour:
     hideImagePerson1: 0
     hideImagePerson2: 0
     dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    keepTextAndHideSprite: 0

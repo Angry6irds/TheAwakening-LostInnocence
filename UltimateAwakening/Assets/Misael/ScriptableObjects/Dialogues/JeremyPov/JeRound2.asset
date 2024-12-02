@@ -23,6 +23,7 @@ MonoBehaviour:
     hideImagePerson1: 1
     hideImagePerson2: 1
     dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "(Ahora que tiene otra vez su est\xFApido juguete, espero que me
       deje en paz\u2026)\r\n"
@@ -33,6 +34,7 @@ MonoBehaviour:
     hideImagePerson1: 1
     hideImagePerson2: 1
     dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
+    keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "\xBFPorqu\xE9 est\xE1s llorando?\r\n\xA1No puede ser que est\xE9s
       llorando por algo tan insignificante!\r\n\xA1\xA1Deja de llorar!!\r\n"
@@ -43,6 +45,7 @@ MonoBehaviour:
     hideImagePerson1: 1
     hideImagePerson2: 1
     dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "Estamos completamente solos, no tenemos a nadie m\xE1s y s\xF3lo
       podemos sobrevivir por nuestra propia cuenta.\r\n\r\n"
@@ -53,9 +56,10 @@ MonoBehaviour:
     hideImagePerson1: 1
     hideImagePerson2: 1
     dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
-    dialogueLine: "(Y \xE9sa, es nuestra nueva realidad...demonios, \xBFD\xF3nde
-      est\xE1 mam\xE1?)\r\n"
+    dialogueLine: "(Y \xE9sa, es nuestra nueva realidad...demonios \xBFD\xF3nde est\xE1
+      mam\xE1?)\r\n"
     isPerson1: 1
     Person1: {fileID: 21300000, guid: d25c1a80482c9df4f9bdd875e751d3c5, type: 3}
     Person2: {fileID: 21300000, guid: 32b6c501f8bd6d049b67f85cc14d3271, type: 3}
@@ -63,3 +67,4 @@ MonoBehaviour:
     hideImagePerson1: 1
     hideImagePerson2: 1
     dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
+    keepTextAndHideSprite: 0

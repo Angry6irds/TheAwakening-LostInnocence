@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   dialogueTurnsList:
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
-    dialogueLine: "(\xBFQu\xE9 pas\xF3 con el orfanato\u2026 y mi Mam\xE1? No nos
+    dialogueLine: "(\xBFQu\xE9 pas\xF3 con el orfanato\u2026 y mi mam\xE1? No nos
       fuimos por mucho tiempo, en verdad espero que mi madre est\xE9 bien, donde
       quiera que est\xE9\u2026)"
     isPerson1: 1
@@ -24,8 +24,9 @@ MonoBehaviour:
     hideImagePerson1: 0
     hideImagePerson2: 0
     dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
+    keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
-    dialogueLine: "V\xE1monos"
+    dialogueLine: "V\xE1monos."
     isPerson1: 1
     Person1: {fileID: 21300000, guid: d78d57608e63fd14e919650066b2b2e4, type: 3}
     Person2: {fileID: 21300000, guid: 32b6c501f8bd6d049b67f85cc14d3271, type: 3}
@@ -33,6 +34,7 @@ MonoBehaviour:
     hideImagePerson1: 0
     hideImagePerson2: 0
     dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "\xBFPuedo tomar tu mano?\r\n"
     isPerson1: 0
@@ -42,8 +44,9 @@ MonoBehaviour:
     hideImagePerson1: 0
     hideImagePerson2: 0
     dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
-    dialogueLine: No
+    dialogueLine: No.
     isPerson1: 1
     Person1: {fileID: 21300000, guid: d78d57608e63fd14e919650066b2b2e4, type: 3}
     Person2: {fileID: 21300000, guid: b738313eca11bca4a81ddd58df493c42, type: 3}
@@ -51,6 +54,7 @@ MonoBehaviour:
     hideImagePerson1: 0
     hideImagePerson2: 0
     dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "(Por m\xE1s que la deteste, debo de cuidar de ella de ahora en
       adelante, al menos hasta que encontremos a mi mam\xE1\u2026) \r\n"
@@ -61,6 +65,7 @@ MonoBehaviour:
     hideImagePerson1: 0
     hideImagePerson2: 0
     dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
+    keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: " Buenas noches. Disculpe, \xBFtendr\xE1 un poco de comida que
       pudiera darnos? "
@@ -71,6 +76,7 @@ MonoBehaviour:
     hideImagePerson1: 1
     hideImagePerson2: 0
     dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 7e4dd5736fa525e45b58e23856c82381, type: 2}
     dialogueLine: "Ah\u2026no. Lo siento ni\xF1o. No puedo darte de mi pan.\r\n"
     isPerson1: 0
@@ -80,3 +86,4 @@ MonoBehaviour:
     hideImagePerson1: 1
     hideImagePerson2: 0
     dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    keepTextAndHideSprite: 1

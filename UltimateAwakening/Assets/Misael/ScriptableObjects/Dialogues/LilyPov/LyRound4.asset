@@ -23,6 +23,7 @@ MonoBehaviour:
     hideImagePerson1: 0
     hideImagePerson2: 0
     dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
+    keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "(Espero poder encontrar algo.\r\nTiene que haber algo, lo que
       sea que me recuerde a mi hogar feliz\u2026)\r"
@@ -33,6 +34,7 @@ MonoBehaviour:
     hideImagePerson1: 0
     hideImagePerson2: 0
     dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
+    keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "\xBFPuedes ver algo?\r\n"
     isPerson1: 1
@@ -42,6 +44,7 @@ MonoBehaviour:
     hideImagePerson1: 0
     hideImagePerson2: 0
     dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: " No\u2026 Tu busca por aqu\xED, yo buscar\xE9 all\xE1. "
     isPerson1: 0
@@ -51,9 +54,9 @@ MonoBehaviour:
     hideImagePerson1: 0
     hideImagePerson2: 0
     dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
-    dialogueLine: "(Jeremy ten\xEDa raz\xF3n, solo hay rocas y madera aqu\xED\u2026
-      oh)\r\n"
+    dialogueLine: "(Jeremy ten\xEDa raz\xF3n, solo hay rocas y madera aqu\xED...)\n\xBFEh?\r\n"
     isPerson1: 1
     Person1: {fileID: 21300000, guid: e197baed25b0b9f498a1edf0a95130a3, type: 3}
     Person2: {fileID: 21300000, guid: 080845c2e71958144a010b83c0629f9d, type: 3}
@@ -61,3 +64,4 @@ MonoBehaviour:
     hideImagePerson1: 0
     hideImagePerson2: 0
     dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
+    keepTextAndHideSprite: 0

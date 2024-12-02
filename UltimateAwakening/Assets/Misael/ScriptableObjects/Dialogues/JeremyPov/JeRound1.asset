@@ -24,6 +24,7 @@ MonoBehaviour:
     hideImagePerson1: 0
     hideImagePerson2: 0
     dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
+    keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "Como sea\u2026\r                     \nTu busca por aqu\xED, y
       yo buscar\xE9 por all\xE1.\r\n"
@@ -34,6 +35,7 @@ MonoBehaviour:
     hideImagePerson1: 0
     hideImagePerson2: 0
     dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "(\xBFPara qu\xE9 me molesto? No habr\xE1 nada. Le callar\xE9 la
       boca a esa ni-)\r\n"
@@ -44,9 +46,10 @@ MonoBehaviour:
     hideImagePerson1: 0
     hideImagePerson2: 0
     dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
+    keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "(\xBFQu\xE9\u2026?\r\nN-no\u2026no es real\u2026\r\nEspero que
-      sea de una de esas mu\xF1ecas tenebrosas\u2026 pero se ve tan real\u2026)\r\n\r\n"
+      sea de una de esas mu\xF1ecas tenebrosas\u2026 Pero se ve tan real\u2026)\r\n\r\n"
     isPerson1: 1
     Person1: {fileID: 21300000, guid: 7984f644e8b2aaf4aa4ae9241f3cb698, type: 3}
     Person2: {fileID: 21300000, guid: ea7b52346dafabe42b7e08eed5fbda68, type: 3}
@@ -54,3 +57,4 @@ MonoBehaviour:
     hideImagePerson1: 0
     hideImagePerson2: 0
     dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
+    keepTextAndHideSprite: 0

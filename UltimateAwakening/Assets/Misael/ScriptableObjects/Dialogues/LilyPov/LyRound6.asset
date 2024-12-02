@@ -24,6 +24,7 @@ MonoBehaviour:
     hideImagePerson1: 1
     hideImagePerson2: 1
     dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: Bueno...
     isPerson1: 1
@@ -33,9 +34,10 @@ MonoBehaviour:
     hideImagePerson1: 1
     hideImagePerson2: 1
     dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
-    dialogueLine: "(Tengo miedo. Mis amigos ya no est\xE1n y mami tampoco, \xBFestar\xE1n
-      bien? \xBFpor qu\xE9 no nos esperaron?)\r\n\r"
+    dialogueLine: "(Tengo miedo. Mis amigos ya no est\xE1n y mami tampoco, \xBFEstar\xE1n
+      bien? \xBFPor qu\xE9 no nos esperaron?)\r\n\r"
     isPerson1: 1
     Person1: {fileID: 21300000, guid: 15aa9bc3121af9b49b46e4e41b7da14d, type: 3}
     Person2: {fileID: 21300000, guid: 080845c2e71958144a010b83c0629f9d, type: 3}
@@ -43,6 +45,7 @@ MonoBehaviour:
     hideImagePerson1: 1
     hideImagePerson2: 1
     dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
+    keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "(\xBFPor qu\xE9 las personas s\xF3lo nos miran y no nos ayudan?\r\n\xBFPor
       qu\xE9 nos miran de esa manera?\r\nNo somos monstruos.)\r\n"
@@ -53,9 +56,10 @@ MonoBehaviour:
     hideImagePerson1: 1
     hideImagePerson2: 1
     dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
+    keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
-    dialogueLine: "(Ya ha pasado mucho tiempo. Mami\u2026 \xBFd\xF3nde est\xE1s?
-      se hace de noche y tengo mucha hambre\u2026 )\r\n\r\n"
+    dialogueLine: "(Ya ha pasado mucho tiempo. Mami\u2026 \xBFD\xF3nde est\xE1s?
+      \nSe hace de noche y tengo mucha hambre\u2026 )\r\n\r\n"
     isPerson1: 1
     Person1: {fileID: 21300000, guid: 7001bec378b267c42b452b060e82b1cf, type: 3}
     Person2: {fileID: 21300000, guid: 080845c2e71958144a010b83c0629f9d, type: 3}
@@ -63,8 +67,9 @@ MonoBehaviour:
     hideImagePerson1: 1
     hideImagePerson2: 1
     dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
+    keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
-    dialogueLine: "Ya me cans\xE9\u2026\xBFPodemos descansar un rato?\r\n"
+    dialogueLine: "Ya me cans\xE9\u2026 \xBFPodemos descansar un rato?\r\n"
     isPerson1: 1
     Person1: {fileID: 21300000, guid: 6f5af7c2528659b4697eeff2e9ba0387, type: 3}
     Person2: {fileID: 21300000, guid: a24674ee8bc2cbe4bb2b4be0cf790a12, type: 3}
@@ -72,6 +77,7 @@ MonoBehaviour:
     hideImagePerson1: 1
     hideImagePerson2: 1
     dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "No, tenemos que llegar a alg\xFAn lado.\r\n"
     isPerson1: 0
@@ -81,3 +87,4 @@ MonoBehaviour:
     hideImagePerson1: 1
     hideImagePerson2: 1
     dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    keepTextAndHideSprite: 0

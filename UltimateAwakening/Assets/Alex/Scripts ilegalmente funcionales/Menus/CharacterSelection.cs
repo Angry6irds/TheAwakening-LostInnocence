@@ -46,7 +46,7 @@ public class CharacterSelection : MonoBehaviour
             buttonAnimator.SetTrigger("PlayButtonAnimation");
             fadeAnimator.SetTrigger("StartFade");
             yield return new WaitForSeconds(3f);
-            SceneManager.LoadScene("1JeremyPov");
+            SceneManager.LoadScene("1.1JeremyPov");
 
         }
         else if (isGirlSelected)

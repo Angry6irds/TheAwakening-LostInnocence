@@ -393,6 +393,7 @@ MonoBehaviour:
     hideImagePerson1: 0
     hideImagePerson2: 0
     dialogueFont: {fileID: 0}
+    keepTextAndHideSprite: 0
   typingSpeed: 0.05
   typingAudioSource: {fileID: 98071529}
 --- !u!4 &98071531
@@ -1680,7 +1681,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -18.619293, y: 10.4734}
+  m_AnchoredPosition: {x: -18.619263, y: 10.473389}
   m_SizeDelta: {x: 280.9202, y: 158.0175}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &890542406

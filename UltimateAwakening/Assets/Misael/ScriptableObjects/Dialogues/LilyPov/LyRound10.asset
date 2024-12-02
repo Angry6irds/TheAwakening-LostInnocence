@@ -23,9 +23,10 @@ MonoBehaviour:
     hideImagePerson1: 0
     hideImagePerson2: 0
     dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
+    keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "(\xA1Ya s\xE9! \xA1Quiz\xE1s a Jeremy le alegrar\xE1 jugar un
-      poco! Espero que est\xE1 vez acepte\u2026)"
+      poco! Espero que \xE9sta vez acepte\u2026)"
     isPerson1: 1
     Person1: {fileID: 21300000, guid: 0d2ad052016b9c44296ad11aa5e4353b, type: 3}
     Person2: {fileID: 21300000, guid: 5cb2c2be7f26e1f41bbd3b9367dd13d1, type: 3}
@@ -33,8 +34,9 @@ MonoBehaviour:
     hideImagePerson1: 0
     hideImagePerson2: 0
     dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
+    keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
-    dialogueLine: "Jeremy\u2026\xBFJugar\xEDas conmigo?\r\nPor lo menos para tener\u2026un
+    dialogueLine: "Jeremy\u2026 \xBFJugar\xEDas conmigo?\r\nPor lo menos para tener\u2026un
       buen momento juntos\u2026\r\n"
     isPerson1: 1
     Person1: {fileID: 21300000, guid: 6f5af7c2528659b4697eeff2e9ba0387, type: 3}
@@ -43,6 +45,7 @@ MonoBehaviour:
     hideImagePerson1: 0
     hideImagePerson2: 0
     dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "No voy a jugar\u2026 du\xE9rmete de una vez.\r\n"
     isPerson1: 0
@@ -52,8 +55,9 @@ MonoBehaviour:
     hideImagePerson1: 0
     hideImagePerson2: 0
     dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
-    dialogueLine: "(Lo sab\xEDa \xBFPor qu\xE9 nunca quiere jugar conmigo?)\r\n"
+    dialogueLine: "(Lo sab\xEDa. \xBFPor qu\xE9 nunca quiere jugar conmigo?)\r\n"
     isPerson1: 1
     Person1: {fileID: 21300000, guid: 0d2ad052016b9c44296ad11aa5e4353b, type: 3}
     Person2: {fileID: 21300000, guid: 080845c2e71958144a010b83c0629f9d, type: 3}
@@ -61,3 +65,4 @@ MonoBehaviour:
     hideImagePerson1: 0
     hideImagePerson2: 0
     dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
+    keepTextAndHideSprite: 0
