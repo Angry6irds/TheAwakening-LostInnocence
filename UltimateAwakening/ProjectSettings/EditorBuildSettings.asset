@@ -149,4 +149,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Misael/scenasMisa/lILY/CartasSceneL.unity
     guid: 43f8c2273640d9b4688f1ca928f1f205
+  - enabled: 1
+    path: Assets/Alex/Scenes Alex/Jeremy Dream.unity
+    guid: ce9fb6038095d7b4e87bc44ffb5e778f
   m_configObjects: {}
