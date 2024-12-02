@@ -152,4 +152,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Alex/Scenes Alex/Jeremy Dream.unity
     guid: ce9fb6038095d7b4e87bc44ffb5e778f
+  - enabled: 1
+    path: Assets/Alex/Scenes Alex/Final Jeremy.unity
+    guid: 8db92b6d123dfe042a94d41624854fe2
   m_configObjects: {}

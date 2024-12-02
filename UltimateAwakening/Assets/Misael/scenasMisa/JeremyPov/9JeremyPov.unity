@@ -131,7 +131,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 86772397}
-  - component: {fileID: 86772396}
+  - component: {fileID: 86772398}
   m_Layer: 0
   m_Name: FadeManagerFinal
   m_TagString: Untagged
@@ -139,23 +139,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &86772396
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 86772395}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cf56b875d51b5464db76c67b4b5b9cad, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  fadePanel: {fileID: 246626926}
-  fadeDuration: 5.2
-  nextSceneName: CreditsScene
-  dialogueText: {fileID: 992339781}
-  transitionMusic: {fileID: 658713517}
 --- !u!4 &86772397
 Transform:
   m_ObjectHideFlags: 0
@@ -171,6 +154,23 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &86772398
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 86772395}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10ed88c4fef374a42a2bc4978865103c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  fadePanel: {fileID: 246626926}
+  fadeDuration: 5
+  nextSceneName: Final Jeremy
+  dialogueText: {fileID: 992339781}
+  dialogueline: "\xBFQui\xE9n eres?"
 --- !u!1 &129471004
 GameObject:
   m_ObjectHideFlags: 0
@@ -385,7 +385,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -13.349, y: 7.5089}
+  m_AnchoredPosition: {x: -13.348999, y: 7.508911}
   m_SizeDelta: {x: 198.6758, y: 111.7551}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!225 &246626928
