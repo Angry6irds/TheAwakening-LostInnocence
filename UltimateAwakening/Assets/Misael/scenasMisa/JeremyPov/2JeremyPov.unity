@@ -819,7 +819,7 @@ AudioSource:
   m_GameObject: {fileID: 522563940}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: 24300002, guid: b16dbceedda0b6846aa46ee625b016fc, type: 2}
   m_audioClip: {fileID: 8300000, guid: 651fa85678bb1154f975e9820be34172, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 0.089
@@ -929,6 +929,7 @@ MonoBehaviour:
     hideImagePerson1: 0
     hideImagePerson2: 0
     dialogueFont: {fileID: 0}
+    keepTextAndHideSprite: 0
   typingSpeed: 0.05
   typingAudioSource: {fileID: 522563941}
 --- !u!4 &522563943
@@ -1471,7 +1472,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &1039902742
 MonoBehaviour:
   m_ObjectHideFlags: 0
