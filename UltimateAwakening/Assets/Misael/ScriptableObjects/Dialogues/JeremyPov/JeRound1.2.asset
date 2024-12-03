@@ -68,7 +68,7 @@ MonoBehaviour:
     dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
     keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
-    dialogueLine: "Como si hubiera algo que valga la pena conservar\u2026\r\nV\xE1monos.\r\n\n"
+    dialogueLine: "Como si hubiera algo que valga la pena conservar\u2026V\xE1monos\r.\r"
     isPerson1: 1
     Person1: {fileID: 21300000, guid: f3bea3c6c4f0c7f48a423deae1c34bcd, type: 3}
     Person2: {fileID: 21300000, guid: 6cdb3ff30c551bf468812ee8fe666fb1, type: 3}
