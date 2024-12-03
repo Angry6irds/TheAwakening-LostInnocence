@@ -30,7 +30,7 @@ public class IntroScreen : MonoBehaviour
         if (warningPanel != null && warningText != null)
         {
             warningPanel.SetActive(true); 
-            warningText.text = "Este material contiene escenas y situaciones que no pueden ser aptas para todo público, se recomienda discrecion...";
+            warningText.text = "Advertencia: Este juego contiene tematicas sensibles como el abuso, la perdida, la desesperacios y la manupulacion Juega bajo tu propio criterio.";
         }
         else
         {
