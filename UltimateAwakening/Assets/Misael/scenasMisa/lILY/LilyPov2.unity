@@ -275,8 +275,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: b8a73ce1dc40b934896e9ca33774b3c8, type: 2}
-  m_sharedMaterial: {fileID: 3564356279882549179, guid: b8a73ce1dc40b934896e9ca33774b3c8, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 155d947197809de449864555a537fefd, type: 2}
+  m_sharedMaterial: {fileID: 4108619193736750613, guid: 155d947197809de449864555a537fefd, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -300,8 +300,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 15
-  m_fontSizeBase: 15
+  m_fontSize: 18
+  m_fontSizeBase: 18
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -530,8 +530,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: No nos iremos hasta que encontremos algo.
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: b8a73ce1dc40b934896e9ca33774b3c8, type: 2}
-  m_sharedMaterial: {fileID: 3564356279882549179, guid: b8a73ce1dc40b934896e9ca33774b3c8, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 28389904c1e60a44f9d4fee9e4ef469a, type: 2}
+  m_sharedMaterial: {fileID: -8271438148789862372, guid: 28389904c1e60a44f9d4fee9e4ef469a, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -921,6 +921,7 @@ MonoBehaviour:
     hideImagePerson1: 0
     hideImagePerson2: 0
     dialogueFont: {fileID: 0}
+    keepTextAndHideSprite: 0
   typingSpeed: 0.05
   typingAudioSource: {fileID: 496022553}
 --- !u!4 &496022555
@@ -1806,8 +1807,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "Por favor, solo ser\xE1 una cosa.\r\n\n\n"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: b8a73ce1dc40b934896e9ca33774b3c8, type: 2}
-  m_sharedMaterial: {fileID: 3564356279882549179, guid: b8a73ce1dc40b934896e9ca33774b3c8, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 28389904c1e60a44f9d4fee9e4ef469a, type: 2}
+  m_sharedMaterial: {fileID: -8271438148789862372, guid: 28389904c1e60a44f9d4fee9e4ef469a, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []

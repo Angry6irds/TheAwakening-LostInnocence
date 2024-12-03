@@ -22,7 +22,7 @@ MonoBehaviour:
     personajeInvisible: 1
     hideImagePerson1: 0
     hideImagePerson2: 0
-    dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
+    dialogueFont: {fileID: 11400000, guid: eb035ee545846124393b734f6f197151, type: 2}
     keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "(Espero poder encontrar algo.\r\nTiene que haber algo, lo que
@@ -33,7 +33,7 @@ MonoBehaviour:
     personajeInvisible: 1
     hideImagePerson1: 0
     hideImagePerson2: 0
-    dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
+    dialogueFont: {fileID: 11400000, guid: eb035ee545846124393b734f6f197151, type: 2}
     keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "\xBFPuedes ver algo?\r\n"
@@ -43,7 +43,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 0
     hideImagePerson2: 0
-    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    dialogueFont: {fileID: 11400000, guid: 155d947197809de449864555a537fefd, type: 2}
     keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: " No\u2026 Tu busca por aqu\xED, yo buscar\xE9 all\xE1. "
@@ -53,7 +53,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 0
     hideImagePerson2: 0
-    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    dialogueFont: {fileID: 11400000, guid: 155d947197809de449864555a537fefd, type: 2}
     keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "(Jeremy ten\xEDa raz\xF3n, solo hay rocas y madera aqu\xED...)\n\xBFEh?\r\n"
@@ -63,5 +63,5 @@ MonoBehaviour:
     personajeInvisible: 1
     hideImagePerson1: 0
     hideImagePerson2: 0
-    dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
+    dialogueFont: {fileID: 11400000, guid: eb035ee545846124393b734f6f197151, type: 2}
     keepTextAndHideSprite: 0

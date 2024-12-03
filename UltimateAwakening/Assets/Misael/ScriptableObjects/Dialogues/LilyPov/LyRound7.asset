@@ -21,7 +21,8 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 0
     hideImagePerson2: 0
-    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    dialogueFont: {fileID: 11400000, guid: 155d947197809de449864555a537fefd, type: 2}
+    keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: Lo siento...
     isPerson1: 1
@@ -30,4 +31,5 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 0
     hideImagePerson2: 0
-    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    dialogueFont: {fileID: 11400000, guid: 155d947197809de449864555a537fefd, type: 2}
+    keepTextAndHideSprite: 0

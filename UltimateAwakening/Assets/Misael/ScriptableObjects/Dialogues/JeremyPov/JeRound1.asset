@@ -23,7 +23,7 @@ MonoBehaviour:
     personajeInvisible: 1
     hideImagePerson1: 0
     hideImagePerson2: 0
-    dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
+    dialogueFont: {fileID: 11400000, guid: eb035ee545846124393b734f6f197151, type: 2}
     keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "Como sea\u2026\r                     \nTu busca por aqu\xED, y
@@ -34,7 +34,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 0
     hideImagePerson2: 0
-    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    dialogueFont: {fileID: 11400000, guid: 155d947197809de449864555a537fefd, type: 2}
     keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "(\xBFPara qu\xE9 me molesto? No habr\xE1 nada. Le callar\xE9 la
@@ -45,7 +45,7 @@ MonoBehaviour:
     personajeInvisible: 1
     hideImagePerson1: 0
     hideImagePerson2: 0
-    dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
+    dialogueFont: {fileID: 11400000, guid: eb035ee545846124393b734f6f197151, type: 2}
     keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "(\xBFQu\xE9\u2026?\r\nN-no\u2026no es real\u2026\r\nEspero que
@@ -56,5 +56,5 @@ MonoBehaviour:
     personajeInvisible: 1
     hideImagePerson1: 0
     hideImagePerson2: 0
-    dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
+    dialogueFont: {fileID: 11400000, guid: eb035ee545846124393b734f6f197151, type: 2}
     keepTextAndHideSprite: 0

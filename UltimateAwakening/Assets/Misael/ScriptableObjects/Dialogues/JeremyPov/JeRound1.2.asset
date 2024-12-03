@@ -24,7 +24,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 0
     hideImagePerson2: 0
-    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    dialogueFont: {fileID: 11400000, guid: 155d947197809de449864555a537fefd, type: 2}
     keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "\xBFEntonces nos iremos? No quiero\u2026\r\n"
@@ -34,7 +34,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 0
     hideImagePerson2: 0
-    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    dialogueFont: {fileID: 11400000, guid: 155d947197809de449864555a537fefd, type: 2}
     keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "No tenemos otra opci\xF3n."
@@ -44,7 +44,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 0
     hideImagePerson2: 0
-    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    dialogueFont: {fileID: 11400000, guid: 155d947197809de449864555a537fefd, type: 2}
     keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "Anda, v\xE1monos."
@@ -54,7 +54,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 0
     hideImagePerson2: 0
-    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    dialogueFont: {fileID: 11400000, guid: 155d947197809de449864555a537fefd, type: 2}
     keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "Espera. Al menos llev\xE9monos un recuerdo.  \xBFNo quieres llevarte
@@ -65,7 +65,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 0
     hideImagePerson2: 0
-    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    dialogueFont: {fileID: 11400000, guid: 155d947197809de449864555a537fefd, type: 2}
     keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "Como si hubiera algo que valga la pena conservar\u2026V\xE1monos\r.\r"
@@ -75,5 +75,5 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 0
     hideImagePerson2: 0
-    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    dialogueFont: {fileID: 11400000, guid: 155d947197809de449864555a537fefd, type: 2}
     keepTextAndHideSprite: 0

@@ -23,7 +23,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 0
     hideImagePerson2: 0
-    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    dialogueFont: {fileID: 11400000, guid: 155d947197809de449864555a537fefd, type: 2}
     keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "Tch\u2026pat\xE9tico. Apuesto a que los dem\xE1s ni\xF1os estar\xE1n
@@ -34,7 +34,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 0
     hideImagePerson2: 0
-    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    dialogueFont: {fileID: 11400000, guid: 155d947197809de449864555a537fefd, type: 2}
     keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "Tengo miedo\u2026\xBFQu\xE9 pas\xF3 con la casa?\r\n\xBFQu\xE9
@@ -45,7 +45,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 0
     hideImagePerson2: 0
-    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    dialogueFont: {fileID: 11400000, guid: 155d947197809de449864555a537fefd, type: 2}
     keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "\xBFPorqu\xE9 estar\xEDas asustada?...\xBFNo lo ves?\n\xC9ste
@@ -57,7 +57,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 0
     hideImagePerson2: 0
-    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    dialogueFont: {fileID: 11400000, guid: 155d947197809de449864555a537fefd, type: 2}
     keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: " \xBFNo\u2026tienes miedo? \xBFPorqu\xE9 te alegra que no est\xE9n
@@ -69,7 +69,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 0
     hideImagePerson2: 0
-    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    dialogueFont: {fileID: 11400000, guid: 155d947197809de449864555a537fefd, type: 2}
     keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "Pues tendremos que encontrar otro lugar para vivir, no tiene sentido
@@ -81,5 +81,5 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 0
     hideImagePerson2: 0
-    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    dialogueFont: {fileID: 11400000, guid: 155d947197809de449864555a537fefd, type: 2}
     keepTextAndHideSprite: 0

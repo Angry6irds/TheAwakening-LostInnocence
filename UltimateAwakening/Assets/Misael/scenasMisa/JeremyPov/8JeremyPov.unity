@@ -842,6 +842,7 @@ MonoBehaviour:
     hideImagePerson1: 0
     hideImagePerson2: 0
     dialogueFont: {fileID: 0}
+    keepTextAndHideSprite: 0
   typingSpeed: 0.05
   typingAudioSource: {fileID: 373440677}
 --- !u!4 &373440679
@@ -1546,8 +1547,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: b8a73ce1dc40b934896e9ca33774b3c8, type: 2}
-  m_sharedMaterial: {fileID: 3564356279882549179, guid: b8a73ce1dc40b934896e9ca33774b3c8, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 155d947197809de449864555a537fefd, type: 2}
+  m_sharedMaterial: {fileID: 4108619193736750613, guid: 155d947197809de449864555a537fefd, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1571,8 +1572,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 15
-  m_fontSizeBase: 15
+  m_fontSize: 18
+  m_fontSizeBase: 18
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -2114,7 +2115,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -24.901695, y: 14.007198}
+  m_AnchoredPosition: {x: -24.901672, y: 14.007202}
   m_SizeDelta: {x: 257.4207, y: 144.802}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1304534305
@@ -3243,7 +3244,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -22.6414, y: 12.7358}
+  m_AnchoredPosition: {x: -22.641418, y: 12.735779}
   m_SizeDelta: {x: 252.3496, y: 141.9467}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!225 &1873154375

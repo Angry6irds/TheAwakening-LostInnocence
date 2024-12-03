@@ -22,7 +22,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 0
     hideImagePerson2: 0
-    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    dialogueFont: {fileID: 11400000, guid: 155d947197809de449864555a537fefd, type: 2}
     keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "(Porque ese momento, \xA1\xBFpor qu\xE9?!, \xA1\xBFpor qu\xE9?!)\r\n"
@@ -32,7 +32,7 @@ MonoBehaviour:
     personajeInvisible: 1
     hideImagePerson1: 0
     hideImagePerson2: 0
-    dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
+    dialogueFont: {fileID: 11400000, guid: eb035ee545846124393b734f6f197151, type: 2}
     keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "(Doy asco\u2026 perd\xF3n por asustarte, Jeremy)\r\n"
@@ -42,7 +42,7 @@ MonoBehaviour:
     personajeInvisible: 1
     hideImagePerson1: 0
     hideImagePerson2: 0
-    dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
+    dialogueFont: {fileID: 11400000, guid: eb035ee545846124393b734f6f197151, type: 2}
     keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "(\xBFJeremy? \xBFD\xF3nde est\xE1s? Te\u2026\xBFfuiste?)\r\n"
@@ -52,7 +52,7 @@ MonoBehaviour:
     personajeInvisible: 1
     hideImagePerson1: 0
     hideImagePerson2: 0
-    dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
+    dialogueFont: {fileID: 11400000, guid: eb035ee545846124393b734f6f197151, type: 2}
     keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "(No lo encuentro\u2026)\r\n(Tengo mucho miedo\u2026)\r\n\r\n"
@@ -62,7 +62,7 @@ MonoBehaviour:
     personajeInvisible: 1
     hideImagePerson1: 0
     hideImagePerson2: 0
-    dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
+    dialogueFont: {fileID: 11400000, guid: eb035ee545846124393b734f6f197151, type: 2}
     keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 4889972fd1e35274f80e518c99546591, type: 2}
     dialogueLine: "Es como \xE9l\u2026 \xBFNo es as\xED? \r\n"
@@ -72,7 +72,7 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
-    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    dialogueFont: {fileID: 11400000, guid: 155d947197809de449864555a537fefd, type: 2}
     keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "\xBFQui\xE9n dijo eso?\r\n"
@@ -82,7 +82,7 @@ MonoBehaviour:
     personajeInvisible: 1
     hideImagePerson1: 0
     hideImagePerson2: 0
-    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    dialogueFont: {fileID: 11400000, guid: 155d947197809de449864555a537fefd, type: 2}
     keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 4889972fd1e35274f80e518c99546591, type: 2}
     dialogueLine: "Solo te lastimar\xE1 al final\u2026\r\n"
@@ -92,5 +92,5 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
-    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    dialogueFont: {fileID: 11400000, guid: 155d947197809de449864555a537fefd, type: 2}
     keepTextAndHideSprite: 0

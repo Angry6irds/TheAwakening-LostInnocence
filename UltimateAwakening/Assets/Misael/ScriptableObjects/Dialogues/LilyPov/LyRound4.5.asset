@@ -21,7 +21,8 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
-    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    dialogueFont: {fileID: 11400000, guid: 155d947197809de449864555a537fefd, type: 2}
+    keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "Bueno, encontraste lo que quer\xEDas.\r\nV\xE1monos ya.\r\n"
     isPerson1: 0
@@ -30,7 +31,8 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
-    dialogueFont: {fileID: 11400000, guid: 72cd3fc0fe3ccae4ab6633c31ee8db23, type: 2}
+    dialogueFont: {fileID: 11400000, guid: 155d947197809de449864555a537fefd, type: 2}
+    keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: f1e74aa3990e7ab4885bf9d5beccd98f, type: 2}
     dialogueLine: "(Mam\xE1\u2026te extra\xF1o mucho.\r\nTengo miedo, no s\xE9 qu\xE9
       hacer o a d\xF3nde ir\u2026\r\nQuiero abrazarte y que me consueles.\r\nQuiero
@@ -41,7 +43,8 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
-    dialogueFont: {fileID: 11400000, guid: 4d813c1b5c247f14d9d8bf164f3a20c4, type: 2}
+    dialogueFont: {fileID: 11400000, guid: eb035ee545846124393b734f6f197151, type: 2}
+    keepTextAndHideSprite: 0
   - <Character>k__BackingField: {fileID: 11400000, guid: 905b5c51828720a42b7682bd860dbec3, type: 2}
     dialogueLine: "\xBF\xA1Porqu\xE9 est\xE1s llorando?! \xA1No puede ser que llores
       por algo tan tonto e insignificante! \xA1\xA1Deja de llorar!! "
@@ -51,4 +54,5 @@ MonoBehaviour:
     personajeInvisible: 0
     hideImagePerson1: 1
     hideImagePerson2: 1
-    dialogueFont: {fileID: 11400000, guid: fd4911b6028661c448fc448c5a770ac9, type: 2}
+    dialogueFont: {fileID: 11400000, guid: 155d947197809de449864555a537fefd, type: 2}
+    keepTextAndHideSprite: 0
