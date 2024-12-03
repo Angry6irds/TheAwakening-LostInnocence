@@ -1701,7 +1701,7 @@ MonoBehaviour:
   fadeDuration: 3
   nextSceneName: Lily Dream
   dialogueText: {fileID: 13582780}
-  dialogueline: "(Buenas noches mu\xF1equitas)"
+  dialogueline: "(Buenas noches mu\xF1equitas.)"
 --- !u!4 &862823041
 Transform:
   m_ObjectHideFlags: 0
@@ -2467,6 +2467,7 @@ MonoBehaviour:
     hideImagePerson1: 0
     hideImagePerson2: 0
     dialogueFont: {fileID: 0}
+    keepTextAndHideSprite: 0
   typingSpeed: 0.05
   typingAudioSource: {fileID: 1294902094}
 --- !u!4 &1294902096
