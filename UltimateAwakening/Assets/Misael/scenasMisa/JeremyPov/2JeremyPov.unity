@@ -2654,7 +2654,7 @@ MonoBehaviour:
   fadeDuration: 3
   nextSceneName: 3JeremyPov
   dialogueText: {fileID: 30154977}
-  dialogueline: "(Y \xE9sa, es nuestra nueva realidad...demonios, \xBFD\xF3nde est\xE1
+  dialogueline: "(Y \xE9sa, es nuestra nueva realidad...demonios \xBFD\xF3nde est\xE1
     mam\xE1?)"
 --- !u!4 &1640610214
 Transform:

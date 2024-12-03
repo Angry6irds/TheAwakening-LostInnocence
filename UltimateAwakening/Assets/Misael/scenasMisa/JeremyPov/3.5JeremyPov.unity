@@ -1712,7 +1712,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -2.3576965, y: 1.3262024}
+  m_AnchoredPosition: {x: -2.357666, y: 1.3261719}
   m_SizeDelta: {x: 286.9532, y: 161.4112}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!225 &792203252
@@ -1909,7 +1909,7 @@ MonoBehaviour:
   fadeDuration: 3
   nextSceneName: 4JeremyPov
   dialogueText: {fileID: 418370538}
-  dialogueline: "\xBFQu\xE9 no entiendes? \xA1Camina!"
+  dialogueline: "\xBFQu\xE9 parte no entiendes? \xA1Camina!"
 --- !u!4 &962469930
 Transform:
   m_ObjectHideFlags: 0
@@ -3475,6 +3475,7 @@ MonoBehaviour:
     hideImagePerson1: 0
     hideImagePerson2: 0
     dialogueFont: {fileID: 0}
+    keepTextAndHideSprite: 0
   typingSpeed: 0.05
   typingAudioSource: {fileID: 2079776619}
 --- !u!4 &2079776621
