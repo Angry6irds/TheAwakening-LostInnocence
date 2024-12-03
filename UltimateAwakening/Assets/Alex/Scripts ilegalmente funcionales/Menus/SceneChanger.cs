@@ -14,4 +14,16 @@ public class SceneChanger : MonoBehaviour
     {
         Application.Quit();
     }
+
+    public void CambiarEscenaConDelay(string sceneName)
+    {
+        StartCoroutine(CargarEscenaConDelay(sceneName, 1.2f));
+    }
+
+    private IEnumerator CargarEscenaConDelay(string sceneName, float delay)
+    {
+        yield return new WaitForSeconds(delay);
+        SceneManager.LoadScene(sceneName);
+    }
+
 }

@@ -2308,7 +2308,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   skipOptionsPanel: 1
-  nombreEscena: 1.3JeremyPov
+  nombreEscena: 1JeremyPov
 --- !u!4 &1296144770
 Transform:
   m_ObjectHideFlags: 0

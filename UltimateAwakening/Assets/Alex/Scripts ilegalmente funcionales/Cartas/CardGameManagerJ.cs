@@ -1,3 +1,5 @@
+using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -39,6 +41,14 @@ public class CardGameManagerJ : MonoBehaviour
 
     public void ContinueGame()
     {
-        SceneManager.LoadScene("1.5JeremyPov"); 
+        StartCoroutine(CargarEscenaConDelay()); 
+    }
+
+    
+
+    public IEnumerator CargarEscenaConDelay()
+    {
+        yield return new WaitForSeconds(1.2f);
+        SceneManager.LoadScene("1.5JeremyPov");
     }
 }

@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -39,6 +40,14 @@ public class CardGameManagerL : MonoBehaviour
 
     public void ContinueGame()
     {
-        SceneManager.LoadScene("LilyPov4.3"); 
+        StartCoroutine(CargarEscenaConDelay());
+    }
+
+
+
+    public IEnumerator CargarEscenaConDelay()
+    {
+        yield return new WaitForSeconds(1.2f);
+        SceneManager.LoadScene("LilyPov4.3");
     }
 }

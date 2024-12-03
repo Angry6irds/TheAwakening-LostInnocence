@@ -84,4 +84,15 @@ public class EscenasLily : MonoBehaviour
         //StartCoroutine(Delay());
         SceneManager.LoadScene("LyliPov15");
     }
+
+    public void CambiarEscenaConDelay(string sceneName)
+    {
+        StartCoroutine(CargarEscenaConDelay(sceneName, 1.2f));
+    }
+
+    private IEnumerator CargarEscenaConDelay(string sceneName, float delay)
+    {
+        yield return new WaitForSeconds(delay);
+        SceneManager.LoadScene(sceneName);
+    }
 }

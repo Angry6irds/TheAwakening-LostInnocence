@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.Video;
 using UnityEngine.SceneManagement;
@@ -53,11 +54,21 @@ void PlaySecondVideo(VideoPlayer vp)
 
     public void LoadOptionA()
     {
-        SceneManager.LoadScene("OptionAScene"); 
+        StartCoroutine(CargarEscenaConDelayA());
     }
 
     public void LoadOptionB()
     {
-        SceneManager.LoadScene("OptionBScene"); 
+        StartCoroutine(CargarEscenaConDelayB());
+    }
+    public IEnumerator CargarEscenaConDelayA()
+    {
+        yield return new WaitForSeconds(1.2f);
+        SceneManager.LoadScene("OptionAScene");
+    }
+    public IEnumerator CargarEscenaConDelayB()
+    {
+        yield return new WaitForSeconds(1.2f);
+        SceneManager.LoadScene("OptionBScene");
     }
 }
