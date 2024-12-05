@@ -66,7 +66,7 @@ public class EscenasJeremy : MonoBehaviour
 
     public void CambiarEscenaConDelay(string sceneName)
     {
-        StartCoroutine(CargarEscenaConDelay(sceneName, 1.2f));
+        StartCoroutine(CargarEscenaConDelay(sceneName, 1f));
     }
 
     private IEnumerator CargarEscenaConDelay(string sceneName, float delay)

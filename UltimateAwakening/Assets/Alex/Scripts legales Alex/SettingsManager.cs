@@ -16,8 +16,7 @@ public class SettingsManager : MonoBehaviour
     void Start()
     {
         string savedLanguage = PlayerPrefs.GetString("language", "English");
-        UpdateLanguageUI(savedLanguage);
-       
+        UpdateLanguageUI(savedLanguage);       
     }
     void UpdateLanguageUI(string language)
     {

@@ -48,7 +48,7 @@ public class CardGameManagerJ : MonoBehaviour
 
     public IEnumerator CargarEscenaConDelay()
     {
-        yield return new WaitForSeconds(1.2f);
+        yield return new WaitForSeconds(1f);
         SceneManager.LoadScene("1.5JeremyPov");
     }
 }

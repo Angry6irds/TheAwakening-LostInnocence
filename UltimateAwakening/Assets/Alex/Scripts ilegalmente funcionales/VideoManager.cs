@@ -63,12 +63,12 @@ void PlaySecondVideo(VideoPlayer vp)
     }
     public IEnumerator CargarEscenaConDelayA()
     {
-        yield return new WaitForSeconds(1.2f);
+        yield return new WaitForSeconds(1f);
         SceneManager.LoadScene("OptionAScene");
     }
     public IEnumerator CargarEscenaConDelayB()
     {
-        yield return new WaitForSeconds(1.2f);
+        yield return new WaitForSeconds(1f);
         SceneManager.LoadScene("OptionBScene");
     }
 }
