@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -7,7 +8,9 @@ public class PanelPausa : MonoBehaviour
     public GameObject optionsPanel;
     public string mainMenuSceneName = "MainMenuScene"; 
     public string[] allowedScenes; 
-    public string[] restrictedScenes; 
+    public string[] restrictedScenes;
+
+    private readonly List<AudioSource> pausedSources = new List<AudioSource>();
 
     private void Start()
     {
@@ -29,26 +32,35 @@ public class PanelPausa : MonoBehaviour
     {
         pausaPanel.SetActive(true);
         Time.timeScale = 0f;
-
-        AudioSource[] audios = FindObjectsByType<AudioSource>();
-
-        foreach (AudioSource a in audios)
-        {
-            a.Pause();
-        }
+        PausePlayingAudio();
     }
 
     public void Resume()
     {
         pausaPanel.SetActive(false);
         Time.timeScale = 1f;
+        ResumePausedAudio();
+    }
 
-        AudioSource[] audios = FindObjectsByType<AudioSource>();
-
-        foreach (AudioSource a in audios)
+    private void PausePlayingAudio()
+    {
+        foreach (AudioSource source in FindObjectsByType<AudioSource>())
         {
-            a.Play();
+            if (!source.isPlaying)
+                continue;
+            source.Pause();
+            pausedSources.Add(source);
         }
+    }
+
+    private void ResumePausedAudio()
+    {
+        foreach (AudioSource source in pausedSources)
+        {
+            if (source != null)
+                source.UnPause();
+        }
+        pausedSources.Clear();
     }
 
     public void Opciones()
@@ -67,14 +79,7 @@ public class PanelPausa : MonoBehaviour
     {
         pausaPanel.SetActive(false);
         Time.timeScale = 1f;
-
-        AudioSource[] audios = FindObjectsByType<AudioSource>();
-
-        foreach (AudioSource a in audios)
-        {
-            a.Play();
-        }
-
+        ResumePausedAudio();
         SceneManager.LoadScene(mainMenuSceneName);
     }
 
