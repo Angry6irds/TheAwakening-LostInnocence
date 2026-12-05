@@ -20,6 +20,8 @@ public class SettingsManager : MonoBehaviour
     }
     void UpdateLanguageUI(string language)
     {
+        if (languageText == null)
+            return;
         languageText.text = language;
     }
 }
