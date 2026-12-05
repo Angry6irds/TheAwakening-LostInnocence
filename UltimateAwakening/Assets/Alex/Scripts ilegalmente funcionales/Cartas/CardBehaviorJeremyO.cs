@@ -24,7 +24,7 @@ public class CardBehaviorJeremyO: MonoBehaviour
                 cardImage.sprite = cardSprite; 
                 cardText.text = description; 
             }
-            FindObjectOfType<CardGameManagerJeremy>().CardFound();
+            FindAnyObjectByType<CardGameManagerJeremy>().CardFound();
         }
     }
 

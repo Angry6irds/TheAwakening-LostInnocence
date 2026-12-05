@@ -24,7 +24,7 @@ public class CardBehaviorL : MonoBehaviour
                 cardImage.sprite = cardSprite; 
                 cardText.text = description; 
             }
-            FindObjectOfType<CardGameManagerL>().CardFound();
+            FindAnyObjectByType<CardGameManagerL>().CardFound();
         }
     }
 

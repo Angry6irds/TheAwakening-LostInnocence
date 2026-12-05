@@ -33,7 +33,7 @@ public class CardBehaviorJ : MonoBehaviour
                 backgroundCanvasGroup.interactable = false; 
                 backgroundCanvasGroup.blocksRaycasts = false; 
             }
-            FindObjectOfType<CardGameManagerJ>().CardFound();
+            FindAnyObjectByType<CardGameManagerJ>().CardFound();
         }
     }
 
