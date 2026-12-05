@@ -33,7 +33,7 @@ public class FadeToSceneWithMusicL : MonoBehaviour
     {
         while (!isDialogueFinished)
         {
-            if (dialogueText != null && dialogueText.text == "Solo te lastimará al final…")
+            if (dialogueText != null && dialogueText.text == "Solo te lastimarÃ¡ al finalâ€¦")
             {
                 isDialogueFinished = true;
             }

@@ -63,7 +63,7 @@ public class TransitionManagerJeremy : MonoBehaviour
             }
             else
             {
-                Debug.LogError("La función " + sceneFunctionName + " no existe en el script EscenasJeremy.");
+                Debug.LogError("La funciÃ³n " + sceneFunctionName + " no existe en el script EscenasJeremy.");
             }
         }
     }

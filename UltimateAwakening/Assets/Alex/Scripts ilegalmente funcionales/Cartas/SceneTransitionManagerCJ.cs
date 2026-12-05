@@ -63,7 +63,7 @@ public class SceneTransitionManagerCJ : MonoBehaviour
             }
             else
             {
-                Debug.LogError("La función " + sceneFunctionName + " no existe en el script CardGameManagerJ.");
+                Debug.LogError("La funciÃ³n " + sceneFunctionName + " no existe en el script CardGameManagerJ.");
             }
         }
     }

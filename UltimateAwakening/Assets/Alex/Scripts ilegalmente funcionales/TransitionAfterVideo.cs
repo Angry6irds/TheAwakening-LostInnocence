@@ -8,7 +8,7 @@ public class TransitionAfterVideo : MonoBehaviour
     public VideoPlayer videoPlayer; 
     public CanvasGroup fadePanel; 
     public float fadeDuration = 3f; 
-    [Tooltip("Nombre de la escena a la que se cambiar· despuÈs del video")]
+    [Tooltip("Nombre de la escena a la que se cambiar√° despu√©s del video")]
     public string nextSceneName = "NextScene"; 
 
     private bool isFading = false; 
@@ -63,7 +63,7 @@ public class TransitionAfterVideo : MonoBehaviour
         }
         else
         {
-            Debug.LogError("El nombre de la siguiente escena no est· configurado en el Inspector.");
+            Debug.LogError("El nombre de la siguiente escena no est√° configurado en el Inspector.");
         }
     }
 }

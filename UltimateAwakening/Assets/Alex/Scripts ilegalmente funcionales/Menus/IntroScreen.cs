@@ -29,7 +29,7 @@ public class IntroScreen : MonoBehaviour
         if (warningPanel != null && warningText != null)
         {
             warningPanel.SetActive(true); 
-            warningText.text = "Advertencia: Este juego contiene tematicas sensibles como el abuso, la perdida, la desesperacios y la manupulacion Juega bajo tu propio criterio.";
+            warningText.text = "Advertencia: Este juego contiene tematicas sensibles como el abuso, la perdida, la desesperacion y la manipulacion. Juega bajo tu propio criterio.";
         }
         else
         {

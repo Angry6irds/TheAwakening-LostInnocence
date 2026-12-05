@@ -27,7 +27,7 @@ public class DialogUI : MonoBehaviour
         }
         else
         {
-            Debug.Log("Fuente no asignada en el turno de di·logo.");
+            Debug.Log("Fuente no asignada en el turno de di√°logo.");
         }
     }
     public void ShowDialogBox()

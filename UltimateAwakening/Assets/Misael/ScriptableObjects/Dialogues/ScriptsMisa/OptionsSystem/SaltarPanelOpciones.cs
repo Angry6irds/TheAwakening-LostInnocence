@@ -16,7 +16,7 @@ public class SaltarPanelOpciones : MonoBehaviour
             }
             else
             {
-                Debug.LogError("El nombre de la escena no est· configurado en SaltarPanelOpciones.");
+                Debug.LogError("El nombre de la escena no est√° configurado en SaltarPanelOpciones.");
             }
         }
         else
