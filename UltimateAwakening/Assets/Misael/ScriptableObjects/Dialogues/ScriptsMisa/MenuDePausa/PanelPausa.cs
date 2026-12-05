@@ -33,7 +33,7 @@ public class PanelPausa : MonoBehaviour
         pausaPanel.SetActive(true);
         Time.timeScale = 0f;
 
-        AudioSource[] audios = FindObjectsOfType<AudioSource>();
+        AudioSource[] audios = FindObjectsByType<AudioSource>(FindObjectsSortMode.None);
 
         foreach (AudioSource a in audios)
         {
@@ -46,7 +46,7 @@ public class PanelPausa : MonoBehaviour
         pausaPanel.SetActive(false);
         Time.timeScale = 1f;
 
-        AudioSource[] audios = FindObjectsOfType<AudioSource>();
+        AudioSource[] audios = FindObjectsByType<AudioSource>(FindObjectsSortMode.None);
 
         foreach (AudioSource a in audios)
         {
@@ -71,7 +71,7 @@ public class PanelPausa : MonoBehaviour
         pausaPanel.SetActive(false);
         Time.timeScale = 1f;
 
-        AudioSource[] audios = FindObjectsOfType<AudioSource>();
+        AudioSource[] audios = FindObjectsByType<AudioSource>(FindObjectsSortMode.None);
 
         foreach (AudioSource a in audios)
         {

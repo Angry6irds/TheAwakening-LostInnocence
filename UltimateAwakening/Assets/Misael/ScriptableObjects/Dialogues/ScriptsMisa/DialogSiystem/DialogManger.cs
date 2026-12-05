@@ -22,7 +22,7 @@ public class DialogManger : MonoBehaviour
     {
         Instance = this;
         dialogueUI.HideDialogBox();
-        saltarPanelOpciones = FindObjectOfType<SaltarPanelOpciones>();
+        saltarPanelOpciones = FindAnyObjectByType<SaltarPanelOpciones>();
     }
 
     public void StartDialogue(DialogueRound dialogue)
