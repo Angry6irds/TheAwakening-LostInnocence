@@ -1,15 +1,10 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.UI;
-using TMPro;
-using UnityEngine.SceneManagement;
-using Unity.VisualScripting;
 
 public class DialogManger : MonoBehaviour
 {
     [SerializeField] private DialogUI dialogueUI;
-    [SerializeField] private DialogueTurn dialogueTurn;
     [SerializeField] private float typingSpeed = 0.03f;
     [SerializeField] private AudioSource typingAudioSource;
     public static DialogManger Instance { get; private set; }
@@ -100,7 +95,6 @@ public class DialogManger : MonoBehaviour
             dialogueUI.SetDialogueFont(CurrentTurn.DialogueFont);
 
             yield return StartCoroutine(TypeSentence(CurrentTurn));
-
 
             yield return new WaitUntil(() =>Input.GetMouseButtonDown(0) || Input.GetKeyDown(KeyCode.Return));
             yield return null;

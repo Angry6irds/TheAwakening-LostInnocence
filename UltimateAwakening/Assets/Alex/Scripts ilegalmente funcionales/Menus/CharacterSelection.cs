@@ -1,21 +1,14 @@
 using System.Collections;
-using System.Collections.Generic;
-using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.SceneManagement;
-
-
 
 public class CharacterSelection : MonoBehaviour
 {
     public Animator characterAnimator;  
     public Animator buttonAnimator; 
-    public Animator fadeAnimator;     
-    public CanvasGroup fadePanel;       
-    public float fadeDuration = 3f;     
+    public Animator fadeAnimator;
     private bool isBoySelected = false;
     private bool isGirlSelected = false;
-    public AudioSource menuAudio;
 
     void Start()
     {
@@ -58,25 +51,5 @@ public class CharacterSelection : MonoBehaviour
 
         }
         PlayerPrefs.SetString("SelectedCharacter", selectedCharacter);
-    }
-
-    private IEnumerator FadeToBlack()
-    {
-        float elapsedTime = 0f;
-
-        if (fadePanel != null)
-        {
-            fadePanel.gameObject.SetActive(true);
-        }
-
-        while (elapsedTime < fadeDuration)
-        {
-            elapsedTime += Time.deltaTime;
-            fadePanel.alpha = Mathf.Clamp01(elapsedTime / fadeDuration);
-            yield return null;
-        }
-
-        fadePanel.alpha = 1f;
-        menuAudio.Stop();
     }
 }

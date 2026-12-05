@@ -1,5 +1,3 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 
 public class ButtonSounds : MonoBehaviour
@@ -10,7 +8,6 @@ public class ButtonSounds : MonoBehaviour
     {
         fuente.clip = clip;
     }
-
 
     public void Reproducir()
     {

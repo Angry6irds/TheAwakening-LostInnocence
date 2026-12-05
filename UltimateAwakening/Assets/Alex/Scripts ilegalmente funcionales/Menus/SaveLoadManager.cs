@@ -6,7 +6,6 @@ using UnityEngine.SceneManagement;
 
 public class SaveLoadManager : MonoBehaviour
 {
-    public AudioSource menuAudio;
     public Image slot1Image;
     public Image slot2Image;
     public Sprite jeremySprite;

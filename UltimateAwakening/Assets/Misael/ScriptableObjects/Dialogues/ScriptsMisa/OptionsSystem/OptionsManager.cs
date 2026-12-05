@@ -1,9 +1,4 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
-using TMPro;
-using UnityEngine.SceneManagement;
-using System;
 
 public class OptionsManager : MonoBehaviour
 {
@@ -12,7 +7,6 @@ public class OptionsManager : MonoBehaviour
 
      private void Awake()
       {
-          //panelOpt.SetActive(false);
           if (Instance == null)
           {
               Instance = this;
@@ -23,8 +17,6 @@ public class OptionsManager : MonoBehaviour
               Destroy(gameObject);            
           }
       }
-
-    private int Index;
     void Start()
     {
         panelOpt.SetActive(false);

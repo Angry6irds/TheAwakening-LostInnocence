@@ -1,12 +1,11 @@
 using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 
 public class FadeInAtStart : MonoBehaviour
 {
-    public GameObject fadePanel; // Panel que se aclarará
-    public float fadeDuration = 3f; // Duración del desvanecimiento
-    private CanvasGroup canvasGroup; // Componente para controlar la opacidad
+    public GameObject fadePanel;
+    public float fadeDuration = 3f;
+    private CanvasGroup canvasGroup;
 
     void Start()
     {
@@ -18,7 +17,7 @@ public class FadeInAtStart : MonoBehaviour
                 canvasGroup = fadePanel.AddComponent<CanvasGroup>();
             }
 
-            canvasGroup.alpha = 1f; // Asegúrate de que el panel esté completamente opaco al inicio
+            canvasGroup.alpha = 1f;
             StartCoroutine(FadeIn());
         }
     }
@@ -39,9 +38,9 @@ public class FadeInAtStart : MonoBehaviour
 
         if (canvasGroup != null)
         {
-            canvasGroup.alpha = 0f; // Asegúrate de que el panel esté completamente transparente al final
+            canvasGroup.alpha = 0f;
         }
 
-        fadePanel.SetActive(false); // Desactiva el panel para que no bloquee la interacción
+        fadePanel.SetActive(false);
     }
 }

@@ -1,5 +1,3 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 
 public class ZonaClickeable : MonoBehaviour
@@ -8,7 +6,6 @@ public class ZonaClickeable : MonoBehaviour
     public GameObject objeto;
 
     public GameObject PanelMensaje;
-
 
     private void Start()
     {

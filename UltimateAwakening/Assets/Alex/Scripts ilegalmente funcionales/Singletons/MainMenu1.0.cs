@@ -1,4 +1,3 @@
-using System;
 using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -68,23 +67,6 @@ public class MainMenu1 : MonoBehaviour
 
         menuAudio.volume = 1f; 
     }
-
-    public void PlayAudio()
-    {
-        if (menuAudio != null && !menuAudio.isPlaying)
-        {
-            menuAudio.Play();
-        }
-    }
-
-    public void StopAudio()
-    {
-        if (menuAudio != null && menuAudio.isPlaying)
-        {
-            menuAudio.Stop();
-        }
-    }
-
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
         if (menuAudio != null && scene.name == "MainMenuScene")

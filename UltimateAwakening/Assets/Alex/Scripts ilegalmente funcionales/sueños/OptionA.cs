@@ -1,16 +1,11 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Video;
 using UnityEngine.SceneManagement;
 
-
 public class OptionA : MonoBehaviour
 {
     public VideoPlayer videoPlayer;
-    public GameObject buttonPanel; 
-    public VideoClip firstVideo; 
-    public string nextSceneName = "LyliPov15"; 
+    public VideoClip firstVideo;
 
     void Start()
     {

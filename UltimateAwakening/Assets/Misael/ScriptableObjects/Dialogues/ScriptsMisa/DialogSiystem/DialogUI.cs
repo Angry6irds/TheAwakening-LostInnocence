@@ -1,10 +1,6 @@
-using System.Collections;
-using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
-using UnityEngine.TextCore.Text;
 using UnityEngine.UI;
-
 
 public class DialogUI : MonoBehaviour
 {
@@ -21,7 +17,6 @@ public class DialogUI : MonoBehaviour
 
     [SerializeField] private Image Personaje1;
     [SerializeField] private Image Personaje2;
-    [SerializeField] private TextMeshProUGUI characterName;
     [SerializeField] private TextMeshProUGUI dialogArea;
 
     public void SetDialogueFont(TMP_FontAsset font)
@@ -60,21 +55,11 @@ public class DialogUI : MonoBehaviour
         personaje2Texto.text = character.Name;
     }
 
-    public void HideCharacterInfo(DialogueCharacterSO character)
-    {
-        if (character == null) return;
-    }
-    
-
     public void ClearDialogArea()
     {
         dialogArea.text = string.Empty;
     }
-    public void SetDialogArea(string text)
-    {
-        dialogArea.text = text;
-      
-    }
+
     public void SetImage1(Sprite personaje1)
     {
         Personaje1.sprite = personaje1;
@@ -100,8 +85,6 @@ public class DialogUI : MonoBehaviour
         personaje1Cuadro.gameObject.SetActive(false);
         personaje1Texto.gameObject.SetActive(false);
     }
-
-    // Métodos para activar y desactivar Personaje 2
     public void ShowPerson2()
     {
         personaje2Cuadro.gameObject.SetActive(true);

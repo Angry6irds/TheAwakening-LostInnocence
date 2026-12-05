@@ -1,6 +1,3 @@
-using System.Collections;
-using System.Collections.Generic;
-using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -23,12 +20,5 @@ public class SettingsManager : MonoBehaviour
         if (languageText == null)
             return;
         languageText.text = language;
-    }
-}
-public class GraphicsSettings 
-{
-    public void SetGraphicsQuality(int qualityIndex)
-    {
-        QualitySettings.SetQualityLevel(qualityIndex);
     }
 }

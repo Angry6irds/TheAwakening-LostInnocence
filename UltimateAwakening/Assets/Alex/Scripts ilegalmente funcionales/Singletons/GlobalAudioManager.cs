@@ -1,6 +1,3 @@
-using System;
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -84,27 +81,5 @@ public class GlobalAudioManager : MonoBehaviour
             globalAudioSource.Play();
             isManuallyPaused = false;
         }
-    }
-
-    public void StopGlobalAudio()
-    {
-        if (globalAudioSource != null && globalAudioSource.isPlaying)
-        {
-            globalAudioSource.Stop();
-            isManuallyPaused = true;
-        }
-    }
-
-    public void ReturnToMenu()
-    {
-        Time.timeScale = 1f;
-
-        if (GlobalAudioManager.Instance != null && GlobalAudioManager.Instance.globalAudioSource != null)
-        {
-            GlobalAudioManager.Instance.globalAudioSource.Pause();
-            isManuallyPaused = true;
-        }
-
-        SceneManager.LoadScene("MainMenuScene");
     }
 }

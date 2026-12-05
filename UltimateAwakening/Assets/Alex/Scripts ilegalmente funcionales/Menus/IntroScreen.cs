@@ -5,7 +5,6 @@ using UnityEngine.UI;
 
 public class IntroScreen : MonoBehaviour
 {
-     public AudioSource menuAudio;
     public Animator introAnimator;  
     public float appearDuration = 2f; 
     public float disappearDuration = 3f; 

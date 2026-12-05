@@ -1,5 +1,3 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.Video;
@@ -7,9 +5,7 @@ using UnityEngine.Video;
 public class JeremyFinal : MonoBehaviour
 {
     public VideoPlayer videoPlayer;
-    public GameObject buttonPanel;
     public VideoClip firstVideo;
-    public string nextSceneName = "LyliPov15";
 
     void Start()
     {

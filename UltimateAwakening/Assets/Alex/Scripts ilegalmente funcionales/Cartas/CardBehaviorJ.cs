@@ -1,5 +1,3 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -13,7 +11,6 @@ public class CardBehaviorJ : MonoBehaviour
     private bool isFound = false;
     public CanvasGroup backgroundCanvasGroup;
     public static bool isCardOpen = false;
-
 
     public void OpenCard()
     {
