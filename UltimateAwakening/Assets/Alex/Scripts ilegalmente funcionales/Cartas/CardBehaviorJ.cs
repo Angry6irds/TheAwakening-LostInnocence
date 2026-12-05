@@ -10,25 +10,19 @@ public class CardBehaviorJ : MonoBehaviour
     [TextArea] public string description; 
     private bool isFound = false;
     public CanvasGroup backgroundCanvasGroup;
-    public static bool isCardOpen = false;
+    private bool wasPanelOpen;
 
     public void OpenCard()
     {
         if (!isFound)
         {
             isFound = true;
-            isCardOpen = true;
 
             if (cardPanel != null)
             {
-                cardPanel.SetActive(true); 
-                cardImage.sprite = cardSprite; 
-                cardText.text = description; 
-            }
-            if (backgroundCanvasGroup != null)
-            {
-                backgroundCanvasGroup.interactable = false; 
-                backgroundCanvasGroup.blocksRaycasts = false; 
+                cardPanel.SetActive(true);
+                cardImage.sprite = cardSprite;
+                cardText.text = description;
             }
             FindAnyObjectByType<CardGameManagerJ>().CardFound();
         }
@@ -36,15 +30,25 @@ public class CardBehaviorJ : MonoBehaviour
 
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.E) && cardPanel != null && cardPanel.activeSelf)
+        if (cardPanel == null)
+            return;
+
+        if (Input.GetKeyDown(KeyCode.E) && cardPanel.activeSelf)
         {
-            cardPanel.SetActive(false); 
+            cardPanel.SetActive(false);
         }
-        if (backgroundCanvasGroup != null)
-        {
-            backgroundCanvasGroup.interactable = true; 
-            backgroundCanvasGroup.blocksRaycasts = true; 
-        }
-        isCardOpen = false;
+        bool isPanelOpen = cardPanel.activeSelf;
+        if (isPanelOpen == wasPanelOpen)
+            return;
+        wasPanelOpen = isPanelOpen;
+        SetBackgroundInteractable(!isPanelOpen);
+    }
+
+    private void SetBackgroundInteractable(bool interactable)
+    {
+        if (backgroundCanvasGroup == null)
+            return;
+        backgroundCanvasGroup.interactable = interactable;
+        backgroundCanvasGroup.blocksRaycasts = interactable;
     }
 }
